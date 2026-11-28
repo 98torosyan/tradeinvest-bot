@@ -1,3 +1,6 @@
+**2026-11-29 02:57** `lesson` ✅ skipped-quiet
+- 🌙 02:57 — quiet hours, lesson skipped
+---
 **2026-11-29 02:07** `lesson` ✅ skipped-quiet
 - 🌙 02:07 — quiet hours, lesson skipped
 ---
@@ -140,10 +143,3 @@
 ---
 **2026-11-27 23:10** `quiz` ✅ skipped-late
 - ⏰ GitHub started this quiz run 573 min late — skipped (the next slot will post)
----
-**2026-11-27 22:26** `lesson` ✅ slot-retired
-- ℹ️ the 21:37 Reel slot is retired
-- ℹ️ news: the last one is less than 2 h old
-- ↺ catch-up news: skipped
-- ↺ catch-up giveaway: waiting
-- ↺ catch-up digest: skipped
