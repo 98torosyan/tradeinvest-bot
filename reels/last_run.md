@@ -1,3 +1,6 @@
+**2026-11-29 01:15** `analysis` ✅ skipped-quiet
+- 🌙 01:15 — quiet hours, analysis skipped
+---
 **2026-11-28 23:56** `fact` ✅ skipped-late
 - ⏰ GitHub started this fact run 469 min late — skipped (the next slot will post)
 ---
@@ -178,6 +181,3 @@
 
 Վաղը նույն ժամերին՝ ավտոմատ 🤖
 - ↺ catch-up digest: sent
----
-**2026-11-27 20:57** `news` ✅ skipped-late
-- ⏰ GitHub started this news run 620 min late — skipped (the next slot will post)
