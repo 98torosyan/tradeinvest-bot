@@ -1,3 +1,6 @@
+**2026-11-29 17:44** `story` ✅ skipped-late
+- ⏰ GitHub started this story run 548 min late — skipped (the next slot will post)
+---
 **2026-11-29 17:39** `analysis` ✅ moved
 - ℹ️ the analysis Reel moved to 19:07
 - ✅ Poster P-14 published
@@ -181,6 +184,3 @@
 ---
 **2026-11-28 04:44** `digest` ✅ skipped-late
 - ⏰ GitHub started this digest run 411 min late — skipped (the next slot will post)
----
-**2026-11-28 03:23** `lesson` ✅ skipped-quiet
-- 🌙 03:23 — quiet hours, lesson skipped
