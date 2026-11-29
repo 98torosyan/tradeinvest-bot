@@ -1,3 +1,6 @@
+**2026-11-29 23:11** `poster` ✅ skipped-late
+- ⏰ GitHub started this poster run 484 min late — skipped (the next slot will post)
+---
 **2026-11-29 22:15** `quiz` ✅ skipped-late
 - ⏰ GitHub started this quiz run 518 min late — skipped (the next slot will post)
 ---
@@ -179,6 +182,3 @@
 ---
 **2026-11-28 19:49** `news` ✅ skipped-late
 - ⏰ GitHub started this news run 552 min late — skipped (the next slot will post)
----
-**2026-11-28 19:27** `challenge` ✅ skipped-late
-- ⏰ GitHub started this challenge run 560 min late — skipped (the next slot will post)
