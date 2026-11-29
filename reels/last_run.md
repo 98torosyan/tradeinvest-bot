@@ -1,3 +1,6 @@
+**2026-11-29 19:28** `challenge` ✅ skipped-late
+- ⏰ GitHub started this challenge run 562 min late — skipped (the next slot will post)
+---
 **2026-11-29 19:09** `lesson` ✅ published
 - [analysis] ETH R zone=1826.65-1845.07 touches=1 other=1603.23
 - ✅ Analysis Reel ETH published
@@ -194,6 +197,3 @@
 - [news] chosen story confirmed by 2: Cointelegraph, Cryptonews
 - ✅ News published (2 sources: Cointelegraph, Cryptonews): Չինաստանը սահմանել է բլոկչեյն նոր կանոններ
 - ↺ catch-up news: published
----
-**2026-11-28 05:25** `news` ✅ skipped-quiet
-- 🌙 05:25 — quiet hours, news skipped
