@@ -1,3 +1,6 @@
+**2026-11-29 21:09** `lesson` ✅ skipped-late
+- ⏰ GitHub started this lesson run 512 min late — skipped (the next slot will post)
+---
 **2026-11-29 19:51** `news` ✅ skipped-late
 - ⏰ GitHub started this news run 555 min late — skipped (the next slot will post)
 ---
@@ -170,6 +173,3 @@
 - ✅ Giveaway Reel published
 - ↺ catch-up giveaway: published
 - ↺ catch-up research: not-today
----
-**2026-11-28 17:32** `story` ✅ skipped-late
-- ⏰ GitHub started this story run 536 min late — skipped (the next slot will post)
