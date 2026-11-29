@@ -1,3 +1,30 @@
+**2026-11-29 12:39** `lesson` ✅ published
+- ✅ Challenge Story day 25/30
+- ↺ catch-up challenge: published
+- [market] src_stooq failed: could not convert string to float: 'e.encode(c+n))'
+- [market] SPX row dropped, sources: {'yahoo': 7297.49}
+- ✅ Market Story published
+- [market] src_stooq failed: could not convert string to float: 'e.encode(c+n))'
+- [market] SPX row dropped, sources: {'yahoo': 7297.49}
+- [market] p2p_bybit failed: HTTPSConnectionPool(host='api2.bybit.com', port=443): Read timed out. (read timeout=20)
+- [amd] usd [360.242449, 360.35411153] p2p [363.815]
+- ✅ AMD Story published (P2P sources: 1)
+- ↺ catch-up story: published
+- ✅ Quiz Story from H-038
+- ↺ catch-up quiz: published
+- [news] https://cointelegraph.com/rss: 30 items
+- [news] https://www.coindesk.com/arc/outboundfeeds/rss/: 25 items
+- [news] https://decrypt.co/feed: 36 items
+- [news] https://www.theblock.co/rss.xml: 20 items
+- [news] https://cryptoslate.com/feed/: 10 items
+- [news] https://cryptonews.com/news/feed/: 20 items
+- [news] https://bitcoinist.com/feed/: 0 items
+- [news] https://u.today/rss: 94 items
+- [news] 32 fresh items → 2 stories confirmed by ≥2 sources
+- [news] chosen story confirmed by 3: CoinDesk, CryptoSlate, U.Today
+- ✅ News published (3 sources: CoinDesk, CryptoSlate, U.Today): Tether-ն այրել է 4 մլրդ USDT. շուկայում առաջարկը նվազում է
+- ↺ catch-up news: published
+---
 **2026-11-29 03:39** `news` ✅ skipped-quiet
 - 🌙 03:39 — quiet hours, news skipped
 ---
@@ -140,6 +167,3 @@
 ---
 **2026-11-28 02:17** `analysis` ✅ skipped-quiet
 - 🌙 02:17 — quiet hours, analysis skipped
----
-**2026-11-28 01:06** `fact` ✅ skipped-quiet
-- 🌙 01:06 — quiet hours, fact skipped

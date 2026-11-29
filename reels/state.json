@@ -1149,10 +1149,16 @@
    "media": "17914247571310535",
    "date": "2026-11-28",
    "hour": 21
+  },
+  "CL-2026-11-29": {
+   "media": "17969050601979487",
+   "date": "2026-11-29",
+   "hour": 12,
+   "topic": "fib"
   }
  },
  "palette": {
-  "news": 98
+  "news": 99
  },
  "posted_links": [
   "https://decrypt.co/379365/circle-tether-freeze-stablecoins-bitget-hack",
@@ -1265,7 +1271,11 @@
   "https://decrypt.co/384218/could-ai-break-bitcoin-not-yet-research-firm-k33-says",
   "https://www.theblock.co/newsletters/the-daily/2026-11-27-bitcoin-recovery-usdt-supply-ai-threat-bitcoin-more-crypto-news-447571",
   "https://cryptoslate.com/vitalik-buterin-warns-against-rushing-ethereum-gas-change-that-could-break-some-contracts/",
-  "https://u.today/vitalik-buterin-defends-ethereums-eip-8037-despite-contract-loophole"
+  "https://u.today/vitalik-buterin-defends-ethereums-eip-8037-despite-contract-loophole",
+  "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
+  "https://cryptoslate.com/tether-burned-4-billion-usdt-global-circulation-fell-by-491-million-that-day/",
+  "https://cryptoslate.com/bitcoins-recovery-faces-a-12-9-billion-liquidity-problem-as-tether-supply-continues-to-shrink/",
+  "https://u.today/liquid-hackers-break-80-day-silence-send-10-btc-through-coinjoin"
  ],
  "used_broll": [
   17238361,
@@ -1373,10 +1383,6 @@
  "last_track": "story_mixkit-electropop-870.mp3",
  "last_cta": "save",
  "news_media": [
-  {
-   "media": "18467867767141868",
-   "date": "2026-10-14"
-  },
   {
    "media": "17933655405407017",
    "date": "2026-10-15"
@@ -1624,9 +1630,15 @@
    "date": "2026-11-28",
    "at": "2026-11-28T21:39:31.002619+04:00",
    "sources": 2
+  },
+  {
+   "media": "17983186643919565",
+   "date": "2026-11-29",
+   "at": "2026-11-29T12:39:51.846084+04:00",
+   "sources": 3
   }
  ],
- "quiz_count": 37,
+ "quiz_count": 38,
  "clip_checks": {
   "35464509.mp4": true,
   "35464509.mp4:face": false,
@@ -2012,13 +2024,8 @@
    "user_px-epic-motivation-618588.mp3"
   ],
   "news": [],
-  "story": [
-   "user_px-urban-hiphop-beat-623450.mp3",
-   "user_px-into-the-night-drill-20928.mp3",
-   "user_px-adrenaline-sport-620584.mp3"
-  ],
+  "story": [],
   "moods/inspire": [
-   "user_mk-mood-uplifting-682.mp3",
    "user_mk-mood-uplifting-32.mp3",
    "user_mk-mood-uplifting-31.mp3",
    "user_px-cinematic-hiphop-315904.mp3",
@@ -2036,7 +2043,6 @@
   ],
   "moods/tech": [],
   "moods/tense": [
-   "user_mk-mood-tension-871.mp3",
    "user_mk-mood-tension-565.mp3",
    "user_mk-mood-tension-281.mp3",
    "user_px-dark-suspense-trailer-488322.mp3",
@@ -2062,11 +2068,11 @@
  "music_last": {
   "lesson": "user_px-gym-phonk-620567.mp3",
   "news": "user_momotmusic-inspiring-reels-406484.mp3",
-  "story": "user_px-epic-motivation-618588.mp3",
-  "moods/inspire": "user_mk-mood-uplifting-684.mp3",
+  "story": "user_px-adrenaline-sport-620584.mp3",
+  "moods/inspire": "user_mk-mood-uplifting-682.mp3",
   "moods/calm": "user_mk-mood-calm-127.mp3",
   "moods/tech": "user_mk-techno-133.mp3",
-  "moods/tense": "user_mk-mood-tension-671.mp3",
+  "moods/tense": "user_mk-mood-tension-871.mp3",
   "moods/energy": "user_px-urban-hiphop-beat-623450.mp3"
  },
  "music_sections": {
@@ -2499,11 +2505,18 @@
    29.0,
    59.0,
    71.0
+  ],
+  "user_px-adrenaline-sport-620584.mp3": [
+   2.0,
+   14.0,
+   36.0,
+   48.0,
+   60.0
   ]
  },
  "music_uses": {
   "delayed-flight.mp3": 1,
-  "user_momotmusic-inspiring-reels-406484.mp3": 114,
+  "user_momotmusic-inspiring-reels-406484.mp3": 115,
   "user_the-mountain-tech-corporate-593075.mp3": 17,
   "story_mixkit-electropop-870.mp3": 104,
   "user_the-mountain-finance-background-449885.mp3": 17,
@@ -2514,7 +2527,7 @@
   "user_px-trap-instrumental-560466.mp3": 3,
   "user_px-gym-phonk-620567.mp3": 3,
   "user_px-house-flying-580004.mp3": 6,
-  "user_mk-mood-uplifting-682.mp3": 4,
+  "user_mk-mood-uplifting-682.mp3": 5,
   "user_mk-mood-uplifting-31.mp3": 4,
   "user_mk-mood-chill-16.mp3": 2,
   "user_mk-techno-117.mp3": 5,
@@ -2537,7 +2550,7 @@
   "user_mk-house-371.mp3": 5,
   "user_mk-mood-chill-256.mp3": 2,
   "user_mk-techno-162.mp3": 5,
-  "user_mk-mood-tension-871.mp3": 2,
+  "user_mk-mood-tension-871.mp3": 3,
   "user_mk-mood-tension-676.mp3": 2,
   "user_mk-mood-calm-443.mp3": 3,
   "user_mk-mood-tension-188.mp3": 2,
@@ -2547,10 +2560,11 @@
   "user_mk-mood-calm-127.mp3": 3,
   "user_mk-mood-tension-281.mp3": 2,
   "user_px-action-trailer-624648.mp3": 3,
-  "user_px-into-the-night-drill-20928.mp3": 2,
+  "user_px-into-the-night-drill-20928.mp3": 3,
   "user_mk-mood-energetic-80.mp3": 1,
-  "user_px-urban-hiphop-beat-623450.mp3": 1,
-  "user_px-phonk-reel-614877.mp3": 1
+  "user_px-urban-hiphop-beat-623450.mp3": 2,
+  "user_px-phonk-reel-614877.mp3": 1,
+  "user_px-adrenaline-sport-620584.mp3": 1
  },
  "low_alert": "2026-10-07",
  "hits_low_alert": "2026-10-17",
@@ -2684,7 +2698,7 @@
    "kw": true
   }
  },
- "shorts_last": "2026-11-28",
+ "shorts_last": "2026-11-29",
  "stories_pack_done": [
   "Story_1_Sksir_1.jpg",
   "Story_1_Sksir_2.jpg",
@@ -2866,8 +2880,8 @@
  },
  "edu_carousel_last": "2026-11-27",
  "challenge30": {
-  "day": 24,
-  "last": "2026-11-28"
+  "day": 25,
+  "last": "2026-11-29"
  },
  "posters_done": {
   "P-01": {
@@ -3659,14 +3673,15 @@
    "followers": 40
   }
  ],
- "chart_lesson_n": 2,
+ "chart_lesson_n": 3,
  "chart_lessons_used": [
   "sweep:BTC:1795435200",
-  "bos:ETH:1795176000"
+  "bos:ETH:1795176000",
+  "fib:GOLD:1788235200"
  ],
- "story_last": "2026-11-28",
- "amd_last": "2026-11-28",
- "quiz_last": "2026-11-28",
+ "story_last": "2026-11-29",
+ "amd_last": "2026-11-29",
+ "quiz_last": "2026-11-29",
  "giveaways": {
   "GA-1": {
    "media": "18137554336741595",
