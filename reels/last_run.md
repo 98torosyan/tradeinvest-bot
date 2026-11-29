@@ -1,3 +1,23 @@
+**2026-11-29 17:39** `analysis` ✅ moved
+- ℹ️ the analysis Reel moved to 19:07
+- ✅ Poster P-14 published
+- ↺ catch-up poster: published
+- ✅ Daily fact Story
+- ↺ catch-up fact: published
+- [news] https://cointelegraph.com/rss: 30 items
+- [news] https://www.coindesk.com/arc/outboundfeeds/rss/: 25 items
+- [news] https://decrypt.co/feed: 36 items
+- [news] https://www.theblock.co/rss.xml: 20 items
+- [news] https://cryptoslate.com/feed/: 10 items
+- [news] https://cryptonews.com/news/feed/: 20 items
+- [news] https://bitcoinist.com/feed/: 8 items
+- [news] https://u.today/rss: 93 items
+- [news] 32 fresh items → 0 stories confirmed by ≥2 sources
+- ℹ️ Լուր չհրապարակվեց՝ հարմար նոր լուր չգտնվեց
+- ↺ catch-up news: skipped
+- ↺ catch-up giveaway: waiting
+- ↺ catch-up research: not-today
+---
 **2026-11-29 12:39** `lesson` ✅ published
 - ✅ Challenge Story day 25/30
 - ↺ catch-up challenge: published
@@ -164,6 +184,3 @@
 ---
 **2026-11-28 03:23** `lesson` ✅ skipped-quiet
 - 🌙 03:23 — quiet hours, lesson skipped
----
-**2026-11-28 02:17** `analysis` ✅ skipped-quiet
-- 🌙 02:17 — quiet hours, analysis skipped
