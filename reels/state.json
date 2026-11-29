@@ -1155,10 +1155,15 @@
    "date": "2026-11-29",
    "hour": 12,
    "topic": "fib"
+  },
+  "A-003": {
+   "media": "18202919668383361",
+   "date": "2026-11-29",
+   "hour": 21
   }
  },
  "palette": {
-  "news": 99
+  "news": 100
  },
  "posted_links": [
   "https://decrypt.co/379365/circle-tether-freeze-stablecoins-bitget-hack",
@@ -1275,7 +1280,9 @@
   "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
   "https://cryptoslate.com/tether-burned-4-billion-usdt-global-circulation-fell-by-491-million-that-day/",
   "https://cryptoslate.com/bitcoins-recovery-faces-a-12-9-billion-liquidity-problem-as-tether-supply-continues-to-shrink/",
-  "https://u.today/liquid-hackers-break-80-day-silence-send-10-btc-through-coinjoin"
+  "https://u.today/liquid-hackers-break-80-day-silence-send-10-btc-through-coinjoin",
+  "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
+  "https://u.today/xrps-ugly-november-comes-with-a-rise-to-21-billion-in-spot-trading"
  ],
  "used_broll": [
   17238361,
@@ -1383,10 +1390,6 @@
  "last_track": "story_mixkit-electropop-870.mp3",
  "last_cta": "save",
  "news_media": [
-  {
-   "media": "17933655405407017",
-   "date": "2026-10-15"
-  },
   {
    "media": "18409875163092207",
    "date": "2026-10-15"
@@ -1636,6 +1639,12 @@
    "date": "2026-11-29",
    "at": "2026-11-29T12:39:51.846084+04:00",
    "sources": 3
+  },
+  {
+   "media": "18117488153522507",
+   "date": "2026-11-29",
+   "at": "2026-11-29T21:39:33.750147+04:00",
+   "sources": 2
   }
  ],
  "quiz_count": 38,
@@ -2050,7 +2059,6 @@
    "user_mk-house-623.mp3"
   ],
   "moods/tense": [
-   "user_mk-mood-tension-565.mp3",
    "user_mk-mood-tension-281.mp3",
    "user_px-dark-suspense-trailer-488322.mp3",
    "user_mk-mood-tension-188.mp3",
@@ -2062,7 +2070,6 @@
    "user_px-trap-instrumental-560466.mp3"
   ],
   "moods/energy": [
-   "user_px-adrenaline-sport-620584.mp3",
    "user_mk-mood-energetic-989.mp3",
    "user_mk-mood-energetic-706.mp3",
    "user_mk-mood-energetic-1068.mp3",
@@ -2079,8 +2086,8 @@
   "moods/inspire": "user_mk-mood-uplifting-682.mp3",
   "moods/calm": "user_mk-mood-chill-256.mp3",
   "moods/tech": "user_mk-techno-134.mp3",
-  "moods/tense": "user_mk-mood-tension-871.mp3",
-  "moods/energy": "user_px-urban-hiphop-beat-623450.mp3"
+  "moods/tense": "user_mk-mood-tension-565.mp3",
+  "moods/energy": "user_px-adrenaline-sport-620584.mp3"
  },
  "music_sections": {
   "delayed-flight.mp3": [
@@ -2523,7 +2530,7 @@
  },
  "music_uses": {
   "delayed-flight.mp3": 1,
-  "user_momotmusic-inspiring-reels-406484.mp3": 115,
+  "user_momotmusic-inspiring-reels-406484.mp3": 116,
   "user_the-mountain-tech-corporate-593075.mp3": 17,
   "story_mixkit-electropop-870.mp3": 104,
   "user_the-mountain-finance-background-449885.mp3": 17,
@@ -2563,7 +2570,7 @@
   "user_mk-mood-tension-188.mp3": 2,
   "user_mk-mood-chill-25.mp3": 2,
   "user_px-dark-suspense-trailer-488322.mp3": 3,
-  "user_mk-mood-tension-565.mp3": 2,
+  "user_mk-mood-tension-565.mp3": 3,
   "user_mk-mood-calm-127.mp3": 3,
   "user_mk-mood-tension-281.mp3": 2,
   "user_px-action-trailer-624648.mp3": 3,
@@ -2571,7 +2578,7 @@
   "user_mk-mood-energetic-80.mp3": 1,
   "user_px-urban-hiphop-beat-623450.mp3": 2,
   "user_px-phonk-reel-614877.mp3": 1,
-  "user_px-adrenaline-sport-620584.mp3": 1
+  "user_px-adrenaline-sport-620584.mp3": 2
  },
  "low_alert": "2026-10-07",
  "hits_low_alert": "2026-10-17",
@@ -2702,6 +2709,11 @@
   "A-002": {
    "media": "17914247571310535",
    "date": "2026-11-28",
+   "kw": true
+  },
+  "A-003": {
+   "media": "18202919668383361",
+   "date": "2026-11-29",
    "kw": true
   }
  },
@@ -2960,14 +2972,14 @@
   "term": 8,
   "num": 8
  },
- "digest_last": "2026-11-28",
- "digest_followers": 42,
+ "digest_last": "2026-11-29",
+ "digest_followers": 43,
  "alerts": {
   "BTC": 1795529022.928176,
   "ETH": 1795529022.928176
  },
  "econ_last": "2026-11-25",
- "weekly_last": "2026-11-22",
+ "weekly_last": "2026-11-29",
  "weekly_media": [
   {
    "media": "18115134854594387",
@@ -2980,6 +2992,10 @@
   {
    "media": "17917286166505683",
    "date": "2026-11-22"
+  },
+  {
+   "media": "17928638301440587",
+   "date": "2026-11-29"
   }
  ],
  "followers_last": 40,
@@ -3704,5 +3720,5 @@
    "published": "2026-11-28"
   }
  },
- "arm_last": "2026-11-28"
+ "arm_last": "2026-11-29"
 }
