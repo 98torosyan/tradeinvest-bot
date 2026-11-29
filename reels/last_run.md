@@ -1,3 +1,6 @@
+**2026-11-29 22:15** `quiz` ✅ skipped-late
+- ⏰ GitHub started this quiz run 518 min late — skipped (the next slot will post)
+---
 **2026-11-29 21:39** `lesson` ✅ published
 - ✅ short A-003 published (19s, kw=True)
 - ✅ Story published
@@ -179,10 +182,3 @@
 ---
 **2026-11-28 19:27** `challenge` ✅ skipped-late
 - ⏰ GitHub started this challenge run 560 min late — skipped (the next slot will post)
----
-**2026-11-28 19:09** `lesson` ✅ published
-- [analysis] BTC R zone=64034.73-64603.12 touches=1 other=57300.38
-- ✅ Analysis Reel BTC published
-- ✅ Story published
-- ℹ️ news: the last one is less than 2 h old
-- ↺ catch-up news: skipped
