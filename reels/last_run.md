@@ -1,3 +1,6 @@
+**2026-11-30 20:07** `story` ✅ skipped-late
+- ⏰ GitHub started this story run 691 min late — skipped (the next slot will post)
+---
 **2026-11-30 19:09** `lesson` ✅ published
 - [analysis] GOLD S zone=3425.20-3491.96 touches=1 other=3731.30
 - ✅ Analysis Reel GOLD published
@@ -185,6 +188,3 @@
 - [news] chosen story confirmed by 3: CoinDesk, CryptoSlate, U.Today
 - ✅ News published (3 sources: CoinDesk, CryptoSlate, U.Today): Tether-ն այրել է 4 մլրդ USDT. շուկայում առաջարկը նվազում է
 - ↺ catch-up news: published
----
-**2026-11-29 03:39** `news` ✅ skipped-quiet
-- 🌙 03:39 — quiet hours, news skipped
