@@ -1,3 +1,6 @@
+**2026-11-30 23:00** `challenge` ✅ skipped-late
+- ⏰ GitHub started this challenge run 774 min late — skipped (the next slot will post)
+---
 **2026-11-30 21:39** `lesson` ✅ published
 - ✅ short A-004 published (18s, kw=True)
 - ✅ Story published
@@ -181,23 +184,3 @@
 ---
 **2026-11-29 17:44** `story` ✅ skipped-late
 - ⏰ GitHub started this story run 548 min late — skipped (the next slot will post)
----
-**2026-11-29 17:39** `analysis` ✅ moved
-- ℹ️ the analysis Reel moved to 19:07
-- ✅ Poster P-14 published
-- ↺ catch-up poster: published
-- ✅ Daily fact Story
-- ↺ catch-up fact: published
-- [news] https://cointelegraph.com/rss: 30 items
-- [news] https://www.coindesk.com/arc/outboundfeeds/rss/: 25 items
-- [news] https://decrypt.co/feed: 36 items
-- [news] https://www.theblock.co/rss.xml: 20 items
-- [news] https://cryptoslate.com/feed/: 10 items
-- [news] https://cryptonews.com/news/feed/: 20 items
-- [news] https://bitcoinist.com/feed/: 8 items
-- [news] https://u.today/rss: 93 items
-- [news] 32 fresh items → 0 stories confirmed by ≥2 sources
-- ℹ️ Լուր չհրապարակվեց՝ հարմար նոր լուր չգտնվեց
-- ↺ catch-up news: skipped
-- ↺ catch-up giveaway: waiting
-- ↺ catch-up research: not-today
