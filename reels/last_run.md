@@ -1,3 +1,6 @@
+**2026-11-30 23:41** `news` ✅ skipped-late
+- ⏰ GitHub started this news run 785 min late — skipped (the next slot will post)
+---
 **2026-11-30 23:00** `challenge` ✅ skipped-late
 - ⏰ GitHub started this challenge run 774 min late — skipped (the next slot will post)
 ---
@@ -181,6 +184,3 @@
 - [news] 35 fresh items → 0 stories confirmed by ≥2 sources
 - ℹ️ Լուր չհրապարակվեց՝ հարմար նոր լուր չգտնվեց
 - ↺ catch-up news: skipped
----
-**2026-11-29 17:44** `story` ✅ skipped-late
-- ⏰ GitHub started this story run 548 min late — skipped (the next slot will post)
