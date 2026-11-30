@@ -1,3 +1,6 @@
+**2026-12-01 01:39** `lesson` ✅ skipped-quiet
+- 🌙 01:39 — quiet hours, lesson skipped
+---
 **2026-11-30 23:41** `news` ✅ skipped-late
 - ⏰ GitHub started this news run 785 min late — skipped (the next slot will post)
 ---
@@ -168,19 +171,3 @@
 ---
 **2026-11-29 19:28** `challenge` ✅ skipped-late
 - ⏰ GitHub started this challenge run 562 min late — skipped (the next slot will post)
----
-**2026-11-29 19:09** `lesson` ✅ published
-- [analysis] ETH R zone=1826.65-1845.07 touches=1 other=1603.23
-- ✅ Analysis Reel ETH published
-- ✅ Story published
-- [news] https://cointelegraph.com/rss: 30 items
-- [news] https://www.coindesk.com/arc/outboundfeeds/rss/: 25 items
-- [news] https://decrypt.co/feed: 36 items
-- [news] https://www.theblock.co/rss.xml: 20 items
-- [news] https://cryptoslate.com/feed/: 10 items
-- [news] https://cryptonews.com/news/feed/: 20 items
-- [news] https://bitcoinist.com/feed/: 0 items
-- [news] https://u.today/rss: 93 items
-- [news] 35 fresh items → 0 stories confirmed by ≥2 sources
-- ℹ️ Լուր չհրապարակվեց՝ հարմար նոր լուր չգտնվեց
-- ↺ catch-up news: skipped
