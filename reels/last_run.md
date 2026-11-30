@@ -1,3 +1,24 @@
+**2026-11-30 12:39** `lesson` ✅ published
+- [chart-lesson] pinbar ETH 13.11.2026 {'fav': 2.8, 'adv': 10.6, 'end': -8.5, 'worked': False}
+- ✅ Chart lesson published: pinbar on ETH (13.11.2026)
+- ✅ question comment added
+- ✅ Story published
+- ✅ Challenge Story day 26/30
+- ✅ Economic calendar Story (week, 3 events)
+- ↺ catch-up challenge: published
+- [market] src_stooq failed: could not convert string to float: 'e.encode(c+n))'
+- [market] SPX row dropped, sources: {'yahoo': 7297.49}
+- ✅ Market Story published
+- [market] src_stooq failed: could not convert string to float: 'e.encode(c+n))'
+- [market] SPX row dropped, sources: {'yahoo': 7297.49}
+- [market] p2p_bybit failed: HTTPSConnectionPool(host='api2.bybit.com', port=443): Read timed out. (read timeout=20)
+- [amd] usd [360.142025, 360.35411153] p2p [364.985]
+- ✅ AMD Story published (P2P sources: 1)
+- ↺ catch-up story: published
+- ✅ Quiz Story from H-039
+- ↺ catch-up quiz: published
+- ⚠️ catch-up news failed: Gemini failed: gemini-flash-latest: HTTP 503 | gemini-flash-lite-latest: HTTP 503 | gemini-flash-lite-latest: HTTP 503 | gemini-flash-lite-latest: HTTP 503
+---
 **2026-11-30 04:03** `news` ✅ skipped-quiet
 - 🌙 04:03 — quiet hours, news skipped
 ---
@@ -145,6 +166,3 @@
 ---
 **2026-11-29 02:57** `lesson` ✅ skipped-quiet
 - 🌙 02:57 — quiet hours, lesson skipped
----
-**2026-11-29 02:07** `lesson` ✅ skipped-quiet
-- 🌙 02:07 — quiet hours, lesson skipped
