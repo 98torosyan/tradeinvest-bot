@@ -1169,7 +1169,7 @@
   }
  },
  "palette": {
-  "news": 100
+  "news": 101
  },
  "posted_links": [
   "https://decrypt.co/379365/circle-tether-freeze-stablecoins-bitget-hack",
@@ -1288,7 +1288,14 @@
   "https://cryptoslate.com/bitcoins-recovery-faces-a-12-9-billion-liquidity-problem-as-tether-supply-continues-to-shrink/",
   "https://u.today/liquid-hackers-break-80-day-silence-send-10-btc-through-coinjoin",
   "https://decrypt.co/384229/bitcoin-etfs-worst-month-ever-outflows-top-5-billion",
-  "https://u.today/xrps-ugly-november-comes-with-a-rise-to-21-billion-in-spot-trading"
+  "https://u.today/xrps-ugly-november-comes-with-a-rise-to-21-billion-in-spot-trading",
+  "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://www.coindesk.com/daybook-us/2026/11/30/strategy-s-msci-index-exit-may-weigh-on-bitcoin-s-price",
+  "https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead",
+  "https://decrypt.co/384248/strategy-buys-71-5m-in-bitcoin-as-it-faces-removal-from-mcsi-stock-indexes",
+  "https://www.theblock.co/news/business/2026-11-30-michael-saylor-strategy-buys-more-bitcoin-holdings-remain-underwater-447662",
+  "https://bitcoinist.com/strategy-metaplanet-msci-removal-bitcoin/",
+  "https://bitcoinist.com/trump-media-bitcoin-treasury-debt-test/"
  ],
  "used_broll": [
   17238361,
@@ -1396,10 +1403,6 @@
  "last_track": "story_mixkit-electropop-870.mp3",
  "last_cta": "save",
  "news_media": [
-  {
-   "media": "18409875163092207",
-   "date": "2026-10-15"
-  },
   {
    "media": "18202170166326646",
    "date": "2026-10-15"
@@ -1651,6 +1654,12 @@
    "date": "2026-11-29",
    "at": "2026-11-29T21:39:33.750147+04:00",
    "sources": 2
+  },
+  {
+   "media": "18653759770022409",
+   "date": "2026-11-30",
+   "at": "2026-11-30T17:39:44.692924+04:00",
+   "sources": 5
   }
  ],
  "quiz_count": 39,
@@ -2094,7 +2103,6 @@
    "user_mk-mood-uplifting-963.mp3"
   ],
   "moods/calm": [
-   "user_mk-mood-chill-25.mp3",
    "user_mk-mood-calm-682.mp3",
    "user_mk-mood-chill-494.mp3",
    "user_mk-mood-chill-16.mp3"
@@ -2132,7 +2140,7 @@
   "news": "user_momotmusic-inspiring-reels-406484.mp3",
   "story": "user_mk-mood-energetic-989.mp3",
   "moods/inspire": "user_mk-mood-uplifting-32.mp3",
-  "moods/calm": "user_mk-mood-chill-256.mp3",
+  "moods/calm": "user_mk-mood-chill-25.mp3",
   "moods/tech": "user_mk-techno-117.mp3",
   "moods/tense": "user_mk-mood-tension-281.mp3",
   "moods/energy": "user_px-adrenaline-sport-620584.mp3"
@@ -2584,7 +2592,7 @@
  },
  "music_uses": {
   "delayed-flight.mp3": 1,
-  "user_momotmusic-inspiring-reels-406484.mp3": 116,
+  "user_momotmusic-inspiring-reels-406484.mp3": 117,
   "user_the-mountain-tech-corporate-593075.mp3": 17,
   "story_mixkit-electropop-870.mp3": 104,
   "user_the-mountain-finance-background-449885.mp3": 17,
@@ -2622,7 +2630,7 @@
   "user_mk-mood-tension-676.mp3": 2,
   "user_mk-mood-calm-443.mp3": 3,
   "user_mk-mood-tension-188.mp3": 2,
-  "user_mk-mood-chill-25.mp3": 2,
+  "user_mk-mood-chill-25.mp3": 3,
   "user_px-dark-suspense-trailer-488322.mp3": 3,
   "user_mk-mood-tension-565.mp3": 3,
   "user_mk-mood-calm-127.mp3": 3,
@@ -2956,9 +2964,13 @@
   "M-02": {
    "media": "18085375508538770",
    "date": "2026-11-27"
+  },
+  "C-06": {
+   "media": "18013488623778436",
+   "date": "2026-11-30"
   }
  },
- "edu_carousel_last": "2026-11-27",
+ "edu_carousel_last": "2026-11-30",
  "challenge30": {
   "day": 26,
   "last": "2026-11-30"
@@ -3022,10 +3034,10 @@
   }
  },
  "daily_fact": {
-  "n": 25,
-  "last": "2026-11-29",
+  "n": 26,
+  "last": "2026-11-30",
   "fact": 9,
-  "term": 8,
+  "term": 9,
   "num": 8
  },
  "digest_last": "2026-11-29",

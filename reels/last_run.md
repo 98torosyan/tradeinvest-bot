@@ -1,3 +1,24 @@
+**2026-11-30 17:39** `analysis` ✅ moved
+- ℹ️ the analysis Reel moved to 19:07
+- ✅ Carousel C-06 published (7 slides)
+- ↺ catch-up carousel: published
+- ✅ Daily term Story
+- ↺ catch-up fact: published
+- [news] https://cointelegraph.com/rss: 30 items
+- [news] https://www.coindesk.com/arc/outboundfeeds/rss/: 25 items
+- [news] https://decrypt.co/feed: 36 items
+- [news] https://www.theblock.co/rss.xml: 20 items
+- [news] https://cryptoslate.com/feed/: 10 items
+- [news] https://cryptonews.com/news/feed/: 20 items
+- [news] https://bitcoinist.com/feed/: 8 items
+- [news] https://u.today/rss: 94 items
+- [news] 57 fresh items → 3 stories confirmed by ≥2 sources
+- [news] chosen story confirmed by 5: Cointelegraph, CoinDesk, Decrypt, The Block, Bitcoinist
+- ✅ News published (5 sources: Cointelegraph, CoinDesk, Decrypt): Strategy-ն գնել է 1,195 Bitcoin՝ $71.5 միլիոնով
+- ↺ catch-up news: published
+- ↺ catch-up giveaway: waiting
+- ↺ catch-up research: no-APIFY_TOKEN
+---
 **2026-11-30 12:39** `lesson` ✅ published
 - [chart-lesson] pinbar ETH 13.11.2026 {'fav': 2.8, 'adv': 10.6, 'end': -8.5, 'worked': False}
 - ✅ Chart lesson published: pinbar on ETH (13.11.2026)
@@ -163,6 +184,3 @@
 ---
 **2026-11-29 02:59** `digest` ✅ skipped-late
 - ⏰ GitHub started this digest run 306 min late — skipped (the next slot will post)
----
-**2026-11-29 02:57** `lesson` ✅ skipped-quiet
-- 🌙 02:57 — quiet hours, lesson skipped
