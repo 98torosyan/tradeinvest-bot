@@ -1,3 +1,10 @@
+**2026-11-30 19:09** `lesson` ✅ published
+- [analysis] GOLD S zone=3425.20-3491.96 touches=1 other=3731.30
+- ✅ Analysis Reel GOLD published
+- ✅ Story published
+- ℹ️ news: the last one is less than 2 h old
+- ↺ catch-up news: skipped
+---
 **2026-11-30 17:39** `analysis` ✅ moved
 - ℹ️ the analysis Reel moved to 19:07
 - ✅ Carousel C-06 published (7 slides)
@@ -181,6 +188,3 @@
 ---
 **2026-11-29 03:39** `news` ✅ skipped-quiet
 - 🌙 03:39 — quiet hours, news skipped
----
-**2026-11-29 02:59** `digest` ✅ skipped-late
-- ⏰ GitHub started this digest run 306 min late — skipped (the next slot will post)
