@@ -1,3 +1,43 @@
+**2026-11-30 21:39** `lesson` ✅ published
+- ✅ short A-004 published (18s, kw=True)
+- ✅ Story published
+- [news] https://cointelegraph.com/rss: 30 items
+- [news] https://www.coindesk.com/arc/outboundfeeds/rss/: 25 items
+- [news] https://decrypt.co/feed: 36 items
+- [news] https://www.theblock.co/rss.xml: 19 items
+- [news] https://cryptoslate.com/feed/: 10 items
+- [news] https://cryptonews.com/news/feed/: 20 items
+- [news] https://bitcoinist.com/feed/: 8 items
+- [news] https://u.today/rss: 92 items
+- [news] 67 fresh items → 6 stories confirmed by ≥2 sources
+- [news] chosen story confirmed by 2: CoinDesk, The Block
+- ✅ News published (2 sources: CoinDesk, The Block): Galaxy Digital-ը գլխավորել է 103 մլն դոլարի գործարքը
+- ↺ catch-up news: published
+- ↺ catch-up giveaway: waiting
+- 🌙 Օրվա ամփոփում · 2026-11-30
+
+✅ Հրապարակվեց՝ 12
+• 12:39 Challenge Story
+• 12:39 Chart դաս (Reel)
+• 12:39 Quiz Story
+• 12:39 Reel-ը Story-ում
+• 12:39 Reel-ը Story-ում
+• 12:39 Շուկայի Story
+• 12:39 Տնտեսական օրացույց Story
+• 17:39 Լուր (Story)
+• 17:39 Կարուսել
+• 17:39 Փաստ / տերմին Story
+• 19:09 Reel-ը Story-ում
+• 19:09 Վերլուծություն (Reel)
+
+❌ Սխալներ՝ 1
+• 12:39 catch-up news failed: Gemini failed: gemini-flash-latest: HTTP 503 | gemini-flas
+
+👥 Հետևորդներ՝ 44 (+1 օրում)
+
+Վաղը նույն ժամերին՝ ավտոմատ 🤖
+- ↺ catch-up digest: sent
+---
 **2026-11-30 20:07** `story` ✅ skipped-late
 - ⏰ GitHub started this story run 691 min late — skipped (the next slot will post)
 ---
@@ -161,30 +201,3 @@
 - ↺ catch-up news: skipped
 - ↺ catch-up giveaway: waiting
 - ↺ catch-up research: not-today
----
-**2026-11-29 12:39** `lesson` ✅ published
-- ✅ Challenge Story day 25/30
-- ↺ catch-up challenge: published
-- [market] src_stooq failed: could not convert string to float: 'e.encode(c+n))'
-- [market] SPX row dropped, sources: {'yahoo': 7297.49}
-- ✅ Market Story published
-- [market] src_stooq failed: could not convert string to float: 'e.encode(c+n))'
-- [market] SPX row dropped, sources: {'yahoo': 7297.49}
-- [market] p2p_bybit failed: HTTPSConnectionPool(host='api2.bybit.com', port=443): Read timed out. (read timeout=20)
-- [amd] usd [360.242449, 360.35411153] p2p [363.815]
-- ✅ AMD Story published (P2P sources: 1)
-- ↺ catch-up story: published
-- ✅ Quiz Story from H-038
-- ↺ catch-up quiz: published
-- [news] https://cointelegraph.com/rss: 30 items
-- [news] https://www.coindesk.com/arc/outboundfeeds/rss/: 25 items
-- [news] https://decrypt.co/feed: 36 items
-- [news] https://www.theblock.co/rss.xml: 20 items
-- [news] https://cryptoslate.com/feed/: 10 items
-- [news] https://cryptonews.com/news/feed/: 20 items
-- [news] https://bitcoinist.com/feed/: 0 items
-- [news] https://u.today/rss: 94 items
-- [news] 32 fresh items → 2 stories confirmed by ≥2 sources
-- [news] chosen story confirmed by 3: CoinDesk, CryptoSlate, U.Today
-- ✅ News published (3 sources: CoinDesk, CryptoSlate, U.Today): Tether-ն այրել է 4 մլրդ USDT. շուկայում առաջարկը նվազում է
-- ↺ catch-up news: published
