@@ -1,3 +1,38 @@
+**2026-12-01 21:56** `lesson` ✅ published
+- ✅ short A-005 published (14s, kw=True)
+- ✅ Story published
+- [news] https://cointelegraph.com/rss: 30 items
+- [news] https://www.coindesk.com/arc/outboundfeeds/rss/: 25 items
+- [news] https://decrypt.co/feed: 38 items
+- [news] https://www.theblock.co/rss.xml: 20 items
+- [news] https://cryptoslate.com/feed/: 10 items
+- [news] https://cryptonews.com/news/feed/: 20 items
+- [news] https://bitcoinist.com/feed/: 8 items
+- [news] https://u.today/rss: 90 items
+- [news] 80 fresh items → 6 stories confirmed by ≥2 sources
+- [news] chosen story confirmed by 4: Cointelegraph, CoinDesk, The Block, U.Today
+- ✅ News published (4 sources: Cointelegraph, CoinDesk, The Block): Bitcoin-ը վերականգնվում է
+- ↺ catch-up news: published
+- ↺ catch-up giveaway: waiting
+- 🌙 Օրվա ամփոփում · 2026-12-01
+
+✅ Հրապարակվեց՝ 10
+• 12:40 Challenge Story
+• 12:40 Quiz Story
+• 12:40 Reel-ը Story-ում
+• 12:40 Լուր (Story)
+• 12:40 Շուկայի Story
+• 17:39 Լուր (Story)
+• 17:39 Պոստեր
+• 17:39 Փաստ / տերմին Story
+• 19:12 Reel-ը Story-ում
+• 19:12 Վերլուծություն (Reel)
+
+👥 Հետևորդներ՝ 44 (+0 օրում)
+
+Վաղը նույն ժամերին՝ ավտոմատ 🤖
+- ↺ catch-up digest: sent
+---
 **2026-12-01 19:12** `lesson` ✅ published
 - [analysis] BTC S zone=57300.38-57738.54 touches=1 other=62248.91
 - ✅ Analysis Reel BTC published
@@ -180,6 +215,3 @@
 ---
 **2026-11-30 03:23** `digest` ✅ skipped-late
 - ⏰ GitHub started this digest run 330 min late — skipped (the next slot will post)
----
-**2026-11-30 03:20** `lesson` ✅ skipped-quiet
-- 🌙 03:20 — quiet hours, lesson skipped

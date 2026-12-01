@@ -1177,10 +1177,15 @@
    "date": "2026-12-01",
    "hour": 12,
    "topic": "ob"
+  },
+  "A-005": {
+   "media": "18115644914617414",
+   "date": "2026-12-01",
+   "hour": 21
   }
  },
  "palette": {
-  "news": 104
+  "news": 105
  },
  "posted_links": [
   "https://decrypt.co/379365/circle-tether-freeze-stablecoins-bitget-hack",
@@ -1315,7 +1320,11 @@
   "https://cointelegraph.com/news/trump-media-borrows-450m-against-bitcoin-signals-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "https://www.coindesk.com/markets/2026/12/01/trump-media-borrows-usd450-million-against-its-bitcoin-to-pay-off-debt-used-to-buy-btc",
   "https://www.theblock.co/news/business/2026-11-30-trump-media-clears-883-5-million-debt-with-bitcoin-backed-loan-as-wlfi-and-trump-tokens-slide-448153",
-  "https://bitcoinist.com/bitcoin-exchange-reserves-cold-storage/"
+  "https://bitcoinist.com/bitcoin-exchange-reserves-cold-storage/",
+  "https://cointelegraph.com/markets/bitcoin-price-rebounds-biggest-monthly-loss-june-2022?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://www.coindesk.com/markets/2026/12/01/bitcoin-bounces-above-usd61-000-after-worst-month-since-2022-as-etf-outflows-hit-ninth-day",
+  "https://www.theblock.co/news/markets/2026-12-01-bitcoin-flirts-with-60000-after-worst-month-since-june-2022-448213",
+  "https://u.today/bitcoin-wraps-up-worst-etf-month-since-2024"
  ],
  "used_broll": [
   17238361,
@@ -1423,10 +1432,6 @@
  "last_track": "story_mixkit-electropop-870.mp3",
  "last_cta": "save",
  "news_media": [
-  {
-   "media": "18631886788039709",
-   "date": "2026-10-17"
-  },
   {
    "media": "18115299959010930",
    "date": "2026-10-17"
@@ -1685,6 +1690,12 @@
    "media": "17958363291298201",
    "date": "2026-12-01",
    "at": "2026-12-01T17:39:33.592287+04:00",
+   "sources": 4
+  },
+  {
+   "media": "17970309528209655",
+   "date": "2026-12-01",
+   "at": "2026-12-01T21:56:07.443059+04:00",
    "sources": 4
   }
  ],
@@ -2135,7 +2146,6 @@
    "user_mk-house-623.mp3"
   ],
   "moods/tense": [
-   "user_px-into-the-night-drill-20928.mp3",
    "user_mk-mood-tension-676.mp3",
    "user_px-action-trailer-624648.mp3",
    "user_mk-mood-tension-680.mp3",
@@ -2159,7 +2169,7 @@
   "moods/inspire": "user_mk-mood-uplifting-31.mp3",
   "moods/calm": "user_mk-mood-chill-25.mp3",
   "moods/tech": "user_mk-house-371.mp3",
-  "moods/tense": "user_mk-mood-tension-188.mp3",
+  "moods/tense": "user_px-into-the-night-drill-20928.mp3",
   "moods/energy": "user_px-adrenaline-sport-620584.mp3"
  },
  "music_sections": {
@@ -2609,7 +2619,7 @@
  },
  "music_uses": {
   "delayed-flight.mp3": 1,
-  "user_momotmusic-inspiring-reels-406484.mp3": 120,
+  "user_momotmusic-inspiring-reels-406484.mp3": 121,
   "user_the-mountain-tech-corporate-593075.mp3": 17,
   "story_mixkit-electropop-870.mp3": 104,
   "user_the-mountain-finance-background-449885.mp3": 17,
@@ -2653,7 +2663,7 @@
   "user_mk-mood-calm-127.mp3": 4,
   "user_mk-mood-tension-281.mp3": 3,
   "user_px-action-trailer-624648.mp3": 3,
-  "user_px-into-the-night-drill-20928.mp3": 3,
+  "user_px-into-the-night-drill-20928.mp3": 4,
   "user_mk-mood-energetic-80.mp3": 1,
   "user_px-urban-hiphop-beat-623450.mp3": 2,
   "user_px-phonk-reel-614877.mp3": 1,
@@ -2800,6 +2810,11 @@
   "A-004": {
    "media": "17971239483230506",
    "date": "2026-11-30",
+   "kw": true
+  },
+  "A-005": {
+   "media": "18115644914617414",
+   "date": "2026-12-01",
    "kw": true
   }
  },
@@ -3076,7 +3091,7 @@
   "term": 9,
   "num": 9
  },
- "digest_last": "2026-11-30",
+ "digest_last": "2026-12-01",
  "digest_followers": 44,
  "alerts": {
   "BTC": 1795529022.928176,
@@ -4148,5 +4163,5 @@
    "published": "2026-11-28"
   }
  },
- "arm_last": "2026-11-30"
+ "arm_last": "2026-12-01"
 }
