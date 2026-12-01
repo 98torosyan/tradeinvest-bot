@@ -1171,10 +1171,16 @@
    "media": "17971239483230506",
    "date": "2026-11-30",
    "hour": 21
+  },
+  "CL-2026-12-01": {
+   "media": "18140663527647830",
+   "date": "2026-12-01",
+   "hour": 12,
+   "topic": "ob"
   }
  },
  "palette": {
-  "news": 102
+  "news": 103
  },
  "posted_links": [
   "https://decrypt.co/379365/circle-tether-freeze-stablecoins-bitget-hack",
@@ -1302,7 +1308,10 @@
   "https://bitcoinist.com/strategy-metaplanet-msci-removal-bitcoin/",
   "https://bitcoinist.com/trump-media-bitcoin-treasury-debt-test/",
   "https://www.coindesk.com/business/2026/11/30/galaxy-digital-leads-usd103-million-deal-to-help-unfreeze-sky-s-stusds-lending-pool",
-  "https://www.theblock.co/news/defi/2026-11-30-galaxy-led-investors-agree-buy-103-million-sky-replenish-stusds-pool-448105"
+  "https://www.theblock.co/news/defi/2026-11-30-galaxy-led-investors-agree-buy-103-million-sky-replenish-stusds-pool-448105",
+  "https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://decrypt.co/384267/bitcoin-worst-month-since-june-2022-price-crashes",
+  "https://www.theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656"
  ],
  "used_broll": [
   17238361,
@@ -1410,10 +1419,6 @@
  "last_track": "story_mixkit-electropop-870.mp3",
  "last_cta": "save",
  "news_media": [
-  {
-   "media": "18383849005231835",
-   "date": "2026-10-16"
-  },
   {
    "media": "17950722291053883",
    "date": "2026-10-16"
@@ -1669,9 +1674,15 @@
    "date": "2026-11-30",
    "at": "2026-11-30T21:39:32.531521+04:00",
    "sources": 2
+  },
+  {
+   "media": "18117966443025523",
+   "date": "2026-12-01",
+   "at": "2026-12-01T12:40:21.260655+04:00",
+   "sources": 3
   }
  ],
- "quiz_count": 39,
+ "quiz_count": 40,
  "clip_checks": {
   "35464509.mp4": true,
   "35464509.mp4:face": false,
@@ -2058,9 +2069,6 @@
   ],
   "news": [],
   "story": [
-   "user_mk-mood-uplifting-682.mp3",
-   "user_mk-mood-chill-256.mp3",
-   "user_mk-mood-calm-127.mp3",
    "user_mk-mood-uplifting-32.mp3",
    "user_mk-mood-tension-871.mp3",
    "user_mk-mood-energetic-80.mp3",
@@ -2104,7 +2112,6 @@
    "user_mk-mood-tension-676.mp3"
   ],
   "moods/inspire": [
-   "user_mk-mood-uplifting-31.mp3",
    "user_px-cinematic-hiphop-315904.mp3",
    "user_mk-mood-uplifting-1001.mp3",
    "user_px-epic-motivation-618588.mp3",
@@ -2124,7 +2131,6 @@
    "user_mk-house-623.mp3"
   ],
   "moods/tense": [
-   "user_mk-mood-tension-188.mp3",
    "user_px-into-the-night-drill-20928.mp3",
    "user_mk-mood-tension-676.mp3",
    "user_px-action-trailer-624648.mp3",
@@ -2145,11 +2151,11 @@
  "music_last": {
   "lesson": "user_px-gym-phonk-620567.mp3",
   "news": "user_momotmusic-inspiring-reels-406484.mp3",
-  "story": "user_mk-mood-energetic-989.mp3",
-  "moods/inspire": "user_mk-mood-uplifting-32.mp3",
+  "story": "user_mk-mood-calm-127.mp3",
+  "moods/inspire": "user_mk-mood-uplifting-31.mp3",
   "moods/calm": "user_mk-mood-chill-25.mp3",
   "moods/tech": "user_px-house-flying-580004.mp3",
-  "moods/tense": "user_px-dark-suspense-trailer-488322.mp3",
+  "moods/tense": "user_mk-mood-tension-188.mp3",
   "moods/energy": "user_px-adrenaline-sport-620584.mp3"
  },
  "music_sections": {
@@ -2599,7 +2605,7 @@
  },
  "music_uses": {
   "delayed-flight.mp3": 1,
-  "user_momotmusic-inspiring-reels-406484.mp3": 118,
+  "user_momotmusic-inspiring-reels-406484.mp3": 119,
   "user_the-mountain-tech-corporate-593075.mp3": 17,
   "story_mixkit-electropop-870.mp3": 104,
   "user_the-mountain-finance-background-449885.mp3": 17,
@@ -2610,8 +2616,8 @@
   "user_px-trap-instrumental-560466.mp3": 3,
   "user_px-gym-phonk-620567.mp3": 3,
   "user_px-house-flying-580004.mp3": 7,
-  "user_mk-mood-uplifting-682.mp3": 5,
-  "user_mk-mood-uplifting-31.mp3": 4,
+  "user_mk-mood-uplifting-682.mp3": 6,
+  "user_mk-mood-uplifting-31.mp3": 5,
   "user_mk-mood-chill-16.mp3": 2,
   "user_mk-techno-117.mp3": 6,
   "user_mk-mood-tension-680.mp3": 2,
@@ -2631,16 +2637,16 @@
   "user_mk-mood-uplifting-684.mp3": 5,
   "user_mk-mood-uplifting-963.mp3": 5,
   "user_mk-house-371.mp3": 5,
-  "user_mk-mood-chill-256.mp3": 3,
+  "user_mk-mood-chill-256.mp3": 4,
   "user_mk-techno-162.mp3": 5,
   "user_mk-mood-tension-871.mp3": 3,
   "user_mk-mood-tension-676.mp3": 2,
   "user_mk-mood-calm-443.mp3": 3,
-  "user_mk-mood-tension-188.mp3": 2,
+  "user_mk-mood-tension-188.mp3": 3,
   "user_mk-mood-chill-25.mp3": 3,
   "user_px-dark-suspense-trailer-488322.mp3": 4,
   "user_mk-mood-tension-565.mp3": 3,
-  "user_mk-mood-calm-127.mp3": 3,
+  "user_mk-mood-calm-127.mp3": 4,
   "user_mk-mood-tension-281.mp3": 3,
   "user_px-action-trailer-624648.mp3": 3,
   "user_px-into-the-night-drill-20928.mp3": 3,
@@ -2793,7 +2799,7 @@
    "kw": true
   }
  },
- "shorts_last": "2026-11-30",
+ "shorts_last": "2026-12-01",
  "stories_pack_done": [
   "Story_1_Sksir_1.jpg",
   "Story_1_Sksir_2.jpg",
@@ -2989,8 +2995,8 @@
  },
  "edu_carousel_last": "2026-11-30",
  "challenge30": {
-  "day": 26,
-  "last": "2026-11-30"
+  "day": 27,
+  "last": "2026-12-01"
  },
  "posters_done": {
   "P-01": {
@@ -4112,16 +4118,17 @@
    "followers": 44
   }
  ],
- "chart_lesson_n": 4,
+ "chart_lesson_n": 5,
  "chart_lessons_used": [
   "sweep:BTC:1795435200",
   "bos:ETH:1795176000",
   "fib:GOLD:1788235200",
-  "pinbar:ETH:1794542400"
+  "pinbar:ETH:1794542400",
+  "ob:BTC:1793793600"
  ],
- "story_last": "2026-11-30",
- "amd_last": "2026-11-30",
- "quiz_last": "2026-11-30",
+ "story_last": "2026-12-01",
+ "amd_last": "2026-12-01",
+ "quiz_last": "2026-12-01",
  "giveaways": {
   "GA-1": {
    "media": "18137554336741595",

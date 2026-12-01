@@ -1,3 +1,30 @@
+**2026-12-01 12:40** `lesson` ✅ published
+- ✅ Challenge Story day 27/30
+- ↺ catch-up challenge: published
+- [market] src_stooq failed: could not convert string to float: 'e.encode(c+n))'
+- [market] SPX row dropped, sources: {'yahoo': 7344.73}
+- ✅ Market Story published
+- [market] src_stooq failed: could not convert string to float: 'e.encode(c+n))'
+- [market] SPX row dropped, sources: {'yahoo': 7344.73}
+- [market] p2p_bybit failed: HTTPSConnectionPool(host='api2.bybit.com', port=443): Read timed out. (read timeout=20)
+- [amd] usd [360.176988, 360.22581237] p2p [364.27]
+- ✅ AMD Story published (P2P sources: 1)
+- ↺ catch-up story: published
+- ✅ Quiz Story from H-040
+- ↺ catch-up quiz: published
+- [news] https://cointelegraph.com/rss: 30 items
+- [news] https://www.coindesk.com/arc/outboundfeeds/rss/: 25 items
+- [news] https://decrypt.co/feed: 37 items
+- [news] https://www.theblock.co/rss.xml: 19 items
+- [news] https://cryptoslate.com/feed/: 10 items
+- [news] https://cryptonews.com/news/feed/: 20 items
+- [news] https://bitcoinist.com/feed/: 8 items
+- [news] https://u.today/rss: 92 items
+- [news] 66 fresh items → 6 stories confirmed by ≥2 sources
+- [news] chosen story confirmed by 3: Cointelegraph, Decrypt, The Block
+- ✅ News published (3 sources: Cointelegraph, Decrypt, The Block): Bitcoin ETF-ներն արձանագրել են պատմության ամենավատ ամիսը
+- ↺ catch-up news: published
+---
 **2026-12-01 12:30** `news` ✅ skipped-late
 - ⏰ GitHub started this news run 864 min late — skipped (the next slot will post)
 ---
@@ -134,6 +161,3 @@
 ---
 **2026-11-30 01:28** `analysis` ✅ skipped-quiet
 - 🌙 01:28 — quiet hours, analysis skipped
----
-**2026-11-30 01:15** `weekly` ✅ skipped-quiet
-- 🌙 01:15 — quiet hours, weekly skipped
