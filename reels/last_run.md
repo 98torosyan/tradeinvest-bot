@@ -1,3 +1,6 @@
+**2026-12-01 05:50** `fact` ✅ skipped-quiet
+- 🌙 05:50 — quiet hours, fact skipped
+---
 **2026-12-01 04:01** `carousel` ✅ skipped-quiet
 - 🌙 04:01 — quiet hours, carousel skipped
 ---
@@ -168,6 +171,3 @@
 
 Վաղը նույն ժամերին՝ ավտոմատ 🤖
 - ↺ catch-up digest: sent
----
-**2026-11-29 21:09** `lesson` ✅ skipped-late
-- ⏰ GitHub started this lesson run 512 min late — skipped (the next slot will post)
