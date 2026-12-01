@@ -1,3 +1,24 @@
+**2026-12-01 17:39** `analysis` ✅ moved
+- ℹ️ the analysis Reel moved to 19:07
+- ✅ Poster P-15 published
+- ↺ catch-up poster: published
+- ✅ Daily num Story
+- ↺ catch-up fact: published
+- [news] https://cointelegraph.com/rss: 30 items
+- [news] https://www.coindesk.com/arc/outboundfeeds/rss/: 25 items
+- [news] https://decrypt.co/feed: 38 items
+- [news] https://www.theblock.co/rss.xml: 19 items
+- [news] https://cryptoslate.com/feed/: 10 items
+- [news] https://cryptonews.com/news/feed/: 20 items
+- [news] https://bitcoinist.com/feed/: 8 items
+- [news] https://u.today/rss: 92 items
+- [news] 73 fresh items → 6 stories confirmed by ≥2 sources
+- [news] chosen story confirmed by 4: Cointelegraph, CoinDesk, The Block, Bitcoinist
+- ✅ News published (4 sources: Cointelegraph, CoinDesk, The Block): Trump Media-ն վարկ է վերցրել Bitcoin-ի գրավով
+- ↺ catch-up news: published
+- ↺ catch-up giveaway: waiting
+- ↺ catch-up research: not-today
+---
 **2026-12-01 12:40** `lesson` ✅ published
 - ✅ Challenge Story day 27/30
 - ↺ catch-up challenge: published
@@ -158,6 +179,3 @@
 ---
 **2026-11-30 02:09** `lesson` ✅ skipped-quiet
 - 🌙 02:09 — quiet hours, lesson skipped
----
-**2026-11-30 01:28** `analysis` ✅ skipped-quiet
-- 🌙 01:28 — quiet hours, analysis skipped
