@@ -1,3 +1,6 @@
+**2026-12-02 11:14** `quiz` ✅ skipped-late
+- ⏰ GitHub started this quiz run 1298 min late — skipped (the next slot will post)
+---
 **2026-12-02 10:07** `lesson` ✅ skipped-late
 - ⏰ GitHub started this lesson run 750 min late — skipped (the next slot will post)
 ---
@@ -172,6 +175,3 @@
 
 Վաղը նույն ժամերին՝ ավտոմատ 🤖
 - ↺ catch-up digest: sent
----
-**2026-11-30 20:07** `story` ✅ skipped-late
-- ⏰ GitHub started this story run 691 min late — skipped (the next slot will post)
