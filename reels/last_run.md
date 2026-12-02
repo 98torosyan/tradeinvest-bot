@@ -1,3 +1,24 @@
+**2026-12-02 17:39** `analysis` ✅ moved
+- ℹ️ the analysis Reel moved to 19:07
+- ✅ Carousel C-07 published (8 slides)
+- ↺ catch-up carousel: published
+- ✅ Daily fact Story
+- ↺ catch-up fact: published
+- [news] https://cointelegraph.com/rss: 30 items
+- [news] https://www.coindesk.com/arc/outboundfeeds/rss/: 25 items
+- [news] https://decrypt.co/feed: 37 items
+- [news] https://www.theblock.co/rss.xml: 20 items
+- [news] https://cryptoslate.com/feed/: 10 items
+- [news] https://cryptonews.com/news/feed/: 20 items
+- [news] https://bitcoinist.com/feed/: 8 items
+- [news] https://u.today/rss: 88 items
+- [news] 72 fresh items → 6 stories confirmed by ≥2 sources
+- [news] chosen story confirmed by 2: CoinDesk, The Block
+- ✅ News published (2 sources: CoinDesk, The Block): ԱՄՆ Սենատի հանձնաժողովը հաստատել է SEC-ի թեկնածուներին
+- ↺ catch-up news: published
+- ↺ catch-up giveaway: waiting
+- ↺ catch-up research: not-today
+---
 **2026-12-02 17:31** `lesson` ✅ skipped-late
 - ⏰ GitHub started this lesson run 1344 min late — skipped (the next slot will post)
 ---
@@ -159,6 +180,3 @@
 ---
 **2026-12-01 05:50** `fact` ✅ skipped-quiet
 - 🌙 05:50 — quiet hours, fact skipped
----
-**2026-12-01 04:01** `carousel` ✅ skipped-quiet
-- 🌙 04:01 — quiet hours, carousel skipped
