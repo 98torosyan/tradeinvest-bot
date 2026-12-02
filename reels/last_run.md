@@ -1,3 +1,6 @@
+**2026-12-02 17:31** `lesson` ✅ skipped-late
+- ⏰ GitHub started this lesson run 1344 min late — skipped (the next slot will post)
+---
 **2026-12-02 15:59** `analysis` ✅ skipped-late
 - ⏰ GitHub started this analysis run 1342 min late — skipped (the next slot will post)
 ---
@@ -159,6 +162,3 @@
 ---
 **2026-12-01 04:01** `carousel` ✅ skipped-quiet
 - 🌙 04:01 — quiet hours, carousel skipped
----
-**2026-12-01 02:53** `quiz` ✅ skipped-quiet
-- 🌙 02:53 — quiet hours, quiz skipped
