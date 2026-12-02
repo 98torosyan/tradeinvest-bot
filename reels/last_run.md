@@ -1,3 +1,6 @@
+**2026-12-02 13:15** `poster` ✅ skipped-late
+- ⏰ GitHub started this poster run 1329 min late — skipped (the next slot will post)
+---
 **2026-12-02 12:39** `lesson` ✅ published
 - ✅ Challenge Story day 28/30
 - ↺ catch-up challenge: published
@@ -159,6 +162,3 @@
 ---
 **2026-11-30 23:41** `news` ✅ skipped-late
 - ⏰ GitHub started this news run 785 min late — skipped (the next slot will post)
----
-**2026-11-30 23:00** `challenge` ✅ skipped-late
-- ⏰ GitHub started this challenge run 774 min late — skipped (the next slot will post)
