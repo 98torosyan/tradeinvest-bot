@@ -1,3 +1,38 @@
+**2026-12-02 21:39** `lesson` ✅ published
+- ✅ short A-006 published (17s, kw=True)
+- ✅ Story published
+- [news] https://cointelegraph.com/rss: 30 items
+- [news] https://www.coindesk.com/arc/outboundfeeds/rss/: 25 items
+- [news] https://decrypt.co/feed: 37 items
+- [news] https://www.theblock.co/rss.xml: 20 items
+- [news] https://cryptoslate.com/feed/: 10 items
+- [news] https://cryptonews.com/news/feed/: 20 items
+- [news] https://bitcoinist.com/feed/: 8 items
+- [news] https://u.today/rss: 88 items
+- [news] 83 fresh items → 6 stories confirmed by ≥2 sources
+- [news] chosen story confirmed by 4: Cointelegraph, Decrypt, The Block, Cryptonews
+- ✅ News published (4 sources: Cointelegraph, Decrypt, The Block): OCC-ը կուսումնասիրի World Liberty Financial-ի USD1 սթեյբլքոինը
+- ↺ catch-up news: published
+- ↺ catch-up giveaway: waiting
+- 🌙 Օրվա ամփոփում · 2026-12-02
+
+✅ Հրապարակվեց՝ 10
+• 12:39 Challenge Story
+• 12:39 Quiz Story
+• 12:39 Reel-ը Story-ում
+• 12:39 Լուր (Story)
+• 12:39 Շուկայի Story
+• 17:39 Լուր (Story)
+• 17:39 Կարուսել
+• 17:39 Փաստ / տերմին Story
+• 19:17 Reel-ը Story-ում
+• 19:17 Վերլուծություն (Reel)
+
+👥 Հետևորդներ՝ 45 (+1 օրում)
+
+Վաղը նույն ժամերին՝ ավտոմատ 🤖
+- ↺ catch-up digest: sent
+---
 **2026-12-02 19:17** `lesson` ✅ published
 - [analysis] GOLD S zone=3425.20-3488.48 touches=1 other=3731.30
 - ✅ Analysis Reel GOLD published
@@ -181,6 +216,3 @@
 ---
 **2026-12-01 12:30** `news` ✅ skipped-late
 - ⏰ GitHub started this news run 864 min late — skipped (the next slot will post)
----
-**2026-12-01 11:57** `digest` ✅ skipped-late
-- ⏰ GitHub started this digest run 844 min late — skipped (the next slot will post)

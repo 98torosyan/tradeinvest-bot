@@ -1188,10 +1188,15 @@
    "date": "2026-12-02",
    "hour": 12,
    "topic": "rsi"
+  },
+  "A-006": {
+   "media": "17969177073235979",
+   "date": "2026-12-02",
+   "hour": 21
   }
  },
  "palette": {
-  "news": 107
+  "news": 108
  },
  "posted_links": [
   "https://decrypt.co/379365/circle-tether-freeze-stablecoins-bitget-hack",
@@ -1335,7 +1340,11 @@
   "https://cryptonews.com/news/xrpl-lending-votes-withdrawn-formal-verification/",
   "https://u.today/ripple-withdraws-support-for-major-xrp-ledger-lending-amendments",
   "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation",
-  "https://www.theblock.co/news/regulation/2026-12-01-senate-panel-advances-trump-sec-nominees-johnson-levine-full-senate-vote-448324"
+  "https://www.theblock.co/news/regulation/2026-12-01-senate-panel-advances-trump-sec-nominees-johnson-levine-full-senate-vote-448324",
+  "https://cointelegraph.com/news/occ-trump-usd1-world-liberty-scrutiny?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://decrypt.co/384406/occ-to-look-into-world-libertys-usd1-depeg-comptroller-tells-congress",
+  "https://www.theblock.co/news/regulation/2026-12-02-us-occ-world-liberty-usd1-stablecoin-depegging-dolomite-448986",
+  "https://cryptonews.com/news/occ-assessment-cut-genius-act-fees/"
  ],
  "used_broll": [
   17238361,
@@ -1443,10 +1452,6 @@
  "last_track": "story_mixkit-electropop-870.mp3",
  "last_cta": "save",
  "news_media": [
-  {
-   "media": "18112567049018275",
-   "date": "2026-10-18"
-  },
   {
    "media": "17940242286385491",
    "date": "2026-10-18"
@@ -1712,6 +1717,12 @@
    "date": "2026-12-02",
    "at": "2026-12-02T17:39:26.558855+04:00",
    "sources": 2
+  },
+  {
+   "media": "17998626048064154",
+   "date": "2026-12-02",
+   "at": "2026-12-02T21:39:24.314918+04:00",
+   "sources": 4
   }
  ],
  "quiz_count": 41,
@@ -2155,7 +2166,6 @@
    "user_mk-house-623.mp3"
   ],
   "moods/tense": [
-   "user_px-action-trailer-624648.mp3",
    "user_mk-mood-tension-680.mp3",
    "user_px-danger-music-620575.mp3",
    "user_px-trap-instrumental-560466.mp3"
@@ -2177,7 +2187,7 @@
   "moods/inspire": "user_px-cinematic-hiphop-315904.mp3",
   "moods/calm": "user_mk-mood-calm-682.mp3",
   "moods/tech": "user_mk-techno-162.mp3",
-  "moods/tense": "user_mk-mood-tension-676.mp3",
+  "moods/tense": "user_px-action-trailer-624648.mp3",
   "moods/energy": "user_px-adrenaline-sport-620584.mp3"
  },
  "music_sections": {
@@ -2627,7 +2637,7 @@
  },
  "music_uses": {
   "delayed-flight.mp3": 1,
-  "user_momotmusic-inspiring-reels-406484.mp3": 123,
+  "user_momotmusic-inspiring-reels-406484.mp3": 124,
   "user_the-mountain-tech-corporate-593075.mp3": 17,
   "story_mixkit-electropop-870.mp3": 104,
   "user_the-mountain-finance-background-449885.mp3": 17,
@@ -2670,7 +2680,7 @@
   "user_mk-mood-tension-565.mp3": 3,
   "user_mk-mood-calm-127.mp3": 4,
   "user_mk-mood-tension-281.mp3": 3,
-  "user_px-action-trailer-624648.mp3": 3,
+  "user_px-action-trailer-624648.mp3": 4,
   "user_px-into-the-night-drill-20928.mp3": 4,
   "user_mk-mood-energetic-80.mp3": 2,
   "user_px-urban-hiphop-beat-623450.mp3": 2,
@@ -2823,6 +2833,11 @@
   "A-005": {
    "media": "18115644914617414",
    "date": "2026-12-01",
+   "kw": true
+  },
+  "A-006": {
+   "media": "17969177073235979",
+   "date": "2026-12-02",
    "kw": true
   }
  },
@@ -3108,8 +3123,8 @@
   "term": 9,
   "num": 9
  },
- "digest_last": "2026-12-01",
- "digest_followers": 44,
+ "digest_last": "2026-12-02",
+ "digest_followers": 45,
  "alerts": {
   "BTC": 1795529022.928176,
   "ETH": 1795529022.928176
@@ -4181,5 +4196,5 @@
    "published": "2026-11-28"
   }
  },
- "arm_last": "2026-12-01"
+ "arm_last": "2026-12-02"
 }
