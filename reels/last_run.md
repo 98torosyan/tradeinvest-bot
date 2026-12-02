@@ -1,3 +1,6 @@
+**2026-12-02 18:40** `digest` ✅ skipped-late
+- ⏰ GitHub started this digest run 1247 min late — skipped (the next slot will post)
+---
 **2026-12-02 17:39** `analysis` ✅ moved
 - ℹ️ the analysis Reel moved to 19:07
 - ✅ Carousel C-07 published (8 slides)
@@ -177,6 +180,3 @@
 ---
 **2026-12-01 08:10** `analysis` ✅ skipped-quiet
 - 🌙 08:10 — quiet hours, analysis skipped
----
-**2026-12-01 05:50** `fact` ✅ skipped-quiet
-- 🌙 05:50 — quiet hours, fact skipped
