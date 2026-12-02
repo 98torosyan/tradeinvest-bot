@@ -1,3 +1,6 @@
+**2026-12-02 09:43** `monthly` ✅ skipped-late
+- ⏰ GitHub started this monthly run 1297 min late — skipped (the next slot will post)
+---
 **2026-12-02 07:27** `news` ✅ skipped-quiet
 - 🌙 07:27 — quiet hours, news skipped
 ---
@@ -176,24 +179,3 @@
 - ✅ Story published
 - ℹ️ news: the last one is less than 2 h old
 - ↺ catch-up news: skipped
----
-**2026-11-30 17:39** `analysis` ✅ moved
-- ℹ️ the analysis Reel moved to 19:07
-- ✅ Carousel C-06 published (7 slides)
-- ↺ catch-up carousel: published
-- ✅ Daily term Story
-- ↺ catch-up fact: published
-- [news] https://cointelegraph.com/rss: 30 items
-- [news] https://www.coindesk.com/arc/outboundfeeds/rss/: 25 items
-- [news] https://decrypt.co/feed: 36 items
-- [news] https://www.theblock.co/rss.xml: 20 items
-- [news] https://cryptoslate.com/feed/: 10 items
-- [news] https://cryptonews.com/news/feed/: 20 items
-- [news] https://bitcoinist.com/feed/: 8 items
-- [news] https://u.today/rss: 94 items
-- [news] 57 fresh items → 3 stories confirmed by ≥2 sources
-- [news] chosen story confirmed by 5: Cointelegraph, CoinDesk, Decrypt, The Block, Bitcoinist
-- ✅ News published (5 sources: Cointelegraph, CoinDesk, Decrypt): Strategy-ն գնել է 1,195 Bitcoin՝ $71.5 միլիոնով
-- ↺ catch-up news: published
-- ↺ catch-up giveaway: waiting
-- ↺ catch-up research: no-APIFY_TOKEN
