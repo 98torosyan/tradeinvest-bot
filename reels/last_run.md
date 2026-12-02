@@ -1,3 +1,6 @@
+**2026-12-02 06:07** `challenge` ✅ skipped-quiet
+- 🌙 06:07 — quiet hours, challenge skipped
+---
 **2026-12-02 03:05** `story` ✅ skipped-quiet
 - 🌙 03:05 — quiet hours, story skipped
 ---
@@ -212,6 +215,3 @@
 - ✅ Quiz Story from H-039
 - ↺ catch-up quiz: published
 - ⚠️ catch-up news failed: Gemini failed: gemini-flash-latest: HTTP 503 | gemini-flash-lite-latest: HTTP 503 | gemini-flash-lite-latest: HTTP 503 | gemini-flash-lite-latest: HTTP 503
----
-**2026-11-30 04:03** `news` ✅ skipped-quiet
-- 🌙 04:03 — quiet hours, news skipped
