@@ -1,3 +1,6 @@
+**2026-12-02 10:07** `lesson` ✅ skipped-late
+- ⏰ GitHub started this lesson run 750 min late — skipped (the next slot will post)
+---
 **2026-12-02 09:43** `monthly` ✅ skipped-late
 - ⏰ GitHub started this monthly run 1297 min late — skipped (the next slot will post)
 ---
@@ -172,10 +175,3 @@
 ---
 **2026-11-30 20:07** `story` ✅ skipped-late
 - ⏰ GitHub started this story run 691 min late — skipped (the next slot will post)
----
-**2026-11-30 19:09** `lesson` ✅ published
-- [analysis] GOLD S zone=3425.20-3491.96 touches=1 other=3731.30
-- ✅ Analysis Reel GOLD published
-- ✅ Story published
-- ℹ️ news: the last one is less than 2 h old
-- ↺ catch-up news: skipped
