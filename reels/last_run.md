@@ -1,3 +1,7 @@
+**2026-12-03 19:09** `lesson` ❌ failed
+- [analysis] ETH S zone=1505.87-1526.22 touches=1 other=1845.07
+- ❌ lesson սխալ՝ InstagramPublishError: container 18138706447805088 did not finish within 300s
+---
 **2026-12-03 19:01** `fact` ✅ skipped-late
 - ⏰ GitHub started this fact run 175 min late — skipped (the next slot will post)
 ---
@@ -181,6 +185,3 @@
 ---
 **2026-12-02 11:14** `quiz` ✅ skipped-late
 - ⏰ GitHub started this quiz run 1298 min late — skipped (the next slot will post)
----
-**2026-12-02 10:07** `lesson` ✅ skipped-late
-- ⏰ GitHub started this lesson run 750 min late — skipped (the next slot will post)
