@@ -1,3 +1,6 @@
+**2026-12-03 16:01** `quiz` ✅ skipped-late
+- ⏰ GitHub started this quiz run 144 min late — skipped (the next slot will post)
+---
 **2026-12-03 14:37** `lesson` ✅ skipped-late
 - ⏰ GitHub started this lesson run 121 min late — skipped (the next slot will post)
 ---
@@ -163,6 +166,3 @@
 ---
 **2026-12-02 06:07** `challenge` ✅ skipped-quiet
 - 🌙 06:07 — quiet hours, challenge skipped
----
-**2026-12-02 03:05** `story` ✅ skipped-quiet
-- 🌙 03:05 — quiet hours, story skipped
