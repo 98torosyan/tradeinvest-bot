@@ -1,3 +1,6 @@
+**2026-12-03 14:37** `lesson` ✅ skipped-late
+- ⏰ GitHub started this lesson run 121 min late — skipped (the next slot will post)
+---
 **2026-12-03 12:39** `lesson` ✅ published
 - [chart-lesson] retest BTC 14.11.2026 {'fav': 5.7, 'adv': 0.7, 'end': 1.1, 'worked': True}
 - ✅ Chart lesson published: retest on BTC (14.11.2026)
@@ -163,38 +166,3 @@
 ---
 **2026-12-02 03:05** `story` ✅ skipped-quiet
 - 🌙 03:05 — quiet hours, story skipped
----
-**2026-12-01 21:56** `lesson` ✅ published
-- ✅ short A-005 published (14s, kw=True)
-- ✅ Story published
-- [news] https://cointelegraph.com/rss: 30 items
-- [news] https://www.coindesk.com/arc/outboundfeeds/rss/: 25 items
-- [news] https://decrypt.co/feed: 38 items
-- [news] https://www.theblock.co/rss.xml: 20 items
-- [news] https://cryptoslate.com/feed/: 10 items
-- [news] https://cryptonews.com/news/feed/: 20 items
-- [news] https://bitcoinist.com/feed/: 8 items
-- [news] https://u.today/rss: 90 items
-- [news] 80 fresh items → 6 stories confirmed by ≥2 sources
-- [news] chosen story confirmed by 4: Cointelegraph, CoinDesk, The Block, U.Today
-- ✅ News published (4 sources: Cointelegraph, CoinDesk, The Block): Bitcoin-ը վերականգնվում է
-- ↺ catch-up news: published
-- ↺ catch-up giveaway: waiting
-- 🌙 Օրվա ամփոփում · 2026-12-01
-
-✅ Հրապարակվեց՝ 10
-• 12:40 Challenge Story
-• 12:40 Quiz Story
-• 12:40 Reel-ը Story-ում
-• 12:40 Լուր (Story)
-• 12:40 Շուկայի Story
-• 17:39 Լուր (Story)
-• 17:39 Պոստեր
-• 17:39 Փաստ / տերմին Story
-• 19:12 Reel-ը Story-ում
-• 19:12 Վերլուծություն (Reel)
-
-👥 Հետևորդներ՝ 44 (+0 օրում)
-
-Վաղը նույն ժամերին՝ ավտոմատ 🤖
-- ↺ catch-up digest: sent
