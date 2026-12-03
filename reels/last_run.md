@@ -1,3 +1,16 @@
+**2026-12-03 12:09** `news` ✅ published
+- [news] https://cointelegraph.com/rss: 30 items
+- [news] https://www.coindesk.com/arc/outboundfeeds/rss/: 25 items
+- [news] https://decrypt.co/feed: 37 items
+- [news] https://www.theblock.co/rss.xml: 20 items
+- [news] https://cryptoslate.com/feed/: 10 items
+- [news] https://cryptonews.com/news/feed/: 20 items
+- [news] https://bitcoinist.com/feed/: 8 items
+- [news] https://u.today/rss: 88 items
+- [news] 75 fresh items → 6 stories confirmed by ≥2 sources
+- [news] chosen story confirmed by 3: Cointelegraph, Decrypt, The Block
+- ✅ News published (3 sources: Cointelegraph, Decrypt, The Block): NSA-ն հորդորում է անցնել քվանտադիմացկուն պաշտպանության
+---
 **2026-12-03 11:02** `challenge` ✅ published
 - ✅ Challenge Story day 29/30
 ---
@@ -171,24 +184,3 @@
 - ✅ Story published
 - ℹ️ news: the last one is less than 2 h old
 - ↺ catch-up news: skipped
----
-**2026-12-01 17:39** `analysis` ✅ moved
-- ℹ️ the analysis Reel moved to 19:07
-- ✅ Poster P-15 published
-- ↺ catch-up poster: published
-- ✅ Daily num Story
-- ↺ catch-up fact: published
-- [news] https://cointelegraph.com/rss: 30 items
-- [news] https://www.coindesk.com/arc/outboundfeeds/rss/: 25 items
-- [news] https://decrypt.co/feed: 38 items
-- [news] https://www.theblock.co/rss.xml: 19 items
-- [news] https://cryptoslate.com/feed/: 10 items
-- [news] https://cryptonews.com/news/feed/: 20 items
-- [news] https://bitcoinist.com/feed/: 8 items
-- [news] https://u.today/rss: 92 items
-- [news] 73 fresh items → 6 stories confirmed by ≥2 sources
-- [news] chosen story confirmed by 4: Cointelegraph, CoinDesk, The Block, Bitcoinist
-- ✅ News published (4 sources: Cointelegraph, CoinDesk, The Block): Trump Media-ն վարկ է վերցրել Bitcoin-ի գրավով
-- ↺ catch-up news: published
-- ↺ catch-up giveaway: waiting
-- ↺ catch-up research: not-today
