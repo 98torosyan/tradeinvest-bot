@@ -1207,7 +1207,7 @@
   }
  },
  "palette": {
-  "news": 110
+  "news": 111
  },
  "posted_links": [
   "https://decrypt.co/379365/circle-tether-freeze-stablecoins-bitget-hack",
@@ -1360,7 +1360,10 @@
   "https://decrypt.co/384450/nsa-urges-post-quantum-cryptography-ai-discoveries",
   "https://www.theblock.co/news/ecosystems/2026-12-02-nsa-urges-faster-post-quantum-shift-as-crypto-weighs-anthropics-lattice-research-449534",
   "https://cointelegraph.com/news/metaplanet-expands-us-bitcoin-treasury-market-superplanet?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "https://cryptoslate.com/why-a-stronger-yen-could-put-pressure-on-bitcoin/"
+  "https://cryptoslate.com/why-a-stronger-yen-could-put-pressure-on-bitcoin/",
+  "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan",
+  "https://www.theblock.co/news/business/2026-12-03-trump-media-borrowed-450-million-from-coinbase-and-blockchain-com-to-pay-off-883-5-million-in-debt-filing-449605"
  ],
  "used_broll": [
   17238361,
@@ -1468,10 +1471,6 @@
  "last_track": "story_mixkit-electropop-870.mp3",
  "last_cta": "save",
  "news_media": [
-  {
-   "media": "18096395987451716",
-   "date": "2026-10-19"
-  },
   {
    "media": "18027505877872850",
    "date": "2026-10-20"
@@ -1743,6 +1742,12 @@
    "date": "2026-12-03",
    "at": "2026-12-03T17:40:03.984466+04:00",
    "sources": 2
+  },
+  {
+   "media": "18324717124303773",
+   "date": "2026-12-03",
+   "at": "2026-12-03T23:30:45.472163+04:00",
+   "sources": 3
   }
  ],
  "quiz_count": 42,
@@ -2649,7 +2654,7 @@
  },
  "music_uses": {
   "delayed-flight.mp3": 1,
-  "user_momotmusic-inspiring-reels-406484.mp3": 126,
+  "user_momotmusic-inspiring-reels-406484.mp3": 127,
   "user_the-mountain-tech-corporate-593075.mp3": 17,
   "story_mixkit-electropop-870.mp3": 104,
   "user_the-mountain-finance-background-449885.mp3": 17,
