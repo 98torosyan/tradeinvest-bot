@@ -1,3 +1,24 @@
+**2026-12-03 12:39** `lesson` ✅ published
+- [chart-lesson] retest BTC 14.11.2026 {'fav': 5.7, 'adv': 0.7, 'end': 1.1, 'worked': True}
+- ✅ Chart lesson published: retest on BTC (14.11.2026)
+- ✅ question comment added
+- ✅ Story published
+- ℹ️ challenge story already published today
+- ↺ catch-up challenge: skipped
+- [market] src_stooq failed: could not convert string to float: 'e.encode(c+n))'
+- [market] SPX row dropped, sources: {'yahoo': 7401.26}
+- ✅ Market Story published
+- [market] src_stooq failed: could not convert string to float: 'e.encode(c+n))'
+- [market] SPX row dropped, sources: {'yahoo': 7401.26}
+- [market] p2p_bybit failed: HTTPSConnectionPool(host='api2.bybit.com', port=443): Read timed out. (read timeout=20)
+- [amd] usd [359.936304, 360.01881469] p2p [362.4]
+- ✅ AMD Story published (P2P sources: 1)
+- ↺ catch-up story: published
+- ✅ Quiz Story from H-042
+- ↺ catch-up quiz: published
+- ℹ️ news: the last one is less than 2 h old
+- ↺ catch-up news: skipped
+---
 **2026-12-03 12:09** `news` ✅ published
 - [news] https://cointelegraph.com/rss: 30 items
 - [news] https://www.coindesk.com/arc/outboundfeeds/rss/: 25 items
@@ -177,10 +198,3 @@
 
 Վաղը նույն ժամերին՝ ավտոմատ 🤖
 - ↺ catch-up digest: sent
----
-**2026-12-01 19:12** `lesson` ✅ published
-- [analysis] BTC S zone=57300.38-57738.54 touches=1 other=62248.91
-- ✅ Analysis Reel BTC published
-- ✅ Story published
-- ℹ️ news: the last one is less than 2 h old
-- ↺ catch-up news: skipped
