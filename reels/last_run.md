@@ -1,3 +1,6 @@
+**2026-12-03 08:16** `story` ✅ skipped-quiet
+- 🌙 08:16 — quiet hours, story skipped
+---
 **2026-12-02 21:39** `lesson` ✅ published
 - ✅ short A-006 published (17s, kw=True)
 - ✅ Story published
@@ -213,6 +216,3 @@
 - [news] chosen story confirmed by 3: Cointelegraph, Decrypt, The Block
 - ✅ News published (3 sources: Cointelegraph, Decrypt, The Block): Bitcoin ETF-ներն արձանագրել են պատմության ամենավատ ամիսը
 - ↺ catch-up news: published
----
-**2026-12-01 12:30** `news` ✅ skipped-late
-- ⏰ GitHub started this news run 864 min late — skipped (the next slot will post)
