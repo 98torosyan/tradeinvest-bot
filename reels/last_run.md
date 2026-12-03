@@ -1,3 +1,6 @@
+**2026-12-03 21:12** `lesson` ✅ skipped-late
+- ⏰ GitHub started this lesson run 126 min late — skipped (the next slot will post)
+---
 **2026-12-03 20:04** `analysis` ✅ skipped-late
 - ⏰ GitHub started this analysis run 148 min late — skipped (the next slot will post)
 ---
@@ -158,30 +161,3 @@
 ---
 **2026-12-02 13:15** `poster` ✅ skipped-late
 - ⏰ GitHub started this poster run 1329 min late — skipped (the next slot will post)
----
-**2026-12-02 12:39** `lesson` ✅ published
-- ✅ Challenge Story day 28/30
-- ↺ catch-up challenge: published
-- [market] src_stooq failed: could not convert string to float: 'e.encode(c+n))'
-- [market] SPX row dropped, sources: {'yahoo': 7404.2}
-- ✅ Market Story published
-- [market] src_stooq failed: could not convert string to float: 'e.encode(c+n))'
-- [market] SPX row dropped, sources: {'yahoo': 7404.2}
-- [market] p2p_bybit failed: HTTPSConnectionPool(host='api2.bybit.com', port=443): Read timed out. (read timeout=20)
-- [amd] usd [360.003759, 360.23654534] p2p [361.96]
-- ✅ AMD Story published (P2P sources: 1)
-- ↺ catch-up story: published
-- ✅ Quiz Story from H-041
-- ↺ catch-up quiz: published
-- [news] https://cointelegraph.com/rss: 30 items
-- [news] https://www.coindesk.com/arc/outboundfeeds/rss/: 25 items
-- [news] https://decrypt.co/feed: 37 items
-- [news] https://www.theblock.co/rss.xml: 20 items
-- [news] https://cryptoslate.com/feed/: 10 items
-- [news] https://cryptonews.com/news/feed/: 20 items
-- [news] https://bitcoinist.com/feed/: 8 items
-- [news] https://u.today/rss: 89 items
-- [news] 71 fresh items → 6 stories confirmed by ≥2 sources
-- [news] chosen story confirmed by 3: CoinDesk, Cryptonews, U.Today
-- ✅ News published (3 sources: CoinDesk, Cryptonews, U.Today): Ripple-ը հետ է կանչել XRP Ledger վարկավորման նախագիծը
-- ↺ catch-up news: published
