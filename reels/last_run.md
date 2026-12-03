@@ -1,3 +1,6 @@
+**2026-12-03 19:01** `fact` ✅ skipped-late
+- ⏰ GitHub started this fact run 175 min late — skipped (the next slot will post)
+---
 **2026-12-03 17:40** `analysis` ✅ moved
 - ℹ️ the analysis Reel moved to 19:07
 - ✅ Poster P-16 published
@@ -181,6 +184,3 @@
 ---
 **2026-12-02 10:07** `lesson` ✅ skipped-late
 - ⏰ GitHub started this lesson run 750 min late — skipped (the next slot will post)
----
-**2026-12-02 09:43** `monthly` ✅ skipped-late
-- ⏰ GitHub started this monthly run 1297 min late — skipped (the next slot will post)
