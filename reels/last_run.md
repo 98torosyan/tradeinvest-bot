@@ -1,3 +1,6 @@
+**2026-12-03 20:04** `analysis` ✅ skipped-late
+- ⏰ GitHub started this analysis run 148 min late — skipped (the next slot will post)
+---
 **2026-12-03 19:09** `lesson` ❌ failed
 - [analysis] ETH S zone=1505.87-1526.22 touches=1 other=1845.07
 - ❌ lesson սխալ՝ InstagramPublishError: container 18138706447805088 did not finish within 300s
@@ -182,6 +185,3 @@
 - [news] chosen story confirmed by 3: CoinDesk, Cryptonews, U.Today
 - ✅ News published (3 sources: CoinDesk, Cryptonews, U.Today): Ripple-ը հետ է կանչել XRP Ledger վարկավորման նախագիծը
 - ↺ catch-up news: published
----
-**2026-12-02 11:14** `quiz` ✅ skipped-late
-- ⏰ GitHub started this quiz run 1298 min late — skipped (the next slot will post)
