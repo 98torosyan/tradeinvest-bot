@@ -1,3 +1,6 @@
+**2026-12-03 23:07** `digest` ✅ skipped
+
+---
 **2026-12-03 21:40** `lesson` ✅ published
 - ✅ short A-007 published (20s, kw=True)
 - ✅ Story published
@@ -194,6 +197,3 @@
 ---
 **2026-12-02 15:59** `analysis` ✅ skipped-late
 - ⏰ GitHub started this analysis run 1342 min late — skipped (the next slot will post)
----
-**2026-12-02 14:44** `fact` ✅ skipped-late
-- ⏰ GitHub started this fact run 1358 min late — skipped (the next slot will post)
