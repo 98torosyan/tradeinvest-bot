@@ -1213,7 +1213,7 @@
   }
  },
  "palette": {
-  "news": 112
+  "news": 113
  },
  "posted_links": [
   "https://decrypt.co/379365/circle-tether-freeze-stablecoins-bitget-hack",
@@ -1372,7 +1372,12 @@
   "https://www.theblock.co/news/business/2026-12-03-trump-media-borrowed-450-million-from-coinbase-and-blockchain-com-to-pay-off-883-5-million-in-debt-filing-449605",
   "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
-  "https://bitcoinist.com/coinbase-quantum-code-red/"
+  "https://bitcoinist.com/coinbase-quantum-code-red/",
+  "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
+  "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
+  "https://www.theblock.co/news/ecosystems/2026-12-04-ripple-ceo-says-firm-moving-faster-to-make-xrp-quantum-safe-as-crypto-scrambles-to-upgrade-security-450165",
+  "https://u.today/ripple-ceo-accelerates-push-to-make-xrp-quantum-safe"
  ],
  "used_broll": [
   17238361,
@@ -1480,10 +1485,6 @@
  "last_track": "story_mixkit-electropop-870.mp3",
  "last_cta": "save",
  "news_media": [
-  {
-   "media": "18065426060788683",
-   "date": "2026-10-20"
-  },
   {
    "media": "17890944531653921",
    "date": "2026-10-20"
@@ -1759,6 +1760,12 @@
    "date": "2026-12-04",
    "at": "2026-12-04T12:39:31.781436+04:00",
    "sources": 3
+  },
+  {
+   "media": "18649803322038421",
+   "date": "2026-12-04",
+   "at": "2026-12-04T19:11:39.559900+04:00",
+   "sources": 4
   }
  ],
  "quiz_count": 43,
@@ -2189,7 +2196,6 @@
    "user_mk-mood-chill-16.mp3"
   ],
   "moods/tech": [
-   "user_mk-techno-160.mp3",
    "user_mk-techno-117.mp3",
    "user_mk-techno-134.mp3",
    "user_mk-techno-162.mp3",
@@ -2226,7 +2232,7 @@
   "story": "user_px-into-the-night-drill-20928.mp3",
   "moods/inspire": "user_px-epic-motivation-618588.mp3",
   "moods/calm": "user_mk-mood-chill-494.mp3",
-  "moods/tech": "user_mk-techno-133.mp3",
+  "moods/tech": "user_mk-techno-160.mp3",
   "moods/tense": "user_mk-mood-tension-188.mp3",
   "moods/energy": "user_px-adrenaline-sport-620584.mp3"
  },
@@ -2677,7 +2683,7 @@
  },
  "music_uses": {
   "delayed-flight.mp3": 1,
-  "user_momotmusic-inspiring-reels-406484.mp3": 128,
+  "user_momotmusic-inspiring-reels-406484.mp3": 129,
   "user_the-mountain-tech-corporate-593075.mp3": 17,
   "story_mixkit-electropop-870.mp3": 104,
   "user_the-mountain-finance-background-449885.mp3": 17,
@@ -2700,7 +2706,7 @@
   "user_mk-house-623.mp3": 6,
   "user_px-epic-motivation-618588.mp3": 6,
   "user_mk-mood-uplifting-1001.mp3": 5,
-  "user_mk-techno-160.mp3": 6,
+  "user_mk-techno-160.mp3": 7,
   "user_mk-techno-133.mp3": 7,
   "user_mk-mood-tension-671.mp3": 3,
   "user_px-cinematic-hiphop-315904.mp3": 6,
@@ -2902,7 +2908,7 @@
   "Story_4_Quiz_3.jpg",
   "Story_4_Quiz_4.jpg"
  ],
- "analysis_last": "2026-12-02",
+ "analysis_last": "2026-12-04",
  "analysis_media": [
   {
    "media": "17981228451129133",
@@ -3038,6 +3044,11 @@
    "media": "18108011165458513",
    "asset": "GOLD",
    "date": "2026-12-02"
+  },
+  {
+   "media": "17981220225171029",
+   "asset": "NDX",
+   "date": "2026-12-04"
   }
  ],
  "edu_carousels_done": {
