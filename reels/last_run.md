@@ -1,3 +1,6 @@
+**2026-12-04 18:42** `challenge` ✅ skipped-late
+- ⏰ GitHub started this challenge run 516 min late — skipped (the next slot will post)
+---
 **2026-12-04 17:39** `analysis` ✅ moved
 - ℹ️ the analysis Reel moved to 19:07
 - ✅ Carousel C-08 published (6 slides)
@@ -186,6 +189,3 @@
 ---
 **2026-12-03 11:02** `challenge` ✅ published
 - ✅ Challenge Story day 29/30
----
-**2026-12-03 08:16** `story` ✅ skipped-quiet
-- 🌙 08:16 — quiet hours, story skipped
