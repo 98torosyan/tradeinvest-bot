@@ -1,3 +1,6 @@
+**2026-12-05 00:43** `fact` ✅ skipped-quiet
+- 🌙 00:43 — quiet hours, fact skipped
+---
 **2026-12-04 23:41** `carousel` ✅ skipped-late
 - ⏰ GitHub started this carousel run 514 min late — skipped (the next slot will post)
 ---
@@ -212,6 +215,3 @@
 - ↺ catch-up news: published
 - ↺ catch-up giveaway: waiting
 - ↺ catch-up research: not-today
----
-**2026-12-03 17:17** `carousel` ✅ skipped-late
-- ⏰ GitHub started this carousel run 131 min late — skipped (the next slot will post)
