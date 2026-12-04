@@ -1210,10 +1210,15 @@
    "date": "2026-12-04",
    "hour": 12,
    "topic": "squeeze"
+  },
+  "A-008": {
+   "media": "18041496416655203",
+   "date": "2026-12-04",
+   "hour": 21
   }
  },
  "palette": {
-  "news": 113
+  "news": 114
  },
  "posted_links": [
   "https://decrypt.co/379365/circle-tether-freeze-stablecoins-bitget-hack",
@@ -1377,7 +1382,10 @@
   "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
   "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
   "https://www.theblock.co/news/ecosystems/2026-12-04-ripple-ceo-says-firm-moving-faster-to-make-xrp-quantum-safe-as-crypto-scrambles-to-upgrade-security-450165",
-  "https://u.today/ripple-ceo-accelerates-push-to-make-xrp-quantum-safe"
+  "https://u.today/ripple-ceo-accelerates-push-to-make-xrp-quantum-safe",
+  "https://cryptoslate.com/bitcoin-etf-investors-are-sitting-on-28-billion-in-losses-as-the-exodus-spreads-beyond-blackrock/",
+  "https://cryptoslate.com/bitcoins-latest-crash-may-not-have-flushed-out-as-much-speculative-positioning-as-investors-think/",
+  "https://u.today/xrp-posts-first-etf-inflow-of-december-despite-price-crash"
  ],
  "used_broll": [
   17238361,
@@ -1485,10 +1493,6 @@
  "last_track": "story_mixkit-electropop-870.mp3",
  "last_cta": "save",
  "news_media": [
-  {
-   "media": "17890944531653921",
-   "date": "2026-10-20"
-  },
   {
    "media": "18113762411614323",
    "date": "2026-10-21"
@@ -1766,6 +1770,12 @@
    "date": "2026-12-04",
    "at": "2026-12-04T19:11:39.559900+04:00",
    "sources": 4
+  },
+  {
+   "media": "18398410924227038",
+   "date": "2026-12-04",
+   "at": "2026-12-04T21:40:12.666226+04:00",
+   "sources": 2
   }
  ],
  "quiz_count": 43,
@@ -2204,7 +2214,6 @@
    "user_mk-house-623.mp3"
   ],
   "moods/tense": [
-   "user_mk-mood-tension-565.mp3",
    "user_mk-mood-tension-871.mp3",
    "user_mk-mood-tension-671.mp3",
    "user_mk-mood-tension-676.mp3",
@@ -2233,7 +2242,7 @@
   "moods/inspire": "user_px-epic-motivation-618588.mp3",
   "moods/calm": "user_mk-mood-chill-494.mp3",
   "moods/tech": "user_mk-techno-160.mp3",
-  "moods/tense": "user_mk-mood-tension-188.mp3",
+  "moods/tense": "user_mk-mood-tension-565.mp3",
   "moods/energy": "user_px-adrenaline-sport-620584.mp3"
  },
  "music_sections": {
@@ -2683,7 +2692,7 @@
  },
  "music_uses": {
   "delayed-flight.mp3": 1,
-  "user_momotmusic-inspiring-reels-406484.mp3": 129,
+  "user_momotmusic-inspiring-reels-406484.mp3": 130,
   "user_the-mountain-tech-corporate-593075.mp3": 17,
   "story_mixkit-electropop-870.mp3": 104,
   "user_the-mountain-finance-background-449885.mp3": 17,
@@ -2723,7 +2732,7 @@
   "user_mk-mood-tension-188.mp3": 4,
   "user_mk-mood-chill-25.mp3": 3,
   "user_px-dark-suspense-trailer-488322.mp3": 4,
-  "user_mk-mood-tension-565.mp3": 4,
+  "user_mk-mood-tension-565.mp3": 5,
   "user_mk-mood-calm-127.mp3": 4,
   "user_mk-mood-tension-281.mp3": 3,
   "user_px-action-trailer-624648.mp3": 4,
@@ -2889,6 +2898,11 @@
   "A-007": {
    "media": "18092281094302720",
    "date": "2026-12-03",
+   "kw": true
+  },
+  "A-008": {
+   "media": "18041496416655203",
+   "date": "2026-12-04",
    "kw": true
   }
  },
@@ -3187,8 +3201,8 @@
   "term": 10,
   "num": 10
  },
- "digest_last": "2026-12-03",
- "digest_followers": 45,
+ "digest_last": "2026-12-04",
+ "digest_followers": 46,
  "alerts": {
   "BTC": 1796364911.205205,
   "ETH": 1795529022.928176
@@ -4262,5 +4276,6 @@
    "published": "2026-11-28"
   }
  },
- "arm_last": "2026-12-03"
+ "arm_last": "2026-12-04",
+ "shorts_low_alert": "2026-12-04"
 }
