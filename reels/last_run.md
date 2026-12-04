@@ -1,3 +1,6 @@
+**2026-12-04 23:41** `carousel` ✅ skipped-late
+- ⏰ GitHub started this carousel run 514 min late — skipped (the next slot will post)
+---
 **2026-12-04 22:20** `quiz` ✅ skipped-late
 - ⏰ GitHub started this quiz run 523 min late — skipped (the next slot will post)
 ---
@@ -212,6 +215,3 @@
 ---
 **2026-12-03 17:17** `carousel` ✅ skipped-late
 - ⏰ GitHub started this carousel run 131 min late — skipped (the next slot will post)
----
-**2026-12-03 16:01** `quiz` ✅ skipped-late
-- ⏰ GitHub started this quiz run 144 min late — skipped (the next slot will post)
