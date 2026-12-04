@@ -1,3 +1,13 @@
+**2026-12-04 17:39** `analysis` ✅ moved
+- ℹ️ the analysis Reel moved to 19:07
+- ✅ Carousel C-08 published (6 slides)
+- ↺ catch-up carousel: published
+- ✅ Daily num Story
+- ↺ catch-up fact: published
+- ⚠️ catch-up news failed: Gemini failed: gemini-flash-latest: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) | gemini-flash-l
+- ↺ catch-up giveaway: waiting
+- ↺ catch-up research: not-today
+---
 **2026-12-04 13:21** `lesson` ✅ slot-done
 - ℹ️ today's short is already out
 ---
@@ -179,38 +189,3 @@
 ---
 **2026-12-03 08:16** `story` ✅ skipped-quiet
 - 🌙 08:16 — quiet hours, story skipped
----
-**2026-12-02 21:39** `lesson` ✅ published
-- ✅ short A-006 published (17s, kw=True)
-- ✅ Story published
-- [news] https://cointelegraph.com/rss: 30 items
-- [news] https://www.coindesk.com/arc/outboundfeeds/rss/: 25 items
-- [news] https://decrypt.co/feed: 37 items
-- [news] https://www.theblock.co/rss.xml: 20 items
-- [news] https://cryptoslate.com/feed/: 10 items
-- [news] https://cryptonews.com/news/feed/: 20 items
-- [news] https://bitcoinist.com/feed/: 8 items
-- [news] https://u.today/rss: 88 items
-- [news] 83 fresh items → 6 stories confirmed by ≥2 sources
-- [news] chosen story confirmed by 4: Cointelegraph, Decrypt, The Block, Cryptonews
-- ✅ News published (4 sources: Cointelegraph, Decrypt, The Block): OCC-ը կուսումնասիրի World Liberty Financial-ի USD1 սթեյբլքոինը
-- ↺ catch-up news: published
-- ↺ catch-up giveaway: waiting
-- 🌙 Օրվա ամփոփում · 2026-12-02
-
-✅ Հրապարակվեց՝ 10
-• 12:39 Challenge Story
-• 12:39 Quiz Story
-• 12:39 Reel-ը Story-ում
-• 12:39 Լուր (Story)
-• 12:39 Շուկայի Story
-• 17:39 Լուր (Story)
-• 17:39 Կարուսել
-• 17:39 Փաստ / տերմին Story
-• 19:17 Reel-ը Story-ում
-• 19:17 Վերլուծություն (Reel)
-
-👥 Հետևորդներ՝ 45 (+1 օրում)
-
-Վաղը նույն ժամերին՝ ավտոմատ 🤖
-- ↺ catch-up digest: sent
