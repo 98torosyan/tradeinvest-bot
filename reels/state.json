@@ -1204,10 +1204,16 @@
    "media": "18092281094302720",
    "date": "2026-12-03",
    "hour": 21
+  },
+  "CL-2026-12-04": {
+   "media": "18041124758849528",
+   "date": "2026-12-04",
+   "hour": 12,
+   "topic": "squeeze"
   }
  },
  "palette": {
-  "news": 111
+  "news": 112
  },
  "posted_links": [
   "https://decrypt.co/379365/circle-tether-freeze-stablecoins-bitget-hack",
@@ -1363,7 +1369,10 @@
   "https://cryptoslate.com/why-a-stronger-yen-could-put-pressure-on-bitcoin/",
   "https://cointelegraph.com/news/trump-media-reveals-bitcoin-backed-loan-terms-as-btc-plunges-12?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "https://www.coindesk.com/markets/2026/12/03/trump-media-gave-its-bitcoin-lender-the-right-to-sell-coins-backing-a-usd200-million-loan",
-  "https://www.theblock.co/news/business/2026-12-03-trump-media-borrowed-450-million-from-coinbase-and-blockchain-com-to-pay-off-883-5-million-in-debt-filing-449605"
+  "https://www.theblock.co/news/business/2026-12-03-trump-media-borrowed-450-million-from-coinbase-and-blockchain-com-to-pay-off-883-5-million-in-debt-filing-449605",
+  "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://decrypt.co/384535/code-red-coinbase-ceo-orders-employees-accelerate-post-quantum",
+  "https://bitcoinist.com/coinbase-quantum-code-red/"
  ],
  "used_broll": [
   17238361,
@@ -1471,10 +1480,6 @@
  "last_track": "story_mixkit-electropop-870.mp3",
  "last_cta": "save",
  "news_media": [
-  {
-   "media": "18027505877872850",
-   "date": "2026-10-20"
-  },
   {
    "media": "18065426060788683",
    "date": "2026-10-20"
@@ -1748,9 +1753,15 @@
    "date": "2026-12-03",
    "at": "2026-12-03T23:30:45.472163+04:00",
    "sources": 3
+  },
+  {
+   "media": "18103424453206745",
+   "date": "2026-12-04",
+   "at": "2026-12-04T12:39:31.781436+04:00",
+   "sources": 3
   }
  ],
- "quiz_count": 42,
+ "quiz_count": 43,
  "clip_checks": {
   "35464509.mp4": true,
   "35464509.mp4:face": false,
@@ -2137,7 +2148,6 @@
   ],
   "news": [],
   "story": [
-   "user_px-into-the-night-drill-20928.mp3",
    "user_px-epic-motivation-618588.mp3",
    "user_mk-mood-tension-188.mp3",
    "user_mk-techno-160.mp3",
@@ -2172,17 +2182,26 @@
    "user_mk-mood-tension-676.mp3"
   ],
   "moods/inspire": [
-   "user_px-epic-motivation-618588.mp3",
    "user_mk-mood-uplifting-839.mp3",
    "user_mk-mood-uplifting-963.mp3"
   ],
   "moods/calm": [
    "user_mk-mood-chill-16.mp3"
   ],
-  "moods/tech": [
-   "user_mk-house-623.mp3"
+  "moods/tech": [],
+  "moods/tense": [
+   "user_mk-mood-tension-565.mp3",
+   "user_mk-mood-tension-871.mp3",
+   "user_mk-mood-tension-671.mp3",
+   "user_mk-mood-tension-676.mp3",
+   "user_px-dark-suspense-trailer-488322.mp3",
+   "user_px-into-the-night-drill-20928.mp3",
+   "user_px-danger-music-620575.mp3",
+   "user_px-action-trailer-624648.mp3",
+   "user_mk-mood-tension-680.mp3",
+   "user_mk-mood-tension-281.mp3",
+   "user_px-trap-instrumental-560466.mp3"
   ],
-  "moods/tense": [],
   "moods/energy": [
    "user_mk-mood-energetic-989.mp3",
    "user_mk-mood-energetic-706.mp3",
@@ -2196,11 +2215,11 @@
  "music_last": {
   "lesson": "user_px-gym-phonk-620567.mp3",
   "news": "user_momotmusic-inspiring-reels-406484.mp3",
-  "story": "user_mk-mood-tension-565.mp3",
-  "moods/inspire": "user_mk-mood-uplifting-1001.mp3",
+  "story": "user_px-into-the-night-drill-20928.mp3",
+  "moods/inspire": "user_px-epic-motivation-618588.mp3",
   "moods/calm": "user_mk-mood-chill-494.mp3",
-  "moods/tech": "user_mk-techno-160.mp3",
-  "moods/tense": "user_px-trap-instrumental-560466.mp3",
+  "moods/tech": "user_mk-house-623.mp3",
+  "moods/tense": "user_mk-mood-tension-188.mp3",
   "moods/energy": "user_px-adrenaline-sport-620584.mp3"
  },
  "music_sections": {
@@ -2650,7 +2669,7 @@
  },
  "music_uses": {
   "delayed-flight.mp3": 1,
-  "user_momotmusic-inspiring-reels-406484.mp3": 127,
+  "user_momotmusic-inspiring-reels-406484.mp3": 128,
   "user_the-mountain-tech-corporate-593075.mp3": 17,
   "story_mixkit-electropop-870.mp3": 104,
   "user_the-mountain-finance-background-449885.mp3": 17,
@@ -2670,8 +2689,8 @@
   "user_mk-mood-uplifting-32.mp3": 6,
   "user_mk-techno-134.mp3": 7,
   "user_mk-mood-calm-682.mp3": 4,
-  "user_mk-house-623.mp3": 5,
-  "user_px-epic-motivation-618588.mp3": 5,
+  "user_mk-house-623.mp3": 6,
+  "user_px-epic-motivation-618588.mp3": 6,
   "user_mk-mood-uplifting-1001.mp3": 5,
   "user_mk-techno-160.mp3": 6,
   "user_mk-techno-133.mp3": 6,
@@ -2687,14 +2706,14 @@
   "user_mk-mood-tension-871.mp3": 4,
   "user_mk-mood-tension-676.mp3": 3,
   "user_mk-mood-calm-443.mp3": 3,
-  "user_mk-mood-tension-188.mp3": 3,
+  "user_mk-mood-tension-188.mp3": 4,
   "user_mk-mood-chill-25.mp3": 3,
   "user_px-dark-suspense-trailer-488322.mp3": 4,
   "user_mk-mood-tension-565.mp3": 4,
   "user_mk-mood-calm-127.mp3": 4,
   "user_mk-mood-tension-281.mp3": 3,
   "user_px-action-trailer-624648.mp3": 4,
-  "user_px-into-the-night-drill-20928.mp3": 4,
+  "user_px-into-the-night-drill-20928.mp3": 5,
   "user_mk-mood-energetic-80.mp3": 2,
   "user_px-urban-hiphop-beat-623450.mp3": 2,
   "user_px-phonk-reel-614877.mp3": 1,
@@ -2859,7 +2878,7 @@
    "kw": true
   }
  },
- "shorts_last": "2026-12-03",
+ "shorts_last": "2026-12-04",
  "stories_pack_done": [
   "Story_1_Sksir_1.jpg",
   "Story_1_Sksir_2.jpg",
@@ -3069,8 +3088,8 @@
  },
  "edu_carousel_last": "2026-12-02",
  "challenge30": {
-  "day": 29,
-  "last": "2026-12-03"
+  "day": 30,
+  "last": "2026-12-04"
  },
  "posters_done": {
   "P-01": {
@@ -3151,7 +3170,7 @@
   "BTC": 1796364911.205205,
   "ETH": 1795529022.928176
  },
- "econ_last": "2026-11-30",
+ "econ_last": "2026-12-04",
  "weekly_last": "2026-11-29",
  "weekly_media": [
   {
@@ -4200,7 +4219,7 @@
    "followers": 44
   }
  ],
- "chart_lesson_n": 7,
+ "chart_lesson_n": 8,
  "chart_lessons_used": [
   "sweep:BTC:1795435200",
   "bos:ETH:1795176000",
@@ -4208,11 +4227,12 @@
   "pinbar:ETH:1794542400",
   "ob:BTC:1793793600",
   "rsi:BTC:1795248000",
-  "retest:BTC:1794657600"
+  "retest:BTC:1794657600",
+  "squeeze:ETH:1796083200"
  ],
  "story_last": "2026-12-04",
  "amd_last": "2026-12-04",
- "quiz_last": "2026-12-03",
+ "quiz_last": "2026-12-04",
  "giveaways": {
   "GA-1": {
    "media": "18137554336741595",
