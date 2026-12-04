@@ -1,3 +1,6 @@
+**2026-12-04 13:21** `lesson` ✅ slot-done
+- ℹ️ today's short is already out
+---
 **2026-12-04 12:39** `lesson` ✅ published
 - [chart-lesson] squeeze ETH 01.12.2026 {'fav': 1.2, 'adv': 3.3, 'end': -1.7, 'worked': False}
 - ✅ Chart lesson published: squeeze on ETH (01.12.2026)
@@ -211,10 +214,3 @@
 
 Վաղը նույն ժամերին՝ ավտոմատ 🤖
 - ↺ catch-up digest: sent
----
-**2026-12-02 19:17** `lesson` ✅ published
-- [analysis] GOLD S zone=3425.20-3488.48 touches=1 other=3731.30
-- ✅ Analysis Reel GOLD published
-- ✅ Story published
-- ℹ️ news: the last one is less than 2 h old
-- ↺ catch-up news: skipped
