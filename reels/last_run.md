@@ -1,3 +1,6 @@
+**2026-12-05 02:40** `alert` ✅ skipped-quiet
+- 🌙 02:40 — quiet hours, alert skipped
+---
 **2026-12-05 02:27** `lesson` ✅ skipped-quiet
 - 🌙 02:27 — quiet hours, lesson skipped
 ---
@@ -193,7 +196,3 @@
 ---
 **2026-12-03 20:04** `analysis` ✅ skipped-late
 - ⏰ GitHub started this analysis run 148 min late — skipped (the next slot will post)
----
-**2026-12-03 19:09** `lesson` ❌ failed
-- [analysis] ETH S zone=1505.87-1526.22 touches=1 other=1845.07
-- ❌ lesson սխալ՝ InstagramPublishError: container 18138706447805088 did not finish within 300s
