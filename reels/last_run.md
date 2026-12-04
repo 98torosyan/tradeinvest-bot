@@ -1,3 +1,13 @@
+**2026-12-04 09:33** `story` ✅ published
+- [market] src_stooq failed: could not convert string to float: 'e.encode(c+n))'
+- [market] SPX row dropped, sources: {'yahoo': 7405.98}
+- ✅ Market Story published
+- [market] src_stooq failed: could not convert string to float: 'e.encode(c+n))'
+- [market] SPX row dropped, sources: {'yahoo': 7405.98}
+- [market] p2p_bybit failed: HTTPSConnectionPool(host='api2.bybit.com', port=443): Read timed out. (read timeout=20)
+- [amd] usd [359.971441, 360.21982082] p2p [364.29]
+- ✅ AMD Story published (P2P sources: 1)
+---
 **2026-12-03 23:30** `news` ✅ published
 - [news] https://cointelegraph.com/rss: 30 items
 - [news] https://www.coindesk.com/arc/outboundfeeds/rss/: 25 items
@@ -204,6 +214,3 @@
 - ↺ catch-up news: published
 - ↺ catch-up giveaway: waiting
 - ↺ catch-up research: not-today
----
-**2026-12-02 17:31** `lesson` ✅ skipped-late
-- ⏰ GitHub started this lesson run 1344 min late — skipped (the next slot will post)

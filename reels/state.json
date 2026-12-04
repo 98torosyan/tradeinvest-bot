@@ -2137,8 +2137,6 @@
   ],
   "news": [],
   "story": [
-   "user_mk-techno-162.mp3",
-   "user_mk-mood-tension-565.mp3",
    "user_px-into-the-night-drill-20928.mp3",
    "user_px-epic-motivation-618588.mp3",
    "user_mk-mood-tension-188.mp3",
@@ -2200,7 +2198,7 @@
  "music_last": {
   "lesson": "user_px-gym-phonk-620567.mp3",
   "news": "user_momotmusic-inspiring-reels-406484.mp3",
-  "story": "user_mk-techno-134.mp3",
+  "story": "user_mk-mood-tension-565.mp3",
   "moods/inspire": "user_mk-mood-uplifting-1001.mp3",
   "moods/calm": "user_mk-mood-chill-494.mp3",
   "moods/tech": "user_mk-techno-160.mp3",
@@ -2687,14 +2685,14 @@
   "user_mk-mood-uplifting-963.mp3": 5,
   "user_mk-house-371.mp3": 6,
   "user_mk-mood-chill-256.mp3": 4,
-  "user_mk-techno-162.mp3": 6,
+  "user_mk-techno-162.mp3": 7,
   "user_mk-mood-tension-871.mp3": 4,
   "user_mk-mood-tension-676.mp3": 3,
   "user_mk-mood-calm-443.mp3": 3,
   "user_mk-mood-tension-188.mp3": 3,
   "user_mk-mood-chill-25.mp3": 3,
   "user_px-dark-suspense-trailer-488322.mp3": 4,
-  "user_mk-mood-tension-565.mp3": 3,
+  "user_mk-mood-tension-565.mp3": 4,
   "user_mk-mood-calm-127.mp3": 4,
   "user_mk-mood-tension-281.mp3": 3,
   "user_px-action-trailer-624648.mp3": 4,
@@ -4214,8 +4212,8 @@
   "rsi:BTC:1795248000",
   "retest:BTC:1794657600"
  ],
- "story_last": "2026-12-03",
- "amd_last": "2026-12-03",
+ "story_last": "2026-12-04",
+ "amd_last": "2026-12-04",
  "quiz_last": "2026-12-03",
  "giveaways": {
   "GA-1": {
