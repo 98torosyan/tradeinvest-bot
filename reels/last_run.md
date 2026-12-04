@@ -1,3 +1,6 @@
+**2026-12-04 11:20** `poster` ✅ skipped-late
+- ⏰ GitHub started this poster run 1214 min late — skipped (the next slot will post)
+---
 **2026-12-04 10:15** `alert` ✅ published
 - ✅ Alert Story BTC -7.9%
 ---
@@ -193,6 +196,3 @@
 ---
 **2026-12-02 19:04** `news` ✅ skipped-late
 - ⏰ GitHub started this news run 1258 min late — skipped (the next slot will post)
----
-**2026-12-02 18:40** `digest` ✅ skipped-late
-- ⏰ GitHub started this digest run 1247 min late — skipped (the next slot will post)
