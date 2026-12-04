@@ -2182,9 +2182,7 @@
   "moods/tech": [
    "user_mk-house-623.mp3"
   ],
-  "moods/tense": [
-   "user_px-trap-instrumental-560466.mp3"
-  ],
+  "moods/tense": [],
   "moods/energy": [
    "user_mk-mood-energetic-989.mp3",
    "user_mk-mood-energetic-706.mp3",
@@ -2202,7 +2200,7 @@
   "moods/inspire": "user_mk-mood-uplifting-1001.mp3",
   "moods/calm": "user_mk-mood-chill-494.mp3",
   "moods/tech": "user_mk-techno-160.mp3",
-  "moods/tense": "user_px-danger-music-620575.mp3",
+  "moods/tense": "user_px-trap-instrumental-560466.mp3",
   "moods/energy": "user_px-adrenaline-sport-620584.mp3"
  },
  "music_sections": {
@@ -2660,7 +2658,7 @@
   "user_apalonbeats-finance-money-trading-invest.mp3": 17,
   "user_the-mountain-market-systems-146118.mp3": 18,
   "user_soundsurfer-trading-254548.mp3": 18,
-  "user_px-trap-instrumental-560466.mp3": 3,
+  "user_px-trap-instrumental-560466.mp3": 4,
   "user_px-gym-phonk-620567.mp3": 3,
   "user_px-house-flying-580004.mp3": 7,
   "user_mk-mood-uplifting-682.mp3": 6,
@@ -3150,7 +3148,7 @@
  "digest_last": "2026-12-03",
  "digest_followers": 45,
  "alerts": {
-  "BTC": 1795529022.928176,
+  "BTC": 1796364911.205205,
   "ETH": 1795529022.928176
  },
  "econ_last": "2026-11-30",
