@@ -1,3 +1,6 @@
+**2026-12-04 19:23** `news` ✅ skipped-late
+- ⏰ GitHub started this news run 526 min late — skipped (the next slot will post)
+---
 **2026-12-04 19:11** `lesson` ✅ published
 - [analysis] NDX S zone=24910.48-25297.53 touches=2 other=27747.08
 - ✅ Analysis Reel NDX published
@@ -190,16 +193,3 @@
 - ↺ catch-up quiz: published
 - ℹ️ news: the last one is less than 2 h old
 - ↺ catch-up news: skipped
----
-**2026-12-03 12:09** `news` ✅ published
-- [news] https://cointelegraph.com/rss: 30 items
-- [news] https://www.coindesk.com/arc/outboundfeeds/rss/: 25 items
-- [news] https://decrypt.co/feed: 37 items
-- [news] https://www.theblock.co/rss.xml: 20 items
-- [news] https://cryptoslate.com/feed/: 10 items
-- [news] https://cryptonews.com/news/feed/: 20 items
-- [news] https://bitcoinist.com/feed/: 8 items
-- [news] https://u.today/rss: 88 items
-- [news] 75 fresh items → 6 stories confirmed by ≥2 sources
-- [news] chosen story confirmed by 3: Cointelegraph, Decrypt, The Block
-- ✅ News published (3 sources: Cointelegraph, Decrypt, The Block): NSA-ն հորդորում է անցնել քվանտադիմացկուն պաշտպանության
