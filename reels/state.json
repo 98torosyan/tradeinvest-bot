@@ -1221,10 +1221,15 @@
    "date": "2026-12-05",
    "hour": 12,
    "topic": "choch"
+  },
+  "A-009": {
+   "media": "18148660723595830",
+   "date": "2026-12-05",
+   "hour": 21
   }
  },
  "palette": {
-  "news": 116
+  "news": 117
  },
  "posted_links": [
   "https://decrypt.co/379365/circle-tether-freeze-stablecoins-bitget-hack",
@@ -1412,7 +1417,10 @@
   "https://u.today/veteran-trader-peter-brandt-issues-crucial-bitcoin-btc-warning-as-crypto-liquidations-hit-39",
   "https://u.today/binances-cz-joins-elon-musk-to-reaffirm-bitcoin-stance-despite-heavy-price-crash",
   "https://u.today/xrp-ledgers-32-billion-tokenization-bull-run-continues-despite-25-xrp-slump",
-  "https://u.today/opinions/bitcoin-btc-80000-or-35000-what-to-expect-by-end-of-december-2026"
+  "https://u.today/opinions/bitcoin-btc-80000-or-35000-what-to-expect-by-end-of-december-2026",
+  "https://www.coindesk.com/business/2026/12/04/bitcoin-falls-below-usd42-000-leaving-leveraged-traders-and-bitcoin-backed-borrowers-exposed",
+  "https://cryptoslate.com/i-called-a-49000-bitcoin-bottom-it-fell-below-42000/",
+  "https://cryptoslate.com/bitcoin-drops-below-42000-as-two-days-of-crypto-liquidations-top-7-billion/"
  ],
  "used_broll": [
   17238361,
@@ -1520,10 +1528,6 @@
  "last_track": "story_mixkit-electropop-870.mp3",
  "last_cta": "save",
  "news_media": [
-  {
-   "media": "18114906209467065",
-   "date": "2026-10-21"
-  },
   {
    "media": "17906516214575325",
    "date": "2026-10-22"
@@ -1807,6 +1811,12 @@
    "date": "2026-12-05",
    "at": "2026-12-05T17:39:46.193360+04:00",
    "sources": 7
+  },
+  {
+   "media": "18647088565023406",
+   "date": "2026-12-05",
+   "at": "2026-12-05T21:40:12.618418+04:00",
+   "sources": 2
   }
  ],
  "quiz_count": 44,
@@ -2239,7 +2249,6 @@
    "user_mk-house-623.mp3"
   ],
   "moods/tense": [
-   "user_px-dark-suspense-trailer-488322.mp3",
    "user_px-into-the-night-drill-20928.mp3",
    "user_px-danger-music-620575.mp3",
    "user_px-action-trailer-624648.mp3",
@@ -2264,7 +2273,7 @@
   "moods/inspire": "user_px-epic-motivation-618588.mp3",
   "moods/calm": "user_mk-mood-chill-16.mp3",
   "moods/tech": "user_mk-techno-117.mp3",
-  "moods/tense": "user_mk-mood-tension-676.mp3",
+  "moods/tense": "user_px-dark-suspense-trailer-488322.mp3",
   "moods/energy": "user_px-adrenaline-sport-620584.mp3"
  },
  "music_sections": {
@@ -2714,7 +2723,7 @@
  },
  "music_uses": {
   "delayed-flight.mp3": 1,
-  "user_momotmusic-inspiring-reels-406484.mp3": 132,
+  "user_momotmusic-inspiring-reels-406484.mp3": 133,
   "user_the-mountain-tech-corporate-593075.mp3": 17,
   "story_mixkit-electropop-870.mp3": 104,
   "user_the-mountain-finance-background-449885.mp3": 17,
@@ -2753,7 +2762,7 @@
   "user_mk-mood-calm-443.mp3": 3,
   "user_mk-mood-tension-188.mp3": 5,
   "user_mk-mood-chill-25.mp3": 3,
-  "user_px-dark-suspense-trailer-488322.mp3": 4,
+  "user_px-dark-suspense-trailer-488322.mp3": 5,
   "user_mk-mood-tension-565.mp3": 5,
   "user_mk-mood-calm-127.mp3": 4,
   "user_mk-mood-tension-281.mp3": 3,
@@ -2925,6 +2934,11 @@
   "A-008": {
    "media": "18041496416655203",
    "date": "2026-12-04",
+   "kw": true
+  },
+  "A-009": {
+   "media": "18148660723595830",
+   "date": "2026-12-05",
    "kw": true
   }
  },
@@ -3232,8 +3246,8 @@
   "term": 10,
   "num": 10
  },
- "digest_last": "2026-12-04",
- "digest_followers": 46,
+ "digest_last": "2026-12-05",
+ "digest_followers": 48,
  "alerts": {
   "BTC": 1796481345.527585,
   "ETH": 1796481345.527585
@@ -4305,9 +4319,14 @@
  "giveaways": {
   "GA-1": {
    "media": "18137554336741595",
-   "published": "2026-11-28"
+   "published": "2026-11-28",
+   "drawn": "2026-12-05",
+   "entries": 0,
+   "users": 0,
+   "result": [],
+   "seed": "GA-1-0-2026-12-05"
   }
  },
- "arm_last": "2026-12-04",
- "shorts_low_alert": "2026-12-04"
+ "arm_last": "2026-12-05",
+ "shorts_low_alert": "2026-12-05"
 }
