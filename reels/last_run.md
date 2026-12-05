@@ -1,3 +1,6 @@
+**2026-12-05 19:32** `challenge` ✅ skipped-late
+- ⏰ GitHub started this challenge run 565 min late — skipped (the next slot will post)
+---
 **2026-12-05 19:09** `lesson` ✅ published
 - [analysis] BTC S zone=42000.00-43214.93 touches=2 other=45937.50
 - ✅ Analysis Reel BTC published
@@ -165,6 +168,3 @@
 - ⚠️ catch-up news failed: Gemini failed: gemini-flash-latest: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) | gemini-flash-l
 - ↺ catch-up giveaway: waiting
 - ↺ catch-up research: not-today
----
-**2026-12-04 13:21** `lesson` ✅ slot-done
-- ℹ️ today's short is already out
