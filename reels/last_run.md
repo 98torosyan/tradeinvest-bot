@@ -1,3 +1,6 @@
+**2026-12-05 04:53** `news` ✅ skipped-quiet
+- 🌙 04:53 — quiet hours, news skipped
+---
 **2026-12-05 04:16** `digest` ✅ skipped-late
 - ⏰ GitHub started this digest run 383 min late — skipped (the next slot will post)
 ---
@@ -156,43 +159,3 @@
 - ✅ News published (3 sources: Cointelegraph, CoinDesk, The Block): Trump Media-ն վարկ է վերցրել
 ---
 **2026-12-03 23:07** `digest` ✅ skipped
-
----
-**2026-12-03 21:40** `lesson` ✅ published
-- ✅ short A-007 published (20s, kw=True)
-- ✅ Story published
-- [news] https://cointelegraph.com/rss: 30 items
-- [news] https://www.coindesk.com/arc/outboundfeeds/rss/: 25 items
-- [news] https://decrypt.co/feed: 37 items
-- [news] https://www.theblock.co/rss.xml: 20 items
-- [news] https://cryptoslate.com/feed/: 10 items
-- [news] https://cryptonews.com/news/feed/: 20 items
-- [news] https://bitcoinist.com/feed/: 8 items
-- [news] https://u.today/rss: 88 items
-- [news] 85 fresh items → 6 stories confirmed by ≥2 sources
-- [news] chosen story confirmed by 3: Decrypt, Cryptonews, U.Today
-- ⚠️ Լուրը չհրապարակվեց՝ ուղղագրական ստուգումը չանցավ. համահիմնադիր, համահիմնադիրը, համահիմնադիրն
-Եթե բառերը ճիշտ են, գրիր՝ /allow համահիմնադիր համահիմնադիրը համահիմնադիրն
-- ↺ catch-up news: qa-fail
-- ↺ catch-up giveaway: waiting
-- 🌙 Օրվա ամփոփում · 2026-12-03
-
-✅ Հրապարակվեց՝ 10
-• 11:02 Challenge Story
-• 12:09 Լուր (Story)
-• 12:39 Chart դաս (Reel)
-• 12:39 Quiz Story
-• 12:39 Reel-ը Story-ում
-• 12:39 Reel-ը Story-ում
-• 12:39 Շուկայի Story
-• 17:40 Լուր (Story)
-• 17:40 Պոստեր
-• 17:40 Փաստ / տերմին Story
-
-❌ Սխալներ՝ 1
-• 19:09 Կարճ դաս / վերլուծություն
-
-👥 Հետևորդներ՝ 45 (+0 օրում)
-
-Վաղը նույն ժամերին՝ ավտոմատ 🤖
-- ↺ catch-up digest: sent
