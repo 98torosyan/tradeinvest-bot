@@ -1,3 +1,10 @@
+**2026-12-05 19:09** `lesson` ✅ published
+- [analysis] BTC S zone=42000.00-43214.93 touches=2 other=45937.50
+- ✅ Analysis Reel BTC published
+- ✅ Story published
+- ℹ️ news: the last one is less than 2 h old
+- ↺ catch-up news: skipped
+---
 **2026-12-05 18:35** `alert` ✅ published
 - ✅ Alert Story BTC -15.9%
 - ✅ Alert Story ETH -15.9%
@@ -161,28 +168,3 @@
 ---
 **2026-12-04 13:21** `lesson` ✅ slot-done
 - ℹ️ today's short is already out
----
-**2026-12-04 12:39** `lesson` ✅ published
-- [chart-lesson] squeeze ETH 01.12.2026 {'fav': 1.2, 'adv': 3.3, 'end': -1.7, 'worked': False}
-- ✅ Chart lesson published: squeeze on ETH (01.12.2026)
-- ✅ question comment added
-- ✅ Story published
-- ✅ Challenge Story day 30/30
-- ✅ Economic calendar Story (today, 3 events)
-- ↺ catch-up challenge: published
-- ℹ️ market Story already out today
-- ↺ catch-up story: skipped
-- ✅ Quiz Story from H-043
-- ↺ catch-up quiz: published
-- [news] https://cointelegraph.com/rss: 30 items
-- [news] https://www.coindesk.com/arc/outboundfeeds/rss/: 25 items
-- [news] https://decrypt.co/feed: 37 items
-- [news] https://www.theblock.co/rss.xml: 20 items
-- [news] https://cryptoslate.com/feed/: 10 items
-- [news] https://cryptonews.com/news/feed/: 20 items
-- [news] https://bitcoinist.com/feed/: 8 items
-- [news] https://u.today/rss: 88 items
-- [news] 68 fresh items → 6 stories confirmed by ≥2 sources
-- [news] chosen story confirmed by 3: Cointelegraph, Decrypt, Bitcoinist
-- ✅ News published (3 sources: Cointelegraph, Decrypt, Bitcoinist): Coinbase-ը հայտարարել է Code Red
-- ↺ catch-up news: published
