@@ -1,3 +1,6 @@
+**2026-12-05 17:48** `story` ✅ skipped-late
+- ⏰ GitHub started this story run 551 min late — skipped (the next slot will post)
+---
 **2026-12-05 17:39** `analysis` ✅ moved
 - ℹ️ the analysis Reel moved to 19:07
 - ✅ Poster P-17 published
@@ -182,6 +185,3 @@
 ---
 **2026-12-04 11:20** `poster` ✅ skipped-late
 - ⏰ GitHub started this poster run 1214 min late — skipped (the next slot will post)
----
-**2026-12-04 10:15** `alert` ✅ published
-- ✅ Alert Story BTC -7.9%
