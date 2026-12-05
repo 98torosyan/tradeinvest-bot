@@ -1,3 +1,6 @@
+**2026-12-06 03:27** `lesson` ✅ skipped-quiet
+- 🌙 03:27 — quiet hours, lesson skipped
+---
 **2026-12-06 02:26** `alert` ✅ skipped-quiet
 - 🌙 02:26 — quiet hours, alert skipped
 ---
@@ -140,6 +143,3 @@
 ---
 **2026-12-05 02:40** `alert` ✅ skipped-quiet
 - 🌙 02:40 — quiet hours, alert skipped
----
-**2026-12-05 02:27** `lesson` ✅ skipped-quiet
-- 🌙 02:27 — quiet hours, lesson skipped
