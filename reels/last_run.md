@@ -1,3 +1,6 @@
+**2026-12-05 08:33** `alert` ✅ skipped-quiet
+- 🌙 08:33 — quiet hours, alert skipped
+---
 **2026-12-05 04:53** `news` ✅ skipped-quiet
 - 🌙 04:53 — quiet hours, news skipped
 ---
@@ -157,5 +160,3 @@
 - [news] 92 fresh items → 6 stories confirmed by ≥2 sources
 - [news] chosen story confirmed by 3: Cointelegraph, CoinDesk, The Block
 - ✅ News published (3 sources: Cointelegraph, CoinDesk, The Block): Trump Media-ն վարկ է վերցրել
----
-**2026-12-03 23:07** `digest` ✅ skipped
