@@ -1,3 +1,6 @@
+**2026-12-05 23:14** `poster` ✅ skipped-late
+- ⏰ GitHub started this poster run 487 min late — skipped (the next slot will post)
+---
 **2026-12-05 22:24** `quiz` ✅ skipped-late
 - ⏰ GitHub started this quiz run 527 min late — skipped (the next slot will post)
 ---
@@ -140,46 +143,3 @@
 ---
 **2026-12-04 22:20** `quiz` ✅ skipped-late
 - ⏰ GitHub started this quiz run 523 min late — skipped (the next slot will post)
----
-**2026-12-04 21:40** `lesson` ✅ published
-- 📚 Մնացել է 5 կարճ դասի սցենար։ Ժամանակն է գրել նորերը։
-- ✅ short A-008 published (17s, kw=True)
-- ✅ Story published
-- [news] https://cointelegraph.com/rss: 30 items
-- [news] https://www.coindesk.com/arc/outboundfeeds/rss/: 25 items
-- [news] https://decrypt.co/feed: 38 items
-- [news] https://www.theblock.co/rss.xml: 20 items
-- [news] https://cryptoslate.com/feed/: 10 items
-- [news] https://cryptonews.com/news/feed/: 20 items
-- [news] https://bitcoinist.com/feed/: 8 items
-- [news] https://u.today/rss: 88 items
-- [news] 74 fresh items → 6 stories confirmed by ≥2 sources
-- [news] chosen story confirmed by 2: CryptoSlate, U.Today
-- ✅ News published (2 sources: CryptoSlate, U.Today): Bitcoin ETF-ներն արձանագրել են զգալի արտահոսք
-- ↺ catch-up news: published
-- ↺ catch-up giveaway: waiting
-- 🌙 Օրվա ամփոփում · 2026-12-04
-
-✅ Հրապարակվեց՝ 14
-• 09:33 Reel-ը Story-ում
-• 09:33 Շուկայի Story
-• 10:15 Alert Story
-• 12:39 Challenge Story
-• 12:39 Chart դաս (Reel)
-• 12:39 Quiz Story
-• 12:39 Reel-ը Story-ում
-• 12:39 Լուր (Story)
-• 12:39 Տնտեսական օրացույց Story
-• 17:39 Կարուսել
-• 17:39 Փաստ / տերմին Story
-• 19:11 Reel-ը Story-ում
-• 19:11 Լուր (Story)
-• 19:11 Վերլուծություն (Reel)
-
-❌ Սխալներ՝ 1
-• 17:39 catch-up news failed: Gemini failed: gemini-flash-latest: HTTPSConnectionPool(ho
-
-👥 Հետևորդներ՝ 46 (+1 օրում)
-
-Վաղը նույն ժամերին՝ ավտոմատ 🤖
-- ↺ catch-up digest: sent
