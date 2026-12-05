@@ -1,3 +1,6 @@
+**2026-12-05 19:55** `news` ✅ skipped-late
+- ⏰ GitHub started this news run 558 min late — skipped (the next slot will post)
+---
 **2026-12-05 19:32** `challenge` ✅ skipped-late
 - ⏰ GitHub started this challenge run 565 min late — skipped (the next slot will post)
 ---
@@ -158,13 +161,3 @@
 ---
 **2026-12-04 18:42** `challenge` ✅ skipped-late
 - ⏰ GitHub started this challenge run 516 min late — skipped (the next slot will post)
----
-**2026-12-04 17:39** `analysis` ✅ moved
-- ℹ️ the analysis Reel moved to 19:07
-- ✅ Carousel C-08 published (6 slides)
-- ↺ catch-up carousel: published
-- ✅ Daily num Story
-- ↺ catch-up fact: published
-- ⚠️ catch-up news failed: Gemini failed: gemini-flash-latest: HTTPSConnectionPool(host='generativelanguage.googleapis.com', port=443): Read timed out. (read timeout=120) | gemini-flash-l
-- ↺ catch-up giveaway: waiting
-- ↺ catch-up research: not-today
