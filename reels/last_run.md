@@ -1,3 +1,6 @@
+**2026-12-05 22:24** `quiz` ✅ skipped-late
+- ⏰ GitHub started this quiz run 527 min late — skipped (the next slot will post)
+---
 **2026-12-05 21:40** `lesson` ✅ published
 - 📚 Մնացել է 4 կարճ դասի սցենար։ Ժամանակն է գրել նորերը։
 - ✅ short A-009 published (16s, kw=True)
@@ -180,6 +183,3 @@
 
 Վաղը նույն ժամերին՝ ավտոմատ 🤖
 - ↺ catch-up digest: sent
----
-**2026-12-04 19:23** `news` ✅ skipped-late
-- ⏰ GitHub started this news run 526 min late — skipped (the next slot will post)
