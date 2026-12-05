@@ -1,3 +1,7 @@
+**2026-12-05 18:35** `alert` ✅ published
+- ✅ Alert Story BTC -15.9%
+- ✅ Alert Story ETH -15.9%
+---
 **2026-12-05 17:48** `story` ✅ skipped-late
 - ⏰ GitHub started this story run 551 min late — skipped (the next slot will post)
 ---
@@ -182,6 +186,3 @@
 - [news] chosen story confirmed by 3: Cointelegraph, Decrypt, Bitcoinist
 - ✅ News published (3 sources: Cointelegraph, Decrypt, Bitcoinist): Coinbase-ը հայտարարել է Code Red
 - ↺ catch-up news: published
----
-**2026-12-04 11:20** `poster` ✅ skipped-late
-- ⏰ GitHub started this poster run 1214 min late — skipped (the next slot will post)
