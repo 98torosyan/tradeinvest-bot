@@ -1,3 +1,10 @@
+**2026-12-06 19:09** `lesson` ✅ published
+- [analysis] ETH S zone=1243.20-1273.92 touches=1 other=1422.73
+- ✅ Analysis Reel ETH published
+- ✅ Story published
+- ℹ️ news: the last one is less than 2 h old
+- ↺ catch-up news: skipped
+---
 **2026-12-06 17:55** `story` ✅ skipped-late
 - ⏰ GitHub started this story run 558 min late — skipped (the next slot will post)
 ---
@@ -141,24 +148,3 @@
 ---
 **2026-12-05 17:48** `story` ✅ skipped-late
 - ⏰ GitHub started this story run 551 min late — skipped (the next slot will post)
----
-**2026-12-05 17:39** `analysis` ✅ moved
-- ℹ️ the analysis Reel moved to 19:07
-- ✅ Poster P-17 published
-- ↺ catch-up poster: published
-- ✅ Daily fact Story
-- ↺ catch-up fact: published
-- [news] https://cointelegraph.com/rss: 30 items
-- [news] https://www.coindesk.com/arc/outboundfeeds/rss/: 25 items
-- [news] https://decrypt.co/feed: 37 items
-- [news] https://www.theblock.co/rss.xml: 20 items
-- [news] https://cryptoslate.com/feed/: 10 items
-- [news] https://cryptonews.com/news/feed/: 20 items
-- [news] https://bitcoinist.com/feed/: 8 items
-- [news] https://u.today/rss: 88 items
-- [news] 49 fresh items → 2 stories confirmed by ≥2 sources
-- [news] chosen story confirmed by 7: Cointelegraph, CoinDesk, Decrypt, The Block, CryptoSlate, Cryptonews, U.Today
-- ✅ News published (7 sources: Cointelegraph, CoinDesk, Decrypt): Trump Media-ն $25 մլն է վճարել Bitcoin-ով վարկի համար
-- ↺ catch-up news: published
-- ↺ catch-up giveaway: waiting
-- ↺ catch-up research: not-today
