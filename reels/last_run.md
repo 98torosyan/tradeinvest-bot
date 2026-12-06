@@ -1,3 +1,6 @@
+**2026-12-06 19:56** `news` ✅ skipped-late
+- ⏰ GitHub started this news run 560 min late — skipped (the next slot will post)
+---
 **2026-12-06 19:35** `challenge` ✅ skipped-late
 - ⏰ GitHub started this challenge run 568 min late — skipped (the next slot will post)
 ---
@@ -144,7 +147,3 @@
 - ✅ Story published
 - ℹ️ news: the last one is less than 2 h old
 - ↺ catch-up news: skipped
----
-**2026-12-05 18:35** `alert` ✅ published
-- ✅ Alert Story BTC -15.9%
-- ✅ Alert Story ETH -15.9%
