@@ -1,3 +1,6 @@
+**2026-12-06 17:55** `story` ✅ skipped-late
+- ⏰ GitHub started this story run 558 min late — skipped (the next slot will post)
+---
 **2026-12-06 17:49** `alert` ✅ published
 - ✅ Alert Story BTC +8.8%
 - ✅ Alert Story ETH +9.8%
@@ -159,30 +162,3 @@
 - ↺ catch-up news: published
 - ↺ catch-up giveaway: waiting
 - ↺ catch-up research: not-today
----
-**2026-12-05 12:39** `lesson` ✅ published
-- ℹ️ the 30-day challenge is finished
-- ↺ catch-up challenge: skipped
-- [market] src_stooq failed: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=%5Espx&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(h
-- [market] SPX row dropped, sources: {'yahoo': 7297.07}
-- ✅ Market Story published
-- [market] src_stooq failed: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=%5Espx&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(h
-- [market] SPX row dropped, sources: {'yahoo': 7297.07}
-- [market] p2p_bybit failed: HTTPSConnectionPool(host='api2.bybit.com', port=443): Read timed out. (read timeout=20)
-- [amd] usd [359.947956, 360.1888714] p2p [370.365]
-- ✅ AMD Story published (P2P sources: 1)
-- ↺ catch-up story: published
-- ✅ Quiz Story from H-044
-- ↺ catch-up quiz: published
-- [news] https://cointelegraph.com/rss: 30 items
-- [news] https://www.coindesk.com/arc/outboundfeeds/rss/: 25 items
-- [news] https://decrypt.co/feed: 37 items
-- [news] https://www.theblock.co/rss.xml: 20 items
-- [news] https://cryptoslate.com/feed/: 10 items
-- [news] https://cryptonews.com/news/feed/: 20 items
-- [news] https://bitcoinist.com/feed/: 8 items
-- [news] https://u.today/rss: 88 items
-- [news] 65 fresh items → 5 stories confirmed by ≥2 sources
-- [news] chosen story confirmed by 2: CoinDesk, The Block
-- ✅ News published (2 sources: CoinDesk, The Block): ԱՄՆ-ում սահմանափակում են կանխատեսումների շուկաները
-- ↺ catch-up news: published
