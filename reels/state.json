@@ -2269,8 +2269,6 @@
    "user_mk-house-623.mp3"
   ],
   "moods/tense": [
-   "user_px-danger-music-620575.mp3",
-   "user_px-action-trailer-624648.mp3",
    "user_mk-mood-tension-680.mp3",
    "user_mk-mood-tension-281.mp3",
    "user_px-trap-instrumental-560466.mp3"
@@ -2292,7 +2290,7 @@
   "moods/inspire": "user_px-epic-motivation-618588.mp3",
   "moods/calm": "user_mk-mood-chill-25.mp3",
   "moods/tech": "user_mk-techno-117.mp3",
-  "moods/tense": "user_px-into-the-night-drill-20928.mp3",
+  "moods/tense": "user_px-action-trailer-624648.mp3",
   "moods/energy": "user_px-adrenaline-sport-620584.mp3"
  },
  "music_sections": {
@@ -2770,7 +2768,7 @@
   "user_mk-mood-tension-671.mp3": 4,
   "user_px-cinematic-hiphop-315904.mp3": 6,
   "user_mk-mood-chill-494.mp3": 4,
-  "user_px-danger-music-620575.mp3": 4,
+  "user_px-danger-music-620575.mp3": 5,
   "user_mk-mood-uplifting-684.mp3": 5,
   "user_mk-mood-uplifting-963.mp3": 5,
   "user_mk-house-371.mp3": 6,
@@ -2785,7 +2783,7 @@
   "user_mk-mood-tension-565.mp3": 5,
   "user_mk-mood-calm-127.mp3": 4,
   "user_mk-mood-tension-281.mp3": 3,
-  "user_px-action-trailer-624648.mp3": 4,
+  "user_px-action-trailer-624648.mp3": 5,
   "user_px-into-the-night-drill-20928.mp3": 6,
   "user_mk-mood-energetic-80.mp3": 2,
   "user_px-urban-hiphop-beat-623450.mp3": 3,
@@ -3272,8 +3270,8 @@
  "digest_last": "2026-12-05",
  "digest_followers": 48,
  "alerts": {
-  "BTC": 1796481345.527585,
-  "ETH": 1796481345.527585
+  "BTC": 1796564957.705533,
+  "ETH": 1796564957.705533
  },
  "econ_last": "2026-12-04",
  "weekly_last": "2026-11-29",

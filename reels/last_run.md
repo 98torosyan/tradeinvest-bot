@@ -1,3 +1,7 @@
+**2026-12-06 17:49** `alert` ✅ published
+- ✅ Alert Story BTC +8.8%
+- ✅ Alert Story ETH +9.8%
+---
 **2026-12-06 17:39** `analysis` ✅ moved
 - ℹ️ the analysis Reel moved to 19:07
 - ✅ Poster P-18 published
@@ -182,6 +186,3 @@
 - [news] chosen story confirmed by 2: CoinDesk, The Block
 - ✅ News published (2 sources: CoinDesk, The Block): ԱՄՆ-ում սահմանափակում են կանխատեսումների շուկաները
 - ↺ catch-up news: published
----
-**2026-12-05 08:33** `alert` ✅ skipped-quiet
-- 🌙 08:33 — quiet hours, alert skipped
