@@ -1,3 +1,6 @@
+**2026-12-06 19:35** `challenge` ✅ skipped-late
+- ⏰ GitHub started this challenge run 568 min late — skipped (the next slot will post)
+---
 **2026-12-06 19:09** `lesson` ✅ published
 - [analysis] ETH S zone=1243.20-1273.92 touches=1 other=1422.73
 - ✅ Analysis Reel ETH published
@@ -145,6 +148,3 @@
 **2026-12-05 18:35** `alert` ✅ published
 - ✅ Alert Story BTC -15.9%
 - ✅ Alert Story ETH -15.9%
----
-**2026-12-05 17:48** `story` ✅ skipped-late
-- ⏰ GitHub started this story run 551 min late — skipped (the next slot will post)
