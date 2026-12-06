@@ -1,3 +1,30 @@
+**2026-12-06 12:39** `lesson` ✅ published
+- ℹ️ the 30-day challenge is finished
+- ↺ catch-up challenge: skipped
+- [market] src_stooq failed: could not convert string to float: 'e.encode(c+n))'
+- [market] SPX row dropped, sources: {'yahoo': 7297.07}
+- ✅ Market Story published
+- [market] src_stooq failed: could not convert string to float: 'e.encode(c+n))'
+- [market] SPX row dropped, sources: {'yahoo': 7297.07}
+- [market] p2p_bybit failed: HTTPSConnectionPool(host='api2.bybit.com', port=443): Read timed out. (read timeout=20)
+- [amd] usd [359.943505, 360.1888714] p2p [365.45]
+- ✅ AMD Story published (P2P sources: 1)
+- ↺ catch-up story: published
+- ✅ Quiz Story from H-045
+- ↺ catch-up quiz: published
+- [news] https://cointelegraph.com/rss: 30 items
+- [news] https://www.coindesk.com/arc/outboundfeeds/rss/: 25 items
+- [news] https://decrypt.co/feed: 37 items
+- [news] https://www.theblock.co/rss.xml: 20 items
+- [news] https://cryptoslate.com/feed/: 10 items
+- [news] https://cryptonews.com/news/feed/: 20 items
+- [news] https://bitcoinist.com/feed/: 8 items
+- [news] https://u.today/rss: 90 items
+- [news] 31 fresh items → 3 stories confirmed by ≥2 sources
+- [news] chosen story confirmed by 4: Cointelegraph, CoinDesk, The Block, U.Today
+- ✅ News published (4 sources: Cointelegraph, CoinDesk, The Block): OpenAI-ն ու Anthropic-ը խոսել են ծածկագրման մասին
+- ↺ catch-up news: published
+---
 **2026-12-06 04:00** `news` ✅ skipped-quiet
 - 🌙 04:00 — quiet hours, news skipped
 ---
@@ -140,6 +167,3 @@
 ---
 **2026-12-05 04:53** `news` ✅ skipped-quiet
 - 🌙 04:53 — quiet hours, news skipped
----
-**2026-12-05 04:16** `digest` ✅ skipped-late
-- ⏰ GitHub started this digest run 383 min late — skipped (the next slot will post)
