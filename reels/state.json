@@ -1232,10 +1232,15 @@
    "date": "2026-12-06",
    "hour": 12,
    "topic": "divergence"
+  },
+  "A-010": {
+   "media": "17941837659419867",
+   "date": "2026-12-06",
+   "hour": 21
   }
  },
  "palette": {
-  "news": 119
+  "news": 120
  },
  "posted_links": [
   "https://decrypt.co/379365/circle-tether-freeze-stablecoins-bitget-hack",
@@ -1432,7 +1437,9 @@
   "https://www.theblock.co/news/ecosystems/2026-12-05-openai-anthropic-say-their-ai-models-found-weaknesses-in-internet-cryptography-as-binance-river-move-coins-450786",
   "https://u.today/binance-announces-major-bitcoin-cold-wallet-migration",
   "https://decrypt.co/384652/ai-found-cryptography-weaknesses-not-an-immediate-threat-say-anthropic-and-openai",
-  "https://cryptoslate.com/openai-and-anthropic-report-cryptographic-weaknesses-did-the-nsa-know-first/"
+  "https://cryptoslate.com/openai-and-anthropic-report-cryptographic-weaknesses-did-the-nsa-know-first/",
+  "https://decrypt.co/384656/tornado-cash-users-told-to-calmly-withdraw-as-ethereum-foundation-flags-bn254-flaw",
+  "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811"
  ],
  "used_broll": [
   17238361,
@@ -1540,10 +1547,6 @@
  "last_track": "story_mixkit-electropop-870.mp3",
  "last_cta": "save",
  "news_media": [
-  {
-   "media": "17916640128464532",
-   "date": "2026-10-22"
-  },
   {
    "media": "18056547821801910",
    "date": "2026-10-23"
@@ -1832,6 +1835,12 @@
    "media": "18093784379268907",
    "date": "2026-12-06",
    "at": "2026-12-06T17:39:45.955895+04:00",
+   "sources": 2
+  },
+  {
+   "media": "18118489922352080",
+   "date": "2026-12-06",
+   "at": "2026-12-06T21:39:22.362949+04:00",
    "sources": 2
   }
  ],
@@ -2268,12 +2277,10 @@
    "user_mk-house-623.mp3"
   ],
   "moods/tense": [
-   "user_mk-mood-tension-680.mp3",
    "user_mk-mood-tension-281.mp3",
    "user_px-trap-instrumental-560466.mp3"
   ],
   "moods/energy": [
-   "user_mk-mood-energetic-989.mp3",
    "user_mk-mood-energetic-706.mp3",
    "user_mk-mood-energetic-1068.mp3",
    "user_mk-mood-energetic-51.mp3",
@@ -2289,8 +2296,8 @@
   "moods/inspire": "user_px-epic-motivation-618588.mp3",
   "moods/calm": "user_mk-mood-chill-25.mp3",
   "moods/tech": "user_mk-techno-134.mp3",
-  "moods/tense": "user_px-action-trailer-624648.mp3",
-  "moods/energy": "user_px-adrenaline-sport-620584.mp3"
+  "moods/tense": "user_mk-mood-tension-680.mp3",
+  "moods/energy": "user_mk-mood-energetic-989.mp3"
  },
  "music_sections": {
   "delayed-flight.mp3": [
@@ -2739,7 +2746,7 @@
  },
  "music_uses": {
   "delayed-flight.mp3": 1,
-  "user_momotmusic-inspiring-reels-406484.mp3": 135,
+  "user_momotmusic-inspiring-reels-406484.mp3": 136,
   "user_the-mountain-tech-corporate-593075.mp3": 17,
   "story_mixkit-electropop-870.mp3": 104,
   "user_the-mountain-finance-background-449885.mp3": 17,
@@ -2754,7 +2761,7 @@
   "user_mk-mood-uplifting-31.mp3": 5,
   "user_mk-mood-chill-16.mp3": 3,
   "user_mk-techno-117.mp3": 7,
-  "user_mk-mood-tension-680.mp3": 3,
+  "user_mk-mood-tension-680.mp3": 4,
   "user_mk-mood-uplifting-839.mp3": 4,
   "user_mk-mood-uplifting-32.mp3": 6,
   "user_mk-techno-134.mp3": 8,
@@ -2789,7 +2796,7 @@
   "user_px-phonk-reel-614877.mp3": 1,
   "user_px-adrenaline-sport-620584.mp3": 3,
   "user_mk-mood-energetic-1068.mp3": 1,
-  "user_mk-mood-energetic-989.mp3": 1
+  "user_mk-mood-energetic-989.mp3": 2
  },
  "low_alert": "2026-10-07",
  "hits_low_alert": "2026-10-17",
@@ -2955,6 +2962,11 @@
   "A-009": {
    "media": "18148660723595830",
    "date": "2026-12-05",
+   "kw": true
+  },
+  "A-010": {
+   "media": "17941837659419867",
+   "date": "2026-12-06",
    "kw": true
   }
  },
@@ -3271,14 +3283,14 @@
   "term": 11,
   "num": 10
  },
- "digest_last": "2026-12-05",
- "digest_followers": 48,
+ "digest_last": "2026-12-06",
+ "digest_followers": 49,
  "alerts": {
   "BTC": 1796564957.705533,
   "ETH": 1796564957.705533
  },
  "econ_last": "2026-12-04",
- "weekly_last": "2026-11-29",
+ "weekly_last": "2026-12-06",
  "weekly_media": [
   {
    "media": "18115134854594387",
@@ -3295,6 +3307,10 @@
   {
    "media": "17928638301440587",
    "date": "2026-11-29"
+  },
+  {
+   "media": "18381971503208208",
+   "date": "2026-12-06"
   }
  ],
  "followers_last": 44,
@@ -4353,6 +4369,6 @@
    "seed": "GA-1-0-2026-12-05"
   }
  },
- "arm_last": "2026-12-05",
- "shorts_low_alert": "2026-12-05"
+ "arm_last": "2026-12-06",
+ "shorts_low_alert": "2026-12-06"
 }
