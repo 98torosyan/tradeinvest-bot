@@ -1,3 +1,6 @@
+**2026-12-07 00:23** `fact` ✅ skipped-quiet
+- 🌙 00:23 — quiet hours, fact skipped
+---
 **2026-12-06 23:14** `poster` ✅ skipped-late
 - ⏰ GitHub started this poster run 488 min late — skipped (the next slot will post)
 ---
@@ -141,42 +144,3 @@
 ---
 **2026-12-05 22:24** `quiz` ✅ skipped-late
 - ⏰ GitHub started this quiz run 527 min late — skipped (the next slot will post)
----
-**2026-12-05 21:40** `lesson` ✅ published
-- 📚 Մնացել է 4 կարճ դասի սցենար։ Ժամանակն է գրել նորերը։
-- ✅ short A-009 published (16s, kw=True)
-- ✅ Story published
-- [news] https://cointelegraph.com/rss: 30 items
-- [news] https://www.coindesk.com/arc/outboundfeeds/rss/: 25 items
-- [news] https://decrypt.co/feed: 37 items
-- [news] https://www.theblock.co/rss.xml: 20 items
-- [news] https://cryptoslate.com/feed/: 10 items
-- [news] https://cryptonews.com/news/feed/: 20 items
-- [news] https://bitcoinist.com/feed/: 8 items
-- [news] https://u.today/rss: 89 items
-- [news] 32 fresh items → 1 stories confirmed by ≥2 sources
-- [news] chosen story confirmed by 2: CoinDesk, CryptoSlate
-- ✅ News published (2 sources: CoinDesk, CryptoSlate): Bitcoin-ի գինը իջել է $42,000-ից ցածր
-- ↺ catch-up news: published
-- 🎁 Giveaway-ն ավարտվեց, բայց ճիշտ մասնակցություն (2 ընկերոջ նշում) չկա։
-- ✅ Giveaway drawn: 0 entries
-- ↺ catch-up giveaway: drawn
-- 🌙 Օրվա ամփոփում · 2026-12-05
-
-✅ Հրապարակվեց՝ 11
-• 12:39 Quiz Story
-• 12:39 Reel-ը Story-ում
-• 12:39 Լուր (Story)
-• 12:39 Շուկայի Story
-• 17:39 Լուր (Story)
-• 17:39 Պոստեր
-• 17:39 Փաստ / տերմին Story
-• 18:35 Alert Story
-• 18:35 Alert Story
-• 19:09 Reel-ը Story-ում
-• 19:09 Վերլուծություն (Reel)
-
-👥 Հետևորդներ՝ 48 (+2 օրում)
-
-Վաղը նույն ժամերին՝ ավտոմատ 🤖
-- ↺ catch-up digest: sent
