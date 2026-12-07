@@ -1,3 +1,6 @@
+**2026-12-07 20:10** `story` ✅ skipped-late
+- ⏰ GitHub started this story run 694 min late — skipped (the next slot will post)
+---
 **2026-12-07 19:09** `lesson` ❌ failed
 - [analysis] GOLD S zone=3425.20-3486.08 touches=1 other=3847.80
 - ❌ lesson սխալ՝ InstagramPublishError: container 18139418719805088 did not finish within 300s
@@ -141,7 +144,3 @@
 ---
 **2026-12-06 17:55** `story` ✅ skipped-late
 - ⏰ GitHub started this story run 558 min late — skipped (the next slot will post)
----
-**2026-12-06 17:49** `alert` ✅ published
-- ✅ Alert Story BTC +8.8%
-- ✅ Alert Story ETH +9.8%
