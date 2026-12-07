@@ -1,3 +1,7 @@
+**2026-12-07 19:09** `lesson` ❌ failed
+- [analysis] GOLD S zone=3425.20-3486.08 touches=1 other=3847.80
+- ❌ lesson սխալ՝ InstagramPublishError: container 18139418719805088 did not finish within 300s
+---
 **2026-12-07 17:39** `analysis` ✅ moved
 - ℹ️ the analysis Reel moved to 19:07
 - ✅ Carousel C-09 published (6 slides)
@@ -141,24 +145,3 @@
 **2026-12-06 17:49** `alert` ✅ published
 - ✅ Alert Story BTC +8.8%
 - ✅ Alert Story ETH +9.8%
----
-**2026-12-06 17:39** `analysis` ✅ moved
-- ℹ️ the analysis Reel moved to 19:07
-- ✅ Poster P-18 published
-- ↺ catch-up poster: published
-- ✅ Daily term Story
-- ↺ catch-up fact: published
-- [news] https://cointelegraph.com/rss: 30 items
-- [news] https://www.coindesk.com/arc/outboundfeeds/rss/: 25 items
-- [news] https://decrypt.co/feed: 37 items
-- [news] https://www.theblock.co/rss.xml: 20 items
-- [news] https://cryptoslate.com/feed/: 10 items
-- [news] https://cryptonews.com/news/feed/: 20 items
-- [news] https://bitcoinist.com/feed/: 8 items
-- [news] https://u.today/rss: 91 items
-- [news] 31 fresh items → 3 stories confirmed by ≥2 sources
-- [news] chosen story confirmed by 2: Decrypt, CryptoSlate
-- ✅ News published (2 sources: Decrypt, CryptoSlate): Արհեստական բանականությունը հայտնաբերել է գաղտնագրային թույլ կողմեր
-- ↺ catch-up news: published
-- ↺ catch-up giveaway: waiting
-- ↺ catch-up research: not-today
