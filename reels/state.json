@@ -3313,7 +3313,7 @@
    "date": "2026-12-06"
   }
  ],
- "followers_last": 44,
+ "followers_last": 50,
  "followers_hist": [
   {
    "date": "2026-11-09",
@@ -3330,6 +3330,10 @@
   {
    "date": "2026-11-30",
    "n": 44
+  },
+  {
+   "date": "2026-12-07",
+   "n": 50
   }
  ],
  "weekly_reports": [
@@ -4340,6 +4344,348 @@
     }
    ],
    "followers": 44
+  },
+  {
+   "date": "2026-12-07",
+   "rows": [
+    {
+     "id": "2026-12-06",
+     "kind": "Շաբաթվա ամփոփում",
+     "reach": 33,
+     "views": 37,
+     "saved": 0,
+     "shares": 0,
+     "likes": 0,
+     "eng": 0.0,
+     "watch": 3233,
+     "hour": 17
+    },
+    {
+     "id": "A-010",
+     "kind": "Կարճ դաս",
+     "reach": 47,
+     "views": 66,
+     "saved": 0,
+     "shares": 0,
+     "likes": 0,
+     "eng": 0.0,
+     "watch": 4224,
+     "hour": 17
+    },
+    {
+     "id": "ETH",
+     "kind": "Վերլուծություն",
+     "reach": 79,
+     "views": 99,
+     "saved": 0,
+     "shares": 0,
+     "likes": 0,
+     "eng": 0.0,
+     "watch": 3466,
+     "hour": 15
+    },
+    {
+     "id": "P-18",
+     "kind": "Պոստեր",
+     "reach": 9,
+     "views": 20,
+     "saved": 0,
+     "shares": 0,
+     "likes": 0,
+     "eng": 0.0,
+     "watch": 0,
+     "hour": 13
+    },
+    {
+     "id": "61507",
+     "kind": "Հին գրառում",
+     "reach": 113,
+     "views": 127,
+     "saved": 1,
+     "shares": 0,
+     "likes": 0,
+     "eng": 0.008849557522123894,
+     "watch": 4933,
+     "hour": 9
+    },
+    {
+     "id": "A-009",
+     "kind": "Կարճ դաս",
+     "reach": 107,
+     "views": 130,
+     "saved": 0,
+     "shares": 0,
+     "likes": 0,
+     "eng": 0.0,
+     "watch": 4871,
+     "hour": 17
+    },
+    {
+     "id": "BTC",
+     "kind": "Վերլուծություն",
+     "reach": 111,
+     "views": 137,
+     "saved": 0,
+     "shares": 0,
+     "likes": 0,
+     "eng": 0.0,
+     "watch": 3719,
+     "hour": 15
+    },
+    {
+     "id": "P-17",
+     "kind": "Պոստեր",
+     "reach": 11,
+     "views": 21,
+     "saved": 0,
+     "shares": 0,
+     "likes": 2,
+     "eng": 0.0,
+     "watch": 0,
+     "hour": 13
+    },
+    {
+     "id": "03490",
+     "kind": "Հին գրառում",
+     "reach": 118,
+     "views": 145,
+     "saved": 0,
+     "shares": 0,
+     "likes": 1,
+     "eng": 0.0,
+     "watch": 7313,
+     "hour": 9
+    },
+    {
+     "id": "A-008",
+     "kind": "Կարճ դաս",
+     "reach": 130,
+     "views": 152,
+     "saved": 3,
+     "shares": 0,
+     "likes": 0,
+     "eng": 0.023076923076923078,
+     "watch": 6489,
+     "hour": 17
+    },
+    {
+     "id": "NDX",
+     "kind": "Վերլուծություն",
+     "reach": 108,
+     "views": 154,
+     "saved": 0,
+     "shares": 0,
+     "likes": 1,
+     "eng": 0.0,
+     "watch": 5482,
+     "hour": 15
+    },
+    {
+     "id": "C-08",
+     "kind": "Կարուսել",
+     "reach": 10,
+     "views": 28,
+     "saved": 0,
+     "shares": 0,
+     "likes": 1,
+     "eng": 0.0,
+     "watch": 0,
+     "hour": 13
+    },
+    {
+     "id": "49528",
+     "kind": "Հին գրառում",
+     "reach": 45,
+     "views": 64,
+     "saved": 0,
+     "shares": 0,
+     "likes": 0,
+     "eng": 0.0,
+     "watch": 8781,
+     "hour": 9
+    },
+    {
+     "id": "A-007",
+     "kind": "Կարճ դաս",
+     "reach": 59,
+     "views": 83,
+     "saved": 1,
+     "shares": 0,
+     "likes": 0,
+     "eng": 0.01694915254237288,
+     "watch": 4969,
+     "hour": 17
+    },
+    {
+     "id": "P-16",
+     "kind": "Պոստեր",
+     "reach": 14,
+     "views": 33,
+     "saved": 0,
+     "shares": 0,
+     "likes": 0,
+     "eng": 0.0,
+     "watch": 0,
+     "hour": 13
+    },
+    {
+     "id": "12916",
+     "kind": "Հին գրառում",
+     "reach": 61,
+     "views": 73,
+     "saved": 0,
+     "shares": 0,
+     "likes": 0,
+     "eng": 0.0,
+     "watch": 4403,
+     "hour": 9
+    },
+    {
+     "id": "A-006",
+     "kind": "Կարճ դաս",
+     "reach": 111,
+     "views": 148,
+     "saved": 1,
+     "shares": 0,
+     "likes": 1,
+     "eng": 0.009009009009009009,
+     "watch": 6010,
+     "hour": 17
+    },
+    {
+     "id": "GOLD",
+     "kind": "Վերլուծություն",
+     "reach": 121,
+     "views": 150,
+     "saved": 0,
+     "shares": 0,
+     "likes": 1,
+     "eng": 0.0,
+     "watch": 3492,
+     "hour": 15
+    },
+    {
+     "id": "C-07",
+     "kind": "Կարուսել",
+     "reach": 14,
+     "views": 30,
+     "saved": 1,
+     "shares": 0,
+     "likes": 0,
+     "eng": 0.07142857142857142,
+     "watch": 0,
+     "hour": 13
+    },
+    {
+     "id": "01526",
+     "kind": "Հին գրառում",
+     "reach": 109,
+     "views": 132,
+     "saved": 0,
+     "shares": 0,
+     "likes": 0,
+     "eng": 0.0,
+     "watch": 7057,
+     "hour": 9
+    },
+    {
+     "id": "A-005",
+     "kind": "Կարճ դաս",
+     "reach": 50,
+     "views": 57,
+     "saved": 0,
+     "shares": 0,
+     "likes": 0,
+     "eng": 0.0,
+     "watch": 2682,
+     "hour": 18
+    },
+    {
+     "id": "BTC",
+     "kind": "Վերլուծություն",
+     "reach": 79,
+     "views": 107,
+     "saved": 0,
+     "shares": 0,
+     "likes": 0,
+     "eng": 0.0,
+     "watch": 3698,
+     "hour": 15
+    },
+    {
+     "id": "P-15",
+     "kind": "Պոստեր",
+     "reach": 14,
+     "views": 29,
+     "saved": 0,
+     "shares": 0,
+     "likes": 0,
+     "eng": 0.0,
+     "watch": 0,
+     "hour": 13
+    },
+    {
+     "id": "47830",
+     "kind": "Հին գրառում",
+     "reach": 113,
+     "views": 130,
+     "saved": 0,
+     "shares": 0,
+     "likes": 0,
+     "eng": 0.0,
+     "watch": 5700,
+     "hour": 9
+    },
+    {
+     "id": "A-004",
+     "kind": "Կարճ դաս",
+     "reach": 90,
+     "views": 108,
+     "saved": 0,
+     "shares": 0,
+     "likes": 0,
+     "eng": 0.0,
+     "watch": 4039,
+     "hour": 17
+    },
+    {
+     "id": "GOLD",
+     "kind": "Վերլուծություն",
+     "reach": 113,
+     "views": 159,
+     "saved": 1,
+     "shares": 0,
+     "likes": 1,
+     "eng": 0.008849557522123894,
+     "watch": 4137,
+     "hour": 15
+    },
+    {
+     "id": "C-06",
+     "kind": "Կարուսել",
+     "reach": 14,
+     "views": 55,
+     "saved": 1,
+     "shares": 0,
+     "likes": 1,
+     "eng": 0.07142857142857142,
+     "watch": 0,
+     "hour": 13
+    },
+    {
+     "id": "17304",
+     "kind": "Հին գրառում",
+     "reach": 123,
+     "views": 143,
+     "saved": 0,
+     "shares": 0,
+     "likes": 2,
+     "eng": 0.0,
+     "watch": 6705,
+     "hour": 9
+    }
+   ],
+   "followers": 50
   }
  ],
  "chart_lesson_n": 10,
