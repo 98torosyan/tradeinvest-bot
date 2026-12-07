@@ -1,3 +1,6 @@
+**2026-12-07 04:09** `news` ✅ skipped-quiet
+- 🌙 04:09 — quiet hours, news skipped
+---
 **2026-12-07 03:41** `digest` ✅ skipped-late
 - ⏰ GitHub started this digest run 349 min late — skipped (the next slot will post)
 ---
@@ -141,6 +144,3 @@
 ---
 **2026-12-06 03:30** `digest` ✅ skipped-late
 - ⏰ GitHub started this digest run 337 min late — skipped (the next slot will post)
----
-**2026-12-06 03:27** `lesson` ✅ skipped-quiet
-- 🌙 03:27 — quiet hours, lesson skipped
