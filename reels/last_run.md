@@ -1,3 +1,6 @@
+**2026-12-08 03:15** `quiz` ✅ skipped-quiet
+- 🌙 03:15 — quiet hours, quiz skipped
+---
 **2026-12-08 02:07** `lesson` ✅ skipped-quiet
 - 🌙 02:07 — quiet hours, lesson skipped
 ---
@@ -170,6 +173,3 @@
 
 Վաղը նույն ժամերին՝ ավտոմատ 🤖
 - ↺ catch-up digest: sent
----
-**2026-12-06 21:27** `lesson` ✅ skipped-late
-- ⏰ GitHub started this lesson run 530 min late — skipped (the next slot will post)
