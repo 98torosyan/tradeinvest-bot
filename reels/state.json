@@ -1243,10 +1243,15 @@
    "date": "2026-12-07",
    "hour": 12,
    "topic": "inside"
+  },
+  "A-011": {
+   "media": "18076063685759840",
+   "date": "2026-12-07",
+   "hour": 21
   }
  },
  "palette": {
-  "news": 122
+  "news": 123
  },
  "posted_links": [
   "https://decrypt.co/379365/circle-tether-freeze-stablecoins-bitget-hack",
@@ -1450,7 +1455,26 @@
   "https://bitcoinist.com/tornado-cash-ethereum-security-warning/",
   "https://u.today/top-ethereum-researcher-urges-tornado-cash-users-to-withdraw-funds",
   "https://www.theblock.co/news/business/2026-12-07-lloyds-launches-blockchain-wallet-for-tokenized-deposits-and-money-market-funds-450872",
-  "https://bitcoinist.com/lloyds-bank-blockchain-wallet/"
+  "https://bitcoinist.com/lloyds-bank-blockchain-wallet/",
+  "https://cointelegraph.com/news/strategy-buy-500-bitcoin-unrealized-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://decrypt.co/384675/strategy-buys-24m-in-bitcoin-says-the-fear-is-louder-than-the-threat",
+  "https://www.theblock.co/news/business/2026-12-07-strive-scoops-up-758-btc-35-million-largest-public-company-bitcoin-holder-after-strategy-451115",
+  "https://www.theblock.co/news/ecosystems/2026-12-07-bitcoin-security-consortium-blackrock-coinbase-strategy-post-quantum-signatures-451113",
+  "https://www.theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894",
+  "https://www.theblock.co/news/business/2026-12-07-smarter-web-sells-805-btc-cutting-bitcoin-treasury-by-28-to-clear-coinbase-debt-450886",
+  "https://www.theblock.co/news/markets/2026-12-07-spot-bitcoin-etfs-second-largest-weekly-outflow-450864",
+  "https://cryptoslate.com/michael-saylor-opposes-freezing-anyones-bitcoin-as-quantum-security-debate-heats-up/",
+  "https://cryptoslate.com/binance-and-coinbase-resume-apecoin-transfers-but-a-9-9-million-exploit-leaves-apechain-users-stranded/",
+  "https://cryptoslate.com/bitcoin-is-creating-25-fewer-btc-every-day-but-that-could-change-on-december-12/",
+  "https://bitcoinist.com/bitcoin-long-term-holder-losses-exchange-deposits/",
+  "https://u.today/bitcoin-btc-posts-biggest-daily-gain-since-february",
+  "https://u.today/xrp-outperforms-bitcoin-and-ethereum-in-weekly-etf-flows-0",
+  "https://u.today/xrp-hits-60-in-order-cancellation-metric-explaining-why-it-is-bullish",
+  "https://u.today/not-theft-ripple-cto-emeritus-on-ai-lab-taking-satoshis-1-million-bitcoin",
+  "https://u.today/rapper-lil-pump-is-suddenly-bitcoin-btc-cryptography-expert",
+  "https://u.today/bitcoin-holders-ramp-up-quantum-defenses-galaxy-digital-says",
+  "https://u.today/top-weekly-crypto-news-bitcoin-suffers-record-4-billion-capitulation-ripple-accelerates-quantum",
+  "https://u.today/price-analysis/xrp-and-shiba-inu-shib-price-analysis-for-december-7-markets-chance-to-make-it-back"
  ],
  "used_broll": [
   17238361,
@@ -1558,10 +1582,6 @@
  "last_track": "story_mixkit-electropop-870.mp3",
  "last_cta": "save",
  "news_media": [
-  {
-   "media": "18109364567227457",
-   "date": "2026-10-23"
-  },
   {
    "media": "18200472637387443",
    "date": "2026-10-24"
@@ -1857,6 +1877,12 @@
    "date": "2026-12-07",
    "at": "2026-12-07T17:39:33.485031+04:00",
    "sources": 2
+  },
+  {
+   "media": "18139310713672004",
+   "date": "2026-12-07",
+   "at": "2026-12-07T21:42:40.085197+04:00",
+   "sources": 6
   }
  ],
  "quiz_count": 46,
@@ -2286,9 +2312,7 @@
    "user_mk-house-371.mp3",
    "user_mk-house-623.mp3"
   ],
-  "moods/tense": [
-   "user_px-trap-instrumental-560466.mp3"
-  ],
+  "moods/tense": [],
   "moods/energy": [
    "user_mk-mood-energetic-706.mp3",
    "user_mk-mood-energetic-1068.mp3",
@@ -2305,7 +2329,7 @@
   "moods/inspire": "user_px-epic-motivation-618588.mp3",
   "moods/calm": "user_mk-mood-chill-25.mp3",
   "moods/tech": "user_px-house-flying-580004.mp3",
-  "moods/tense": "user_mk-mood-tension-281.mp3",
+  "moods/tense": "user_px-trap-instrumental-560466.mp3",
   "moods/energy": "user_mk-mood-energetic-989.mp3"
  },
  "music_sections": {
@@ -2759,7 +2783,7 @@
  },
  "music_uses": {
   "delayed-flight.mp3": 1,
-  "user_momotmusic-inspiring-reels-406484.mp3": 138,
+  "user_momotmusic-inspiring-reels-406484.mp3": 139,
   "user_the-mountain-tech-corporate-593075.mp3": 17,
   "story_mixkit-electropop-870.mp3": 104,
   "user_the-mountain-finance-background-449885.mp3": 17,
@@ -2767,7 +2791,7 @@
   "user_apalonbeats-finance-money-trading-invest.mp3": 17,
   "user_the-mountain-market-systems-146118.mp3": 18,
   "user_soundsurfer-trading-254548.mp3": 18,
-  "user_px-trap-instrumental-560466.mp3": 4,
+  "user_px-trap-instrumental-560466.mp3": 5,
   "user_px-gym-phonk-620567.mp3": 3,
   "user_px-house-flying-580004.mp3": 8,
   "user_mk-mood-uplifting-682.mp3": 6,
@@ -2981,6 +3005,11 @@
   "A-010": {
    "media": "17941837659419867",
    "date": "2026-12-06",
+   "kw": true
+  },
+  "A-011": {
+   "media": "18076063685759840",
+   "date": "2026-12-07",
    "kw": true
   }
  },
@@ -3301,8 +3330,8 @@
   "term": 11,
   "num": 11
  },
- "digest_last": "2026-12-06",
- "digest_followers": 49,
+ "digest_last": "2026-12-07",
+ "digest_followers": 50,
  "alerts": {
   "BTC": 1796564957.705533,
   "ETH": 1796564957.705533
@@ -4734,6 +4763,6 @@
    "seed": "GA-1-0-2026-12-05"
   }
  },
- "arm_last": "2026-12-06",
- "shorts_low_alert": "2026-12-06"
+ "arm_last": "2026-12-07",
+ "shorts_low_alert": "2026-12-07"
 }

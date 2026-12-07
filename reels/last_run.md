@@ -1,3 +1,39 @@
+**2026-12-07 21:42** `lesson` ✅ published
+- 📚 Մնացել է 2 կարճ դասի սցենար։ Ժամանակն է գրել նորերը։
+- ✅ short A-011 published (18s, kw=True)
+- ✅ Story published
+- [news] https://cointelegraph.com/rss: 30 items
+- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
+- [news] https://decrypt.co/feed: 36 items
+- [news] https://www.theblock.co/rss.xml: 19 items
+- [news] https://cryptoslate.com/feed/: 10 items
+- [news] https://cryptonews.com/news/feed/: 20 items
+- [news] https://bitcoinist.com/feed/: 8 items
+- [news] https://u.today/rss: 96 items
+- [news] 57 fresh items → 6 stories confirmed by ≥2 sources
+- [news] chosen story confirmed by 6: Cointelegraph, Decrypt, The Block, CryptoSlate, Bitcoinist, U.Today
+- ✅ News published (6 sources: Cointelegraph, Decrypt, The Block): Խոշոր ընկերությունները պաշտպանում են Bitcoin-ը
+- ↺ catch-up news: published
+- ↺ catch-up giveaway: waiting
+- 🌙 Օրվա ամփոփում · 2026-12-07
+
+✅ Հրապարակվեց՝ 7
+• 12:39 Quiz Story
+• 12:39 Reel-ը Story-ում
+• 12:39 Լուր (Story)
+• 12:39 Շուկայի Story
+• 17:39 Լուր (Story)
+• 17:39 Կարուսել
+• 17:39 Փաստ / տերմին Story
+
+❌ Սխալներ՝ 1
+• 19:09 Կարճ դաս / վերլուծություն
+
+👥 Հետևորդներ՝ 50 (+1 օրում)
+
+Վաղը նույն ժամերին՝ ավտոմատ 🤖
+- ↺ catch-up digest: sent
+---
 **2026-12-07 20:10** `story` ✅ skipped-late
 - ⏰ GitHub started this story run 694 min late — skipped (the next slot will post)
 ---
@@ -141,6 +177,3 @@
 - ✅ Story published
 - ℹ️ news: the last one is less than 2 h old
 - ↺ catch-up news: skipped
----
-**2026-12-06 17:55** `story` ✅ skipped-late
-- ⏰ GitHub started this story run 558 min late — skipped (the next slot will post)
