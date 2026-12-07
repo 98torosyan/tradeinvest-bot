@@ -1,3 +1,6 @@
+**2026-12-07 23:05** `challenge` ✅ skipped-late
+- ⏰ GitHub started this challenge run 779 min late — skipped (the next slot will post)
+---
 **2026-12-07 21:42** `lesson` ✅ published
 - 📚 Մնացել է 2 կարճ դասի սցենար։ Ժամանակն է գրել նորերը։
 - ✅ short A-011 published (18s, kw=True)
@@ -170,10 +173,3 @@
 ---
 **2026-12-06 19:35** `challenge` ✅ skipped-late
 - ⏰ GitHub started this challenge run 568 min late — skipped (the next slot will post)
----
-**2026-12-06 19:09** `lesson` ✅ published
-- [analysis] ETH S zone=1243.20-1273.92 touches=1 other=1422.73
-- ✅ Analysis Reel ETH published
-- ✅ Story published
-- ℹ️ news: the last one is less than 2 h old
-- ↺ catch-up news: skipped
