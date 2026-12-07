@@ -1246,7 +1246,7 @@
   }
  },
  "palette": {
-  "news": 121
+  "news": 122
  },
  "posted_links": [
   "https://decrypt.co/379365/circle-tether-freeze-stablecoins-bitget-hack",
@@ -1448,7 +1448,9 @@
   "https://www.theblock.co/news/ecosystems/2026-12-06-ethereum-foundation-says-widely-used-cryptography-is-weak-urges-tornado-cash-users-to-withdraw-funds-450811",
   "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "https://bitcoinist.com/tornado-cash-ethereum-security-warning/",
-  "https://u.today/top-ethereum-researcher-urges-tornado-cash-users-to-withdraw-funds"
+  "https://u.today/top-ethereum-researcher-urges-tornado-cash-users-to-withdraw-funds",
+  "https://www.theblock.co/news/business/2026-12-07-lloyds-launches-blockchain-wallet-for-tokenized-deposits-and-money-market-funds-450872",
+  "https://bitcoinist.com/lloyds-bank-blockchain-wallet/"
  ],
  "used_broll": [
   17238361,
@@ -1556,10 +1558,6 @@
  "last_track": "story_mixkit-electropop-870.mp3",
  "last_cta": "save",
  "news_media": [
-  {
-   "media": "17994420447022673",
-   "date": "2026-10-23"
-  },
   {
    "media": "18109364567227457",
    "date": "2026-10-23"
@@ -1853,6 +1851,12 @@
    "date": "2026-12-07",
    "at": "2026-12-07T12:39:07.311983+04:00",
    "sources": 3
+  },
+  {
+   "media": "17902237152611052",
+   "date": "2026-12-07",
+   "at": "2026-12-07T17:39:33.485031+04:00",
+   "sources": 2
   }
  ],
  "quiz_count": 46,
@@ -2279,7 +2283,6 @@
    "user_mk-mood-chill-256.mp3"
   ],
   "moods/tech": [
-   "user_mk-techno-162.mp3",
    "user_px-house-flying-580004.mp3",
    "user_mk-house-371.mp3",
    "user_mk-house-623.mp3"
@@ -2302,7 +2305,7 @@
   "story": "user_mk-mood-uplifting-1001.mp3",
   "moods/inspire": "user_px-epic-motivation-618588.mp3",
   "moods/calm": "user_mk-mood-chill-25.mp3",
-  "moods/tech": "user_mk-techno-134.mp3",
+  "moods/tech": "user_mk-techno-162.mp3",
   "moods/tense": "user_mk-mood-tension-281.mp3",
   "moods/energy": "user_mk-mood-energetic-989.mp3"
  },
@@ -2757,7 +2760,7 @@
  },
  "music_uses": {
   "delayed-flight.mp3": 1,
-  "user_momotmusic-inspiring-reels-406484.mp3": 137,
+  "user_momotmusic-inspiring-reels-406484.mp3": 138,
   "user_the-mountain-tech-corporate-593075.mp3": 17,
   "story_mixkit-electropop-870.mp3": 104,
   "user_the-mountain-finance-background-449885.mp3": 17,
@@ -2790,7 +2793,7 @@
   "user_mk-mood-uplifting-963.mp3": 5,
   "user_mk-house-371.mp3": 6,
   "user_mk-mood-chill-256.mp3": 4,
-  "user_mk-techno-162.mp3": 7,
+  "user_mk-techno-162.mp3": 8,
   "user_mk-mood-tension-871.mp3": 5,
   "user_mk-mood-tension-676.mp3": 4,
   "user_mk-mood-calm-443.mp3": 3,
@@ -3207,9 +3210,13 @@
   "C-08": {
    "media": "18135954035492692",
    "date": "2026-12-04"
+  },
+  "C-09": {
+   "media": "17959383273300395",
+   "date": "2026-12-07"
   }
  },
- "edu_carousel_last": "2026-12-04",
+ "edu_carousel_last": "2026-12-07",
  "challenge30": {
   "day": 30,
   "last": "2026-12-04"
@@ -3289,11 +3296,11 @@
   }
  },
  "daily_fact": {
-  "n": 32,
-  "last": "2026-12-06",
+  "n": 33,
+  "last": "2026-12-07",
   "fact": 11,
   "term": 11,
-  "num": 10
+  "num": 11
  },
  "digest_last": "2026-12-06",
  "digest_followers": 49,
