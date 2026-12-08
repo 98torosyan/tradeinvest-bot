@@ -1,3 +1,6 @@
+**2026-12-09 03:30** `fact` ✅ skipped-quiet
+- 🌙 03:30 — quiet hours, fact skipped
+---
 **2026-12-09 02:20** `poster` ✅ skipped-quiet
 - 🌙 02:20 — quiet hours, poster skipped
 ---
@@ -153,7 +156,3 @@
 ---
 **2026-12-07 20:10** `story` ✅ skipped-late
 - ⏰ GitHub started this story run 694 min late — skipped (the next slot will post)
----
-**2026-12-07 19:09** `lesson` ❌ failed
-- [analysis] GOLD S zone=3425.20-3486.08 touches=1 other=3847.80
-- ❌ lesson սխալ՝ InstagramPublishError: container 18139418719805088 did not finish within 300s
