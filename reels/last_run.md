@@ -1,3 +1,13 @@
+**2026-12-08 17:39** `analysis` ✅ moved
+- ℹ️ the analysis Reel moved to 19:07
+- ✅ Poster P-19 published
+- ↺ catch-up poster: published
+- ✅ Daily fact Story
+- ↺ catch-up fact: published
+- ⚠️ catch-up news failed: Gemini failed: gemini-flash-latest: HTTP 503 | gemini-flash-lite-latest: HTTP 503 | gemini-flash-lite-latest: HTTP 503 | gemini-flash-lite-latest: HTTP 503
+- ↺ catch-up giveaway: waiting
+- ↺ catch-up research: not-today
+---
 **2026-12-08 12:39** `lesson` ✅ published
 - ℹ️ the 30-day challenge is finished
 - ↺ catch-up challenge: skipped
@@ -157,6 +167,3 @@
 ---
 **2026-12-07 03:38** `lesson` ✅ skipped-quiet
 - 🌙 03:38 — quiet hours, lesson skipped
----
-**2026-12-07 02:21** `lesson` ✅ skipped-quiet
-- 🌙 02:21 — quiet hours, lesson skipped
