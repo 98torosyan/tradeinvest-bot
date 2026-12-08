@@ -1,3 +1,6 @@
+**2026-12-09 00:49** `lesson` ✅ skipped-quiet
+- 🌙 00:49 — quiet hours, lesson skipped
+---
 **2026-12-08 23:00** `news` ✅ skipped-late
 - ⏰ GitHub started this news run 744 min late — skipped (the next slot will post)
 ---
@@ -196,6 +199,3 @@
 - [news] chosen story confirmed by 3: Cointelegraph, Bitcoinist, U.Today
 - ✅ News published (3 sources: Cointelegraph, Bitcoinist, U.Today): Զգուշացում Ethereum-ի անվտանգության մասին
 - ↺ catch-up news: published
----
-**2026-12-07 07:41** `alert` ✅ skipped-quiet
-- 🌙 07:41 — quiet hours, alert skipped
