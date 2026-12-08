@@ -1,3 +1,6 @@
+**2026-12-08 04:29** `carousel` ✅ skipped-quiet
+- 🌙 04:29 — quiet hours, carousel skipped
+---
 **2026-12-08 03:15** `quiz` ✅ skipped-quiet
 - 🌙 03:15 — quiet hours, quiz skipped
 ---
@@ -133,43 +136,3 @@
 ---
 **2026-12-06 22:11** `quiz` ✅ skipped-late
 - ⏰ GitHub started this quiz run 515 min late — skipped (the next slot will post)
----
-**2026-12-06 21:39** `lesson` ✅ published
-- 📚 Մնացել է 3 կարճ դասի սցենար։ Ժամանակն է գրել նորերը։
-- ✅ short A-010 published (15s, kw=True)
-- ✅ Story published
-- ✅ Weekly recap Reel published
-- ✅ Story published
-- ↺ catch-up weekly: published
-- [news] https://cointelegraph.com/rss: 30 items
-- [news] https://www.coindesk.com/arc/outboundfeeds/rss/: 25 items
-- [news] https://decrypt.co/feed: 37 items
-- [news] https://www.theblock.co/rss.xml: 20 items
-- [news] https://cryptoslate.com/feed/: 10 items
-- [news] https://cryptonews.com/news/feed/: 20 items
-- [news] https://bitcoinist.com/feed/: 8 items
-- [news] https://u.today/rss: 92 items
-- [news] 41 fresh items → 4 stories confirmed by ≥2 sources
-- [news] chosen story confirmed by 2: Decrypt, The Block
-- ✅ News published (2 sources: Decrypt, The Block): Ethereum Foundation-ը կոչ է անում միջոցները հանել Tornado Cash-ից
-- ↺ catch-up news: published
-- ↺ catch-up giveaway: waiting
-- 🌙 Օրվա ամփոփում · 2026-12-06
-
-✅ Հրապարակվեց՝ 11
-• 12:39 Quiz Story
-• 12:39 Reel-ը Story-ում
-• 12:39 Լուր (Story)
-• 12:39 Շուկայի Story
-• 17:39 Լուր (Story)
-• 17:39 Պոստեր
-• 17:39 Փաստ / տերմին Story
-• 17:49 Alert Story
-• 17:49 Alert Story
-• 19:09 Reel-ը Story-ում
-• 19:09 Վերլուծություն (Reel)
-
-👥 Հետևորդներ՝ 49 (+1 օրում)
-
-Վաղը նույն ժամերին՝ ավտոմատ 🤖
-- ↺ catch-up digest: sent
