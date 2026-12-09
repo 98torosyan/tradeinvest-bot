@@ -1,3 +1,7 @@
+**2026-12-09 21:06** `alert` ✅ published
+- ✅ Alert Story BTC +9.8%
+- ✅ Alert Story ETH +7.1%
+---
 **2026-12-09 19:09** `lesson` ✅ published
 - [analysis] GOLD S zone=3425.20-3486.08 touches=1 other=3847.80
 - ✅ Analysis Reel GOLD published
@@ -165,6 +169,3 @@
 ---
 **2026-12-08 07:09** `analysis` ✅ skipped-quiet
 - 🌙 07:09 — quiet hours, analysis skipped
----
-**2026-12-08 05:52** `fact` ✅ skipped-quiet
-- 🌙 05:52 — quiet hours, fact skipped

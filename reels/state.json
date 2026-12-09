@@ -2358,8 +2358,6 @@
    "user_mk-house-623.mp3"
   ],
   "moods/tense": [
-   "user_mk-mood-tension-680.mp3",
-   "user_mk-mood-tension-188.mp3",
    "user_px-dark-suspense-trailer-488322.mp3",
    "user_px-danger-music-620575.mp3",
    "user_px-trap-instrumental-560466.mp3",
@@ -2384,7 +2382,7 @@
   "moods/inspire": "user_px-epic-motivation-618588.mp3",
   "moods/calm": "user_mk-mood-calm-443.mp3",
   "moods/tech": "user_mk-house-371.mp3",
-  "moods/tense": "user_mk-mood-tension-281.mp3",
+  "moods/tense": "user_mk-mood-tension-188.mp3",
   "moods/energy": "user_mk-mood-energetic-989.mp3"
  },
  "music_sections": {
@@ -2857,7 +2855,7 @@
   "user_mk-mood-uplifting-31.mp3": 6,
   "user_mk-mood-chill-16.mp3": 3,
   "user_mk-techno-117.mp3": 7,
-  "user_mk-mood-tension-680.mp3": 4,
+  "user_mk-mood-tension-680.mp3": 5,
   "user_mk-mood-uplifting-839.mp3": 4,
   "user_mk-mood-uplifting-32.mp3": 6,
   "user_mk-techno-134.mp3": 8,
@@ -2879,7 +2877,7 @@
   "user_mk-mood-tension-871.mp3": 5,
   "user_mk-mood-tension-676.mp3": 5,
   "user_mk-mood-calm-443.mp3": 5,
-  "user_mk-mood-tension-188.mp3": 5,
+  "user_mk-mood-tension-188.mp3": 6,
   "user_mk-mood-chill-25.mp3": 4,
   "user_px-dark-suspense-trailer-488322.mp3": 5,
   "user_mk-mood-tension-565.mp3": 6,
@@ -3411,8 +3409,8 @@
  "digest_last": "2026-12-08",
  "digest_followers": 50,
  "alerts": {
-  "BTC": 1796564957.705533,
-  "ETH": 1796564957.705533
+  "BTC": 1796835984.80348,
+  "ETH": 1796835984.80348
  },
  "econ_last": "2026-12-04",
  "weekly_last": "2026-12-06",
