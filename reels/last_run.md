@@ -1,3 +1,20 @@
+**2026-12-09 19:09** `lesson` ✅ published
+- [analysis] GOLD S zone=3425.20-3486.08 touches=1 other=3847.80
+- ✅ Analysis Reel GOLD published
+- ✅ Story published
+- [news] https://cointelegraph.com/rss: 30 items
+- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
+- [news] https://decrypt.co/feed: 38 items
+- [news] https://www.theblock.co/rss.xml: 20 items
+- [news] https://cryptoslate.com/feed/: 10 items
+- [news] https://cryptonews.com/news/feed/: 20 items
+- [news] https://bitcoinist.com/feed/: 8 items
+- [news] https://u.today/rss: 94 items
+- [news] 63 fresh items → 6 stories confirmed by ≥2 sources
+- [news] chosen story confirmed by 4: Cointelegraph, Decrypt, CryptoSlate, U.Today
+- ✅ News published (4 sources: Cointelegraph, Decrypt, CryptoSlate): Bitcoin ETF-ները կրկին գրավում են միջոցներ
+- ↺ catch-up news: published
+---
 **2026-12-09 17:39** `analysis` ✅ moved
 - ℹ️ the analysis Reel moved to 19:07
 - ✅ Carousel C-10 published (9 slides)
@@ -151,6 +168,3 @@
 ---
 **2026-12-08 05:52** `fact` ✅ skipped-quiet
 - 🌙 05:52 — quiet hours, fact skipped
----
-**2026-12-08 04:29** `carousel` ✅ skipped-quiet
-- 🌙 04:29 — quiet hours, carousel skipped
