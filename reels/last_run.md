@@ -1,3 +1,6 @@
+**2026-12-10 01:37** `news` ✅ skipped-quiet
+- 🌙 01:37 — quiet hours, news skipped
+---
 **2026-12-10 00:42** `challenge` ✅ skipped-quiet
 - 🌙 00:42 — quiet hours, challenge skipped
 ---
@@ -200,6 +203,3 @@
 - [news] chosen story confirmed by 6: Cointelegraph, Decrypt, The Block, CryptoSlate, Bitcoinist, U.Today
 - ✅ News published (6 sources: Cointelegraph, Decrypt, The Block): Fidelity-ի ներհոսքերը փոխհատուցել են ETF-ների արտահոսքը
 - ↺ catch-up news: published
----
-**2026-12-08 10:05** `news` ✅ skipped-late
-- ⏰ GitHub started this news run 719 min late — skipped (the next slot will post)
