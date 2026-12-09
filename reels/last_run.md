@@ -1,3 +1,6 @@
+**2026-12-09 22:41** `story` ✅ skipped-late
+- ⏰ GitHub started this story run 845 min late — skipped (the next slot will post)
+---
 **2026-12-09 21:39** `lesson` ✅ no-scripts
 - [news] https://cointelegraph.com/rss: 30 items
 - [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
@@ -200,6 +203,3 @@
 ---
 **2026-12-08 09:50** `digest` ✅ skipped-late
 - ⏰ GitHub started this digest run 717 min late — skipped (the next slot will post)
----
-**2026-12-08 08:16** `lesson` ✅ skipped-quiet
-- 🌙 08:16 — quiet hours, lesson skipped
