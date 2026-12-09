@@ -1,3 +1,30 @@
+**2026-12-09 12:39** `lesson` ✅ published
+- ℹ️ the 30-day challenge is finished
+- ↺ catch-up challenge: skipped
+- [market] src_stooq failed: could not convert string to float: 'e.encode(c+n))'
+- [market] SPX row dropped, sources: {'yahoo': 7257.08}
+- ✅ Market Story published
+- [market] src_stooq failed: could not convert string to float: 'e.encode(c+n))'
+- [market] SPX row dropped, sources: {'yahoo': 7257.08}
+- [market] p2p_bybit failed: HTTPSConnectionPool(host='api2.bybit.com', port=443): Read timed out. (read timeout=20)
+- [amd] usd [359.70883, 359.80084824] p2p [364.90999999999997]
+- ✅ AMD Story published (P2P sources: 1)
+- ↺ catch-up story: published
+- ✅ Quiz Story from H-048
+- ↺ catch-up quiz: published
+- [news] https://cointelegraph.com/rss: 30 items
+- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
+- [news] https://decrypt.co/feed: 37 items
+- [news] https://www.theblock.co/rss.xml: 20 items
+- [news] https://cryptoslate.com/feed/: 10 items
+- [news] https://cryptonews.com/news/feed/: 20 items
+- [news] https://bitcoinist.com/feed/: 8 items
+- [news] https://u.today/rss: 96 items
+- [news] 61 fresh items → 6 stories confirmed by ≥2 sources
+- [news] chosen story confirmed by 3: Cointelegraph, The Block, U.Today
+- ✅ News published (3 sources: Cointelegraph, The Block, U.Today): GameStop-ը վաճառել է իր ամբողջ Bitcoin-ը
+- ↺ catch-up news: published
+---
 **2026-12-09 07:40** `news` ✅ skipped-quiet
 - 🌙 07:40 — quiet hours, news skipped
 ---
@@ -120,6 +147,3 @@
 ---
 **2026-12-08 03:15** `quiz` ✅ skipped-quiet
 - 🌙 03:15 — quiet hours, quiz skipped
----
-**2026-12-08 02:07** `lesson` ✅ skipped-quiet
-- 🌙 02:07 — quiet hours, lesson skipped
