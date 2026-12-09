@@ -2342,7 +2342,6 @@
    "user_mk-mood-uplifting-963.mp3"
   ],
   "moods/calm": [
-   "user_mk-mood-calm-443.mp3",
    "user_mk-mood-calm-127.mp3",
    "user_mk-mood-chill-494.mp3",
    "user_mk-mood-chill-16.mp3",
@@ -2377,7 +2376,7 @@
   "news": "user_momotmusic-inspiring-reels-406484.mp3",
   "story": "user_mk-mood-calm-443.mp3",
   "moods/inspire": "user_px-epic-motivation-618588.mp3",
-  "moods/calm": "user_mk-mood-calm-682.mp3",
+  "moods/calm": "user_mk-mood-calm-443.mp3",
   "moods/tech": "user_px-house-flying-580004.mp3",
   "moods/tense": "user_mk-mood-tension-281.mp3",
   "moods/energy": "user_mk-mood-energetic-989.mp3"
@@ -2873,7 +2872,7 @@
   "user_mk-techno-162.mp3": 8,
   "user_mk-mood-tension-871.mp3": 5,
   "user_mk-mood-tension-676.mp3": 5,
-  "user_mk-mood-calm-443.mp3": 4,
+  "user_mk-mood-calm-443.mp3": 5,
   "user_mk-mood-tension-188.mp3": 5,
   "user_mk-mood-chill-25.mp3": 4,
   "user_px-dark-suspense-trailer-488322.mp3": 5,
@@ -3302,9 +3301,13 @@
   "C-09": {
    "media": "17959383273300395",
    "date": "2026-12-07"
+  },
+  "C-10": {
+   "media": "18405520351200174",
+   "date": "2026-12-09"
   }
  },
- "edu_carousel_last": "2026-12-07",
+ "edu_carousel_last": "2026-12-09",
  "challenge30": {
   "day": 30,
   "last": "2026-12-04"
@@ -3388,10 +3391,10 @@
   }
  },
  "daily_fact": {
-  "n": 34,
-  "last": "2026-12-08",
+  "n": 35,
+  "last": "2026-12-09",
   "fact": 12,
-  "term": 11,
+  "term": 12,
   "num": 11
  },
  "digest_last": "2026-12-08",
