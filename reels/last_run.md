@@ -1,3 +1,40 @@
+**2026-12-09 21:39** `lesson` ✅ no-scripts
+- [news] https://cointelegraph.com/rss: 30 items
+- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
+- [news] https://decrypt.co/feed: 37 items
+- [news] https://www.theblock.co/rss.xml: 20 items
+- [news] https://cryptoslate.com/feed/: 10 items
+- [news] https://cryptonews.com/news/feed/: 20 items
+- [news] https://bitcoinist.com/feed/: 8 items
+- [news] https://u.today/rss: 94 items
+- [news] 68 fresh items → 6 stories confirmed by ≥2 sources
+- [news] chosen story confirmed by 5: Cointelegraph, The Block, CryptoSlate, Cryptonews, U.Today
+- ✅ News published (5 sources: Cointelegraph, The Block, CryptoSlate): Ethereum Foundation-ը անցնում է պատերազմական ռեժիմի
+- ↺ catch-up news: published
+- ↺ catch-up giveaway: waiting
+- 🌙 Օրվա ամփոփում · 2026-12-09
+
+✅ Հրապարակվեց՝ 11
+• 12:39 Quiz Story
+• 12:39 Reel-ը Story-ում
+• 12:39 Լուր (Story)
+• 12:39 Շուկայի Story
+• 17:39 Կարուսել
+• 17:39 Փաստ / տերմին Story
+• 19:09 Reel-ը Story-ում
+• 19:09 Լուր (Story)
+• 19:09 Վերլուծություն (Reel)
+• 21:06 Alert Story
+• 21:06 Alert Story
+
+❌ Սխալներ՝ 1
+• 17:39 catch-up news failed: Gemini failed: gemini-flash-latest: HTTP 503 | gemini-flas
+
+👥 Հետևորդներ՝ 50 (+0 օրում)
+
+Վաղը նույն ժամերին՝ ավտոմատ 🤖
+- ↺ catch-up digest: sent
+---
 **2026-12-09 21:06** `alert` ✅ published
 - ✅ Alert Story BTC +9.8%
 - ✅ Alert Story ETH +7.1%
@@ -166,6 +203,3 @@
 ---
 **2026-12-08 08:16** `lesson` ✅ skipped-quiet
 - 🌙 08:16 — quiet hours, lesson skipped
----
-**2026-12-08 07:09** `analysis` ✅ skipped-quiet
-- 🌙 07:09 — quiet hours, analysis skipped
