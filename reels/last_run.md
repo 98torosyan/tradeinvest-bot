@@ -1,3 +1,30 @@
+**2026-12-10 12:39** `lesson` ✅ published
+- ℹ️ the 30-day challenge is finished
+- ↺ catch-up challenge: skipped
+- [market] src_stooq failed: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=%5Espx&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(h
+- [market] SPX row dropped, sources: {'yahoo': 7258.07}
+- ✅ Market Story published
+- [market] src_stooq failed: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=%5Espx&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(h
+- [market] SPX row dropped, sources: {'yahoo': 7258.07}
+- [market] p2p_bybit failed: HTTPSConnectionPool(host='api2.bybit.com', port=443): Read timed out. (read timeout=20)
+- [amd] usd [359.167959, 359.30770077] p2p [365.16999999999996]
+- ✅ AMD Story published (P2P sources: 1)
+- ↺ catch-up story: published
+- ✅ Quiz Story from H-049
+- ↺ catch-up quiz: published
+- [news] https://cointelegraph.com/rss: 30 items
+- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
+- [news] https://decrypt.co/feed: 37 items
+- [news] https://www.theblock.co/rss.xml: 20 items
+- [news] https://cryptoslate.com/feed/: 10 items
+- [news] https://cryptonews.com/news/feed/: 20 items
+- [news] https://bitcoinist.com/feed/: 8 items
+- [news] https://u.today/rss: 94 items
+- [news] 59 fresh items → 6 stories confirmed by ≥2 sources
+- [news] chosen story confirmed by 2: CryptoSlate, Cryptonews
+- ✅ News published (2 sources: CryptoSlate, Cryptonews): ICE-ը կսկսի ընդունել USDC-ն որպես ապահովում
+- ↺ catch-up news: published
+---
 **2026-12-10 11:34** `news` ✅ skipped-late
 - ⏰ GitHub started this news run 808 min late — skipped (the next slot will post)
 ---
@@ -137,6 +164,3 @@
 ---
 **2026-12-09 04:18** `analysis` ✅ skipped-quiet
 - 🌙 04:18 — quiet hours, analysis skipped
----
-**2026-12-09 03:30** `fact` ✅ skipped-quiet
-- 🌙 03:30 — quiet hours, fact skipped
