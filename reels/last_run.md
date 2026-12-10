@@ -1,3 +1,6 @@
+**2026-12-11 03:26** `news` ✅ skipped-quiet
+- 🌙 03:26 — quiet hours, news skipped
+---
 **2026-12-11 02:29** `challenge` ✅ skipped-quiet
 - 🌙 02:29 — quiet hours, challenge skipped
 ---
@@ -182,13 +185,3 @@
 - [news] chosen story confirmed by 4: Cointelegraph, Decrypt, CryptoSlate, U.Today
 - ✅ News published (4 sources: Cointelegraph, Decrypt, CryptoSlate): Bitcoin ETF-ները կրկին գրավում են միջոցներ
 - ↺ catch-up news: published
----
-**2026-12-09 17:39** `analysis` ✅ moved
-- ℹ️ the analysis Reel moved to 19:07
-- ✅ Carousel C-10 published (9 slides)
-- ↺ catch-up carousel: published
-- ✅ Daily term Story
-- ↺ catch-up fact: published
-- ⚠️ catch-up news failed: Gemini failed: gemini-flash-latest: HTTP 503 | gemini-flash-lite-latest: HTTP 503 | gemini-flash-lite-latest: HTTP 503 | gemini-flash-lite-latest: HTTP 503
-- ↺ catch-up giveaway: waiting
-- ↺ catch-up research: not-today
