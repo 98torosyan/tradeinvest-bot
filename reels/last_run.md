@@ -1,3 +1,6 @@
+**2026-12-11 00:08** `story` ✅ skipped-quiet
+- 🌙 00:08 — quiet hours, story skipped
+---
 **2026-12-10 21:39** `lesson` ✅ no-scripts
 - [news] https://cointelegraph.com/rss: 30 items
 - [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
@@ -213,6 +216,3 @@
 - [news] chosen story confirmed by 3: Cointelegraph, The Block, U.Today
 - ✅ News published (3 sources: Cointelegraph, The Block, U.Today): GameStop-ը վաճառել է իր ամբողջ Bitcoin-ը
 - ↺ catch-up news: published
----
-**2026-12-09 07:40** `news` ✅ skipped-quiet
-- 🌙 07:40 — quiet hours, news skipped
