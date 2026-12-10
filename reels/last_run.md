@@ -1,3 +1,6 @@
+**2026-12-10 04:21** `quiz` ✅ skipped-quiet
+- 🌙 04:21 — quiet hours, quiz skipped
+---
 **2026-12-10 03:41** `lesson` ✅ skipped-quiet
 - 🌙 03:41 — quiet hours, lesson skipped
 ---
@@ -169,13 +172,3 @@
 
 Վաղը նույն ժամերին՝ ավտոմատ 🤖
 - ↺ catch-up digest: sent
----
-**2026-12-08 17:39** `analysis` ✅ moved
-- ℹ️ the analysis Reel moved to 19:07
-- ✅ Poster P-19 published
-- ↺ catch-up poster: published
-- ✅ Daily fact Story
-- ↺ catch-up fact: published
-- ⚠️ catch-up news failed: Gemini failed: gemini-flash-latest: HTTP 503 | gemini-flash-lite-latest: HTTP 503 | gemini-flash-lite-latest: HTTP 503 | gemini-flash-lite-latest: HTTP 503
-- ↺ catch-up giveaway: waiting
-- ↺ catch-up research: not-today
