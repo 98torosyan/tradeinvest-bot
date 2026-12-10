@@ -1,3 +1,10 @@
+**2026-12-10 19:09** `lesson` ✅ published
+- [analysis] ETH S zone=1243.20-1272.17 touches=1 other=1541.74
+- ✅ Analysis Reel ETH published
+- ✅ Story published
+- ℹ️ news: the last one is less than 2 h old
+- ↺ catch-up news: skipped
+---
 **2026-12-10 17:40** `analysis` ✅ moved
 - ℹ️ the analysis Reel moved to 19:07
 - ⚠️ catch-up poster failed: poster image not reachable
@@ -178,6 +185,3 @@
 ---
 **2026-12-09 06:57** `digest` ✅ skipped-late
 - ⏰ GitHub started this digest run 544 min late — skipped (the next slot will post)
----
-**2026-12-09 05:16** `lesson` ✅ skipped-quiet
-- 🌙 05:16 — quiet hours, lesson skipped
