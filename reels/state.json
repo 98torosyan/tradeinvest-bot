@@ -1274,7 +1274,7 @@
   }
  },
  "palette": {
-  "news": 130
+  "news": 131
  },
  "posted_links": [
   "https://decrypt.co/379365/circle-tether-freeze-stablecoins-bitget-hack",
@@ -1539,7 +1539,9 @@
   "https://cointelegraph.com/news/eu-council-parliament-reach-deal-digital-euro-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "https://decrypt.co/384930/eu-strikes-deal-to-create-digital-euro-ban-no-cash-signs",
   "https://www.theblock.co/news/regulation/2026-12-10-eu-digital-euro-deal-453187",
-  "https://u.today/christine-lagarde-on-the-future-of-europes-currency-digital-euro-and-cash-legislation"
+  "https://u.today/christine-lagarde-on-the-future-of-europes-currency-digital-euro-and-cash-legislation",
+  "https://cointelegraph.com/news/hong-kong-passes-crypto-tax-break-courting-funds-and-family-offices?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://www.theblock.co/news/regulation/2026-12-10-hong-kong-crypto-tax-break-bill-453183"
  ],
  "used_broll": [
   17238361,
@@ -1647,10 +1649,6 @@
  "last_track": "story_mixkit-electropop-870.mp3",
  "last_cta": "save",
  "news_media": [
-  {
-   "media": "17913608640520626",
-   "date": "2026-10-26"
-  },
   {
    "media": "18091563800242615",
    "date": "2026-10-27"
@@ -1962,6 +1960,12 @@
    "date": "2026-12-10",
    "at": "2026-12-10T17:40:15.897766+04:00",
    "sources": 4
+  },
+  {
+   "media": "18173688955487215",
+   "date": "2026-12-10",
+   "at": "2026-12-10T21:39:35.561933+04:00",
+   "sources": 2
   }
  ],
  "quiz_count": 49,
@@ -2867,7 +2871,7 @@
  },
  "music_uses": {
   "delayed-flight.mp3": 1,
-  "user_momotmusic-inspiring-reels-406484.mp3": 146,
+  "user_momotmusic-inspiring-reels-406484.mp3": 147,
   "user_the-mountain-tech-corporate-593075.mp3": 17,
   "story_mixkit-electropop-870.mp3": 104,
   "user_the-mountain-finance-background-449885.mp3": 17,
@@ -3438,7 +3442,7 @@
   "term": 12,
   "num": 12
  },
- "digest_last": "2026-12-09",
+ "digest_last": "2026-12-10",
  "digest_followers": 50,
  "alerts": {
   "BTC": 1796835984.80348,

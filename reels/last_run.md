@@ -1,3 +1,37 @@
+**2026-12-10 21:39** `lesson` ✅ no-scripts
+- [news] https://cointelegraph.com/rss: 30 items
+- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
+- [news] https://decrypt.co/feed: 37 items
+- [news] https://www.theblock.co/rss.xml: 20 items
+- [news] https://cryptoslate.com/feed/: 10 items
+- [news] https://cryptonews.com/news/feed/: 20 items
+- [news] https://bitcoinist.com/feed/: 8 items
+- [news] https://u.today/rss: 93 items
+- [news] 64 fresh items → 6 stories confirmed by ≥2 sources
+- [news] chosen story confirmed by 2: Cointelegraph, The Block
+- ✅ News published (2 sources: Cointelegraph, The Block): Հոնկոնգն ընդունել է կրիպտո հարկային արտոնություններ
+- ↺ catch-up news: published
+- ↺ catch-up giveaway: waiting
+- 🌙 Օրվա ամփոփում · 2026-12-10
+
+✅ Հրապարակվեց՝ 8
+• 12:39 Quiz Story
+• 12:39 Reel-ը Story-ում
+• 12:39 Լուր (Story)
+• 12:39 Շուկայի Story
+• 17:40 Լուր (Story)
+• 17:40 Փաստ / տերմին Story
+• 19:09 Reel-ը Story-ում
+• 19:09 Վերլուծություն (Reel)
+
+❌ Սխալներ՝ 1
+• 17:40 catch-up poster failed: poster image not reachable
+
+👥 Հետևորդներ՝ 50 (+0 օրում)
+
+Վաղը նույն ժամերին՝ ավտոմատ 🤖
+- ↺ catch-up digest: sent
+---
 **2026-12-10 19:09** `lesson` ✅ published
 - [analysis] ETH S zone=1243.20-1272.17 touches=1 other=1541.74
 - ✅ Analysis Reel ETH published
@@ -182,6 +216,3 @@
 ---
 **2026-12-09 07:40** `news` ✅ skipped-quiet
 - 🌙 07:40 — quiet hours, news skipped
----
-**2026-12-09 06:57** `digest` ✅ skipped-late
-- ⏰ GitHub started this digest run 544 min late — skipped (the next slot will post)
