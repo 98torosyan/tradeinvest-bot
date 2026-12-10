@@ -1274,7 +1274,7 @@
   }
  },
  "palette": {
-  "news": 129
+  "news": 130
  },
  "posted_links": [
   "https://decrypt.co/379365/circle-tether-freeze-stablecoins-bitget-hack",
@@ -1535,7 +1535,11 @@
   "https://u.today/shiba-inu-eyes-quantum-safe-future-as-ethereum-ramps-up-security-push",
   "https://u.today/coinbase-2027-cleanup-list-five-crypto-assets-facing-early-delisting",
   "https://cryptoslate.com/ice-wants-crypto-traders-to-use-usdc-for-margin-calls-when-banks-are-closed/",
-  "https://cryptonews.com/news/ice-futures-us-usdc-collateral/"
+  "https://cryptonews.com/news/ice-futures-us-usdc-collateral/",
+  "https://cointelegraph.com/news/eu-council-parliament-reach-deal-digital-euro-rules?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://decrypt.co/384930/eu-strikes-deal-to-create-digital-euro-ban-no-cash-signs",
+  "https://www.theblock.co/news/regulation/2026-12-10-eu-digital-euro-deal-453187",
+  "https://u.today/christine-lagarde-on-the-future-of-europes-currency-digital-euro-and-cash-legislation"
  ],
  "used_broll": [
   17238361,
@@ -1643,10 +1647,6 @@
  "last_track": "story_mixkit-electropop-870.mp3",
  "last_cta": "save",
  "news_media": [
-  {
-   "media": "18016563836953055",
-   "date": "2026-10-26"
-  },
   {
    "media": "17913608640520626",
    "date": "2026-10-26"
@@ -1956,6 +1956,12 @@
    "date": "2026-12-10",
    "at": "2026-12-10T12:39:29.371655+04:00",
    "sources": 2
+  },
+  {
+   "media": "18352686334255312",
+   "date": "2026-12-10",
+   "at": "2026-12-10T17:40:15.897766+04:00",
+   "sources": 4
   }
  ],
  "quiz_count": 49,
@@ -2370,9 +2376,7 @@
    "user_mk-mood-chill-16.mp3",
    "user_mk-mood-chill-256.mp3"
   ],
-  "moods/tech": [
-   "user_mk-house-623.mp3"
-  ],
+  "moods/tech": [],
   "moods/tense": [
    "user_px-danger-music-620575.mp3",
    "user_px-trap-instrumental-560466.mp3",
@@ -2396,7 +2400,7 @@
   "story": "user_mk-mood-chill-16.mp3",
   "moods/inspire": "user_px-epic-motivation-618588.mp3",
   "moods/calm": "user_mk-mood-calm-443.mp3",
-  "moods/tech": "user_mk-house-371.mp3",
+  "moods/tech": "user_mk-house-623.mp3",
   "moods/tense": "user_px-dark-suspense-trailer-488322.mp3",
   "moods/energy": "user_mk-mood-energetic-989.mp3"
  },
@@ -2855,7 +2859,7 @@
  },
  "music_uses": {
   "delayed-flight.mp3": 1,
-  "user_momotmusic-inspiring-reels-406484.mp3": 145,
+  "user_momotmusic-inspiring-reels-406484.mp3": 146,
   "user_the-mountain-tech-corporate-593075.mp3": 17,
   "story_mixkit-electropop-870.mp3": 104,
   "user_the-mountain-finance-background-449885.mp3": 17,
@@ -2875,7 +2879,7 @@
   "user_mk-mood-uplifting-32.mp3": 6,
   "user_mk-techno-134.mp3": 8,
   "user_mk-mood-calm-682.mp3": 5,
-  "user_mk-house-623.mp3": 7,
+  "user_mk-house-623.mp3": 8,
   "user_px-epic-motivation-618588.mp3": 7,
   "user_mk-mood-uplifting-1001.mp3": 6,
   "user_mk-techno-160.mp3": 8,
@@ -3415,11 +3419,11 @@
   }
  },
  "daily_fact": {
-  "n": 35,
-  "last": "2026-12-09",
+  "n": 36,
+  "last": "2026-12-10",
   "fact": 12,
   "term": 12,
-  "num": 11
+  "num": 12
  },
  "digest_last": "2026-12-09",
  "digest_followers": 50,
