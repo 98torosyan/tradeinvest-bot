@@ -1,3 +1,6 @@
+**2026-12-11 13:25** `news` ✅ skipped-late
+- ⏰ GitHub started this news run 919 min late — skipped (the next slot will post)
+---
 **2026-12-11 12:39** `lesson` ✅ published
 - ℹ️ the 30-day challenge is finished
 - ↺ catch-up challenge: skipped
@@ -157,6 +160,3 @@
 ---
 **2026-12-10 06:53** `fact` ✅ skipped-quiet
 - 🌙 06:53 — quiet hours, fact skipped
----
-**2026-12-10 05:27** `carousel` ✅ skipped-quiet
-- 🌙 05:27 — quiet hours, carousel skipped
