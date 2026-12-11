@@ -1,3 +1,6 @@
+**2026-12-11 04:27** `alert` ✅ skipped-quiet
+- 🌙 04:27 — quiet hours, alert skipped
+---
 **2026-12-11 03:26** `news` ✅ skipped-quiet
 - 🌙 03:26 — quiet hours, news skipped
 ---
@@ -168,20 +171,3 @@
 **2026-12-09 21:06** `alert` ✅ published
 - ✅ Alert Story BTC +9.8%
 - ✅ Alert Story ETH +7.1%
----
-**2026-12-09 19:09** `lesson` ✅ published
-- [analysis] GOLD S zone=3425.20-3486.08 touches=1 other=3847.80
-- ✅ Analysis Reel GOLD published
-- ✅ Story published
-- [news] https://cointelegraph.com/rss: 30 items
-- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
-- [news] https://decrypt.co/feed: 38 items
-- [news] https://www.theblock.co/rss.xml: 20 items
-- [news] https://cryptoslate.com/feed/: 10 items
-- [news] https://cryptonews.com/news/feed/: 20 items
-- [news] https://bitcoinist.com/feed/: 8 items
-- [news] https://u.today/rss: 94 items
-- [news] 63 fresh items → 6 stories confirmed by ≥2 sources
-- [news] chosen story confirmed by 4: Cointelegraph, Decrypt, CryptoSlate, U.Today
-- ✅ News published (4 sources: Cointelegraph, Decrypt, CryptoSlate): Bitcoin ETF-ները կրկին գրավում են միջոցներ
-- ↺ catch-up news: published
