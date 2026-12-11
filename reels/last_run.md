@@ -1,3 +1,6 @@
+**2026-12-11 05:57** `lesson` ✅ skipped-quiet
+- 🌙 05:57 — quiet hours, lesson skipped
+---
 **2026-12-11 04:27** `alert` ✅ skipped-quiet
 - 🌙 04:27 — quiet hours, alert skipped
 ---
@@ -167,7 +170,3 @@
 
 Վաղը նույն ժամերին՝ ավտոմատ 🤖
 - ↺ catch-up digest: sent
----
-**2026-12-09 21:06** `alert` ✅ published
-- ✅ Alert Story BTC +9.8%
-- ✅ Alert Story ETH +7.1%
