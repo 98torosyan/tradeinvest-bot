@@ -1,3 +1,6 @@
+**2026-12-11 10:47** `analysis` ✅ skipped-late
+- ⏰ GitHub started this analysis run 1030 min late — skipped (the next slot will post)
+---
 **2026-12-11 09:47** `fact` ✅ skipped-late
 - ⏰ GitHub started this fact run 1060 min late — skipped (the next slot will post)
 ---
@@ -133,6 +136,3 @@
 ---
 **2026-12-10 03:41** `lesson` ✅ skipped-quiet
 - 🌙 03:41 — quiet hours, lesson skipped
----
-**2026-12-10 01:37** `news` ✅ skipped-quiet
-- 🌙 01:37 — quiet hours, news skipped
