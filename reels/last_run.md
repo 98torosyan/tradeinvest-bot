@@ -1,3 +1,6 @@
+**2026-12-11 06:52** `quiz` ✅ skipped-quiet
+- 🌙 06:52 — quiet hours, quiz skipped
+---
 **2026-12-11 05:57** `lesson` ✅ skipped-quiet
 - 🌙 05:57 — quiet hours, lesson skipped
 ---
@@ -133,40 +136,3 @@
 ---
 **2026-12-09 22:41** `story` ✅ skipped-late
 - ⏰ GitHub started this story run 845 min late — skipped (the next slot will post)
----
-**2026-12-09 21:39** `lesson` ✅ no-scripts
-- [news] https://cointelegraph.com/rss: 30 items
-- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
-- [news] https://decrypt.co/feed: 37 items
-- [news] https://www.theblock.co/rss.xml: 20 items
-- [news] https://cryptoslate.com/feed/: 10 items
-- [news] https://cryptonews.com/news/feed/: 20 items
-- [news] https://bitcoinist.com/feed/: 8 items
-- [news] https://u.today/rss: 94 items
-- [news] 68 fresh items → 6 stories confirmed by ≥2 sources
-- [news] chosen story confirmed by 5: Cointelegraph, The Block, CryptoSlate, Cryptonews, U.Today
-- ✅ News published (5 sources: Cointelegraph, The Block, CryptoSlate): Ethereum Foundation-ը անցնում է պատերազմական ռեժիմի
-- ↺ catch-up news: published
-- ↺ catch-up giveaway: waiting
-- 🌙 Օրվա ամփոփում · 2026-12-09
-
-✅ Հրապարակվեց՝ 11
-• 12:39 Quiz Story
-• 12:39 Reel-ը Story-ում
-• 12:39 Լուր (Story)
-• 12:39 Շուկայի Story
-• 17:39 Կարուսել
-• 17:39 Փաստ / տերմին Story
-• 19:09 Reel-ը Story-ում
-• 19:09 Լուր (Story)
-• 19:09 Վերլուծություն (Reel)
-• 21:06 Alert Story
-• 21:06 Alert Story
-
-❌ Սխալներ՝ 1
-• 17:39 catch-up news failed: Gemini failed: gemini-flash-latest: HTTP 503 | gemini-flas
-
-👥 Հետևորդներ՝ 50 (+0 օրում)
-
-Վաղը նույն ժամերին՝ ավտոմատ 🤖
-- ↺ catch-up digest: sent
