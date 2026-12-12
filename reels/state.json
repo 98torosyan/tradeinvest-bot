@@ -1277,10 +1277,16 @@
    "date": "2026-12-11",
    "hour": 12,
    "topic": "ema"
+  },
+  "CL-2026-12-12": {
+   "media": "18101376467440424",
+   "date": "2026-12-12",
+   "hour": 12,
+   "topic": "sweep"
   }
  },
  "palette": {
-  "news": 132
+  "news": 133
  },
  "posted_links": [
   "https://decrypt.co/379365/circle-tether-freeze-stablecoins-bitget-hack",
@@ -1551,7 +1557,10 @@
   "https://cointelegraph.com/news/coinbase-targets-january-deadline-to-protect-bitcoin-holdings-against-quantum-threats?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "https://cointelegraph.com/interview/americanfortress-pitches-free-quantum-shield-bitcoin-blind-spots?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "https://www.theblock.co/news/business/2026-12-11-washington-coinbase-staking-case-454684",
-  "https://www.theblock.co/news/markets/2026-12-10-strategy-strive-executives-bitcoin-quantum-threat-overblown-stonex-454239"
+  "https://www.theblock.co/news/markets/2026-12-10-strategy-strive-executives-bitcoin-quantum-threat-overblown-stonex-454239",
+  "https://cointelegraph.com/news/goldman-sachs-withdraws-bitcoin-income-etf-after-acquisitions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://www.theblock.co/news/markets/2026-12-11-goldman-sachs-drops-plans-bitcoin-premium-income-etf-after-neos-acquisition-454762",
+  "https://cryptoslate.com/a-dec-31-rule-change-in-the-us-treasury-market-could-reshape-bitcoin-trading/"
  ],
  "used_broll": [
   17238361,
@@ -1659,10 +1668,6 @@
  "last_track": "story_mixkit-electropop-870.mp3",
  "last_cta": "save",
  "news_media": [
-  {
-   "media": "18114270010859594",
-   "date": "2026-10-27"
-  },
   {
    "media": "18399544123165814",
    "date": "2026-10-27"
@@ -1978,9 +1983,15 @@
    "date": "2026-12-11",
    "at": "2026-12-11T12:39:56.345410+04:00",
    "sources": 2
+  },
+  {
+   "media": "18105837476545185",
+   "date": "2026-12-12",
+   "at": "2026-12-12T12:39:22.496213+04:00",
+   "sources": 3
   }
  ],
- "quiz_count": 50,
+ "quiz_count": 51,
  "clip_checks": {
   "35464509.mp4": true,
   "35464509.mp4:face": false,
@@ -2367,9 +2378,6 @@
   ],
   "news": [],
   "story": [
-   "user_px-dark-suspense-trailer-488322.mp3",
-   "user_mk-mood-energetic-126.mp3",
-   "user_mk-techno-117.mp3",
    "user_mk-mood-uplifting-839.mp3",
    "user_px-cinematic-hiphop-315904.mp3",
    "user_px-house-flying-580004.mp3",
@@ -2399,7 +2407,6 @@
    "user_mk-house-623.mp3"
   ],
   "moods/tense": [
-   "user_px-trap-instrumental-560466.mp3",
    "user_mk-mood-tension-671.mp3",
    "user_px-action-trailer-624648.mp3",
    "user_mk-mood-tension-871.mp3",
@@ -2417,11 +2424,11 @@
  "music_last": {
   "lesson": "user_px-gym-phonk-620567.mp3",
   "news": "user_momotmusic-inspiring-reels-406484.mp3",
-  "story": "user_mk-mood-tension-281.mp3",
+  "story": "user_mk-techno-117.mp3",
   "moods/inspire": "user_px-epic-motivation-618588.mp3",
   "moods/calm": "user_mk-mood-calm-443.mp3",
   "moods/tech": "user_mk-techno-134.mp3",
-  "moods/tense": "user_px-danger-music-620575.mp3",
+  "moods/tense": "user_px-trap-instrumental-560466.mp3",
   "moods/energy": "user_mk-mood-energetic-989.mp3"
  },
  "music_sections": {
@@ -2875,11 +2882,16 @@
   "user_mk-mood-energetic-51.mp3": [
    13.0,
    25.0
+  ],
+  "user_mk-mood-energetic-126.mp3": [
+   11.0,
+   23.0,
+   35.0
   ]
  },
  "music_uses": {
   "delayed-flight.mp3": 1,
-  "user_momotmusic-inspiring-reels-406484.mp3": 148,
+  "user_momotmusic-inspiring-reels-406484.mp3": 149,
   "user_the-mountain-tech-corporate-593075.mp3": 17,
   "story_mixkit-electropop-870.mp3": 104,
   "user_the-mountain-finance-background-449885.mp3": 17,
@@ -2887,13 +2899,13 @@
   "user_apalonbeats-finance-money-trading-invest.mp3": 17,
   "user_the-mountain-market-systems-146118.mp3": 18,
   "user_soundsurfer-trading-254548.mp3": 18,
-  "user_px-trap-instrumental-560466.mp3": 6,
+  "user_px-trap-instrumental-560466.mp3": 7,
   "user_px-gym-phonk-620567.mp3": 4,
   "user_px-house-flying-580004.mp3": 8,
   "user_mk-mood-uplifting-682.mp3": 6,
   "user_mk-mood-uplifting-31.mp3": 6,
   "user_mk-mood-chill-16.mp3": 4,
-  "user_mk-techno-117.mp3": 7,
+  "user_mk-techno-117.mp3": 8,
   "user_mk-mood-tension-680.mp3": 5,
   "user_mk-mood-uplifting-839.mp3": 4,
   "user_mk-mood-uplifting-32.mp3": 6,
@@ -2918,7 +2930,7 @@
   "user_mk-mood-calm-443.mp3": 5,
   "user_mk-mood-tension-188.mp3": 6,
   "user_mk-mood-chill-25.mp3": 4,
-  "user_px-dark-suspense-trailer-488322.mp3": 6,
+  "user_px-dark-suspense-trailer-488322.mp3": 7,
   "user_mk-mood-tension-565.mp3": 6,
   "user_mk-mood-calm-127.mp3": 4,
   "user_mk-mood-tension-281.mp3": 6,
@@ -2931,7 +2943,8 @@
   "user_mk-mood-energetic-1068.mp3": 1,
   "user_mk-mood-energetic-989.mp3": 2,
   "user_mk-mood-energetic-1077.mp3": 1,
-  "user_mk-mood-energetic-51.mp3": 1
+  "user_mk-mood-energetic-51.mp3": 1,
+  "user_mk-mood-energetic-126.mp3": 1
  },
  "low_alert": "2026-10-07",
  "hits_low_alert": "2026-10-17",
@@ -3115,7 +3128,7 @@
    "kw": true
   }
  },
- "shorts_last": "2026-12-11",
+ "shorts_last": "2026-12-12",
  "stories_pack_done": [
   "Story_1_Sksir_1.jpg",
   "Story_1_Sksir_2.jpg",
@@ -4855,7 +4868,7 @@
    "followers": 50
   }
  ],
- "chart_lesson_n": 16,
+ "chart_lesson_n": 1,
  "chart_lessons_used": [
   "sweep:BTC:1795435200",
   "bos:ETH:1795176000",
@@ -4871,11 +4884,12 @@
   "engulfing:BTC:1795953600",
   "macd:BTC:1796558400",
   "fvg:ETH:1796428800",
-  "ema:SPX:1793889000"
+  "ema:SPX:1793889000",
+  "sweep:BTC:1795939200"
  ],
- "story_last": "2026-12-11",
- "amd_last": "2026-12-11",
- "quiz_last": "2026-12-11",
+ "story_last": "2026-12-12",
+ "amd_last": "2026-12-12",
+ "quiz_last": "2026-12-12",
  "giveaways": {
   "GA-1": {
    "media": "18137554336741595",

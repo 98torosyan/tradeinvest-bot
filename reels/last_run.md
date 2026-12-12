@@ -1,3 +1,30 @@
+**2026-12-12 12:39** `lesson` ✅ published
+- ℹ️ the 30-day challenge is finished
+- ↺ catch-up challenge: skipped
+- [market] src_stooq failed: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=%5Espx&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(h
+- [market] SPX row dropped, sources: {'yahoo': 7066.17}
+- ✅ Market Story published
+- [market] src_stooq failed: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=%5Espx&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(h
+- [market] SPX row dropped, sources: {'yahoo': 7066.17}
+- [market] p2p_bybit failed: HTTPSConnectionPool(host='api2.bybit.com', port=443): Read timed out. (read timeout=20)
+- [amd] usd [359.865142, 359.33456562] p2p [364.9]
+- ✅ AMD Story published (P2P sources: 1)
+- ↺ catch-up story: published
+- ✅ Quiz Story from H-051
+- ↺ catch-up quiz: published
+- [news] https://cointelegraph.com/rss: 30 items
+- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
+- [news] https://decrypt.co/feed: 37 items
+- [news] https://www.theblock.co/rss.xml: 20 items
+- [news] https://cryptoslate.com/feed/: 10 items
+- [news] https://cryptonews.com/news/feed/: 20 items
+- [news] https://bitcoinist.com/feed/: 8 items
+- [news] https://u.today/rss: 92 items
+- [news] 31 fresh items → 4 stories confirmed by ≥2 sources
+- [news] chosen story confirmed by 3: Cointelegraph, The Block, CryptoSlate
+- ✅ News published (3 sources: Cointelegraph, The Block, CryptoSlate): Goldman Sachs-ը չեղարկել է Bitcoin ETF-ի իր հայտը
+- ↺ catch-up news: published
+---
 **2026-12-11 13:25** `news` ✅ skipped-late
 - ⏰ GitHub started this news run 919 min late — skipped (the next slot will post)
 ---
@@ -157,6 +184,3 @@
 ---
 **2026-12-10 08:29** `analysis` ✅ skipped-quiet
 - 🌙 08:29 — quiet hours, analysis skipped
----
-**2026-12-10 06:53** `fact` ✅ skipped-quiet
-- 🌙 06:53 — quiet hours, fact skipped
