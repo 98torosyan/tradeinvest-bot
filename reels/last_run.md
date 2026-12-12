@@ -1,3 +1,24 @@
+**2026-12-12 17:39** `analysis` ✅ moved
+- ℹ️ the analysis Reel moved to 19:07
+- ✅ Poster P-20 published
+- ↺ catch-up poster: published
+- ✅ Daily fact Story
+- ↺ catch-up fact: published
+- [news] https://cointelegraph.com/rss: 30 items
+- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
+- [news] https://decrypt.co/feed: 37 items
+- [news] https://www.theblock.co/rss.xml: 20 items
+- [news] https://cryptoslate.com/feed/: 10 items
+- [news] https://cryptonews.com/news/feed/: 20 items
+- [news] https://bitcoinist.com/feed/: 8 items
+- [news] https://u.today/rss: 92 items
+- [news] 25 fresh items → 2 stories confirmed by ≥2 sources
+- [news] chosen story confirmed by 2: The Block, U.Today
+- ✅ News published (2 sources: The Block, U.Today): Ledger-ը հայտնել է Bitcoin հավելվածի խոցելիության մասին
+- ↺ catch-up news: published
+- ↺ catch-up giveaway: waiting
+- ↺ catch-up research: not-today
+---
 **2026-12-12 12:39** `lesson` ✅ published
 - ℹ️ the 30-day challenge is finished
 - ↺ catch-up challenge: skipped
@@ -181,6 +202,3 @@
 ---
 **2026-12-10 09:39** `lesson` ✅ skipped-late
 - ⏰ GitHub started this lesson run 873 min late — skipped (the next slot will post)
----
-**2026-12-10 08:29** `analysis` ✅ skipped-quiet
-- 🌙 08:29 — quiet hours, analysis skipped
