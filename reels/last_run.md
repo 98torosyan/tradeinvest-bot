@@ -1,3 +1,10 @@
+**2026-12-12 19:09** `lesson` ✅ published
+- [analysis] BTC S zone=40832.87-41994.85 touches=1 other=51100.24
+- ✅ Analysis Reel BTC published
+- ✅ Story published
+- ℹ️ news: the last one is less than 2 h old
+- ↺ catch-up news: skipped
+---
 **2026-12-12 17:39** `analysis` ✅ moved
 - ℹ️ the analysis Reel moved to 19:07
 - ✅ Poster P-20 published
@@ -199,6 +206,3 @@
 ---
 **2026-12-10 11:10** `digest` ✅ skipped-late
 - ⏰ GitHub started this digest run 798 min late — skipped (the next slot will post)
----
-**2026-12-10 09:39** `lesson` ✅ skipped-late
-- ⏰ GitHub started this lesson run 873 min late — skipped (the next slot will post)
