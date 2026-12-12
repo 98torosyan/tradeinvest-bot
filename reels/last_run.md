@@ -1,3 +1,35 @@
+**2026-12-12 21:39** `lesson` ✅ no-scripts
+- [news] https://cointelegraph.com/rss: 30 items
+- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
+- [news] https://decrypt.co/feed: 37 items
+- [news] https://www.theblock.co/rss.xml: 20 items
+- [news] https://cryptoslate.com/feed/: 10 items
+- [news] https://cryptonews.com/news/feed/: 20 items
+- [news] https://bitcoinist.com/feed/: 8 items
+- [news] https://u.today/rss: 92 items
+- [news] 26 fresh items → 2 stories confirmed by ≥2 sources
+- [news] Gemini found nothing suitable
+- ℹ️ Լուր չհրապարակվեց՝ հարմար նոր լուր չգտնվեց
+- ↺ catch-up news: skipped
+- ↺ catch-up giveaway: waiting
+- 🌙 Օրվա ամփոփում · 2026-12-12
+
+✅ Հրապարակվեց՝ 9
+• 12:39 Quiz Story
+• 12:39 Reel-ը Story-ում
+• 12:39 Լուր (Story)
+• 12:39 Շուկայի Story
+• 17:39 Լուր (Story)
+• 17:39 Պոստեր
+• 17:39 Փաստ / տերմին Story
+• 19:09 Reel-ը Story-ում
+• 19:09 Վերլուծություն (Reel)
+
+👥 Հետևորդներ՝ 52 (+2 օրում)
+
+Վաղը նույն ժամերին՝ ավտոմատ 🤖
+- ↺ catch-up digest: sent
+---
 **2026-12-12 19:09** `lesson` ✅ published
 - [analysis] BTC S zone=40832.87-41994.85 touches=1 other=51100.24
 - ✅ Analysis Reel BTC published
@@ -203,6 +235,3 @@
 ---
 **2026-12-10 11:34** `news` ✅ skipped-late
 - ⏰ GitHub started this news run 808 min late — skipped (the next slot will post)
----
-**2026-12-10 11:10** `digest` ✅ skipped-late
-- ⏰ GitHub started this digest run 798 min late — skipped (the next slot will post)
