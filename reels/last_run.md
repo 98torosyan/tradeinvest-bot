@@ -1,3 +1,23 @@
+**2026-12-14 12:39** `lesson` ✅ published
+- [chart-lesson] fib BTC 10.12.2026 {'fav': 2.9, 'adv': 2.7, 'end': 2.5, 'worked': True}
+- ✅ Chart lesson published: fib on BTC (10.12.2026)
+- ✅ question comment added
+- ✅ Story published
+- ℹ️ the 30-day challenge is finished
+- ↺ catch-up challenge: skipped
+- [market] src_stooq failed: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=%5Espx&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(h
+- [market] SPX row dropped, sources: {'yahoo': 7066.17}
+- ✅ Market Story published
+- [market] src_stooq failed: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=%5Espx&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(h
+- [market] SPX row dropped, sources: {'yahoo': 7066.17}
+- [market] p2p_bybit failed: HTTPSConnectionPool(host='api2.bybit.com', port=443): Read timed out. (read timeout=20)
+- [amd] usd [359.321643, 359.33456562] p2p [363.94]
+- ✅ AMD Story published (P2P sources: 1)
+- ↺ catch-up story: published
+- ✅ Quiz Story from H-053
+- ↺ catch-up quiz: published
+- ⚠️ catch-up news failed: Gemini failed: gemini-flash-latest: HTTP 503 | gemini-flash-lite-latest: HTTP 503 | gemini-flash-lite-latest: HTTP 503 | gemini-flash-lite-latest: HTTP 503
+---
 **2026-12-13 21:39** `lesson` ✅ no-scripts
 - ✅ Weekly recap Reel published
 - ✅ Story published
@@ -257,10 +277,3 @@
 
 Վաղը նույն ժամերին՝ ավտոմատ 🤖
 - ↺ catch-up digest: sent
----
-**2026-12-10 19:09** `lesson` ✅ published
-- [analysis] ETH S zone=1243.20-1272.17 touches=1 other=1541.74
-- ✅ Analysis Reel ETH published
-- ✅ Story published
-- ℹ️ news: the last one is less than 2 h old
-- ↺ catch-up news: skipped
