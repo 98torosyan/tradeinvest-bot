@@ -1298,7 +1298,7 @@
   }
  },
  "palette": {
-  "news": 136
+  "news": 137
  },
  "posted_links": [
   "https://decrypt.co/379365/circle-tether-freeze-stablecoins-bitget-hack",
@@ -1584,7 +1584,10 @@
   "https://u.today/20000-btc-shift-explained-binance-cofounder-reveals-wallet-reorganization",
   "https://cryptonews.com/news/gamestop-bitcoin-exit-q3-filing/",
   "https://u.today/xrp-work-must-finish-before-switching-to-bitcoin-btc-says-flare-ceo",
-  "https://u.today/cloudflare-ceo-flips-increasingly-optimistic-on-bitcoins-post-quantum-fork"
+  "https://u.today/cloudflare-ceo-flips-increasingly-optimistic-on-bitcoins-post-quantum-fork",
+  "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://decrypt.co/385041/bitcoin-back-under-47k-as-etfs-snap-six-week-losing-streak",
+  "https://bitcoinist.com/bitcoin-etfs-571-million-inflows/"
  ],
  "used_broll": [
   17238361,
@@ -1692,10 +1695,6 @@
  "last_track": "story_mixkit-electropop-870.mp3",
  "last_cta": "save",
  "news_media": [
-  {
-   "media": "18051954347606024",
-   "date": "2026-10-29"
-  },
   {
    "media": "18030896321915138",
    "date": "2026-10-29"
@@ -2019,6 +2018,12 @@
    "date": "2026-12-13",
    "at": "2026-12-13T21:39:30.831961+04:00",
    "sources": 2
+  },
+  {
+   "media": "18137953063746747",
+   "date": "2026-12-14",
+   "at": "2026-12-14T17:39:47.751734+04:00",
+   "sources": 3
   }
  ],
  "quiz_count": 53,
@@ -2420,7 +2425,6 @@
    "user_mk-mood-chill-256.mp3"
   ],
   "moods/tech": [
-   "user_mk-techno-133.mp3",
    "user_mk-techno-117.mp3",
    "user_mk-techno-160.mp3",
    "user_mk-house-371.mp3",
@@ -2445,7 +2449,7 @@
   "story": "user_mk-mood-chill-25.mp3",
   "moods/inspire": "user_px-epic-motivation-618588.mp3",
   "moods/calm": "user_mk-mood-chill-494.mp3",
-  "moods/tech": "user_px-house-flying-580004.mp3",
+  "moods/tech": "user_mk-techno-133.mp3",
   "moods/tense": "user_px-action-trailer-624648.mp3",
   "moods/energy": "user_mk-mood-energetic-706.mp3"
  },
@@ -2918,7 +2922,7 @@
  },
  "music_uses": {
   "delayed-flight.mp3": 1,
-  "user_momotmusic-inspiring-reels-406484.mp3": 152,
+  "user_momotmusic-inspiring-reels-406484.mp3": 153,
   "user_the-mountain-tech-corporate-593075.mp3": 17,
   "story_mixkit-electropop-870.mp3": 104,
   "user_the-mountain-finance-background-449885.mp3": 17,
@@ -2942,7 +2946,7 @@
   "user_px-epic-motivation-618588.mp3": 7,
   "user_mk-mood-uplifting-1001.mp3": 6,
   "user_mk-techno-160.mp3": 8,
-  "user_mk-techno-133.mp3": 8,
+  "user_mk-techno-133.mp3": 9,
   "user_mk-mood-tension-671.mp3": 6,
   "user_px-cinematic-hiphop-315904.mp3": 7,
   "user_mk-mood-chill-494.mp3": 5,
@@ -3404,9 +3408,13 @@
   "C-10": {
    "media": "18405520351200174",
    "date": "2026-12-09"
+  },
+  "C-11": {
+   "media": "18028070066928660",
+   "date": "2026-12-14"
   }
  },
- "edu_carousel_last": "2026-12-09",
+ "edu_carousel_last": "2026-12-14",
  "challenge30": {
   "day": 30,
   "last": "2026-12-04"
@@ -3498,11 +3506,11 @@
   }
  },
  "daily_fact": {
-  "n": 38,
-  "last": "2026-12-13",
+  "n": 39,
+  "last": "2026-12-14",
   "fact": 13,
   "term": 13,
-  "num": 12
+  "num": 13
  },
  "digest_last": "2026-12-13",
  "digest_followers": 52,
