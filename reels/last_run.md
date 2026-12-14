@@ -1,3 +1,39 @@
+**2026-12-14 21:39** `lesson` ✅ no-scripts
+- [news] https://cointelegraph.com/rss: 30 items
+- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
+- [news] https://decrypt.co/feed: 37 items
+- [news] https://www.theblock.co/rss.xml: 20 items
+- [news] https://cryptoslate.com/feed/: 10 items
+- [news] https://cryptonews.com/news/feed/: 20 items
+- [news] https://bitcoinist.com/feed/: 8 items
+- [news] https://u.today/rss: 94 items
+- [news] 62 fresh items → 6 stories confirmed by ≥2 sources
+- [news] chosen story confirmed by 3: Cointelegraph, The Block, U.Today
+- ✅ News published (3 sources: Cointelegraph, The Block, U.Today): SBI-ն և Kbank-ը ուսումնասիրում են stablecoin վճարումներ
+- ↺ catch-up news: published
+- ↺ catch-up giveaway: waiting
+- 🌙 Օրվա ամփոփում · 2026-12-14
+
+✅ Հրապարակվեց՝ 10
+• 12:39 Chart դաս (Reel)
+• 12:39 Quiz Story
+• 12:39 Reel-ը Story-ում
+• 12:39 Reel-ը Story-ում
+• 12:39 Շուկայի Story
+• 17:39 Լուր (Story)
+• 17:39 Կարուսել
+• 17:39 Փաստ / տերմին Story
+• 19:09 Reel-ը Story-ում
+• 19:09 Վերլուծություն (Reel)
+
+❌ Սխալներ՝ 1
+• 12:39 catch-up news failed: Gemini failed: gemini-flash-latest: HTTP 503 | gemini-flas
+
+👥 Հետևորդներ՝ 52 (+0 օրում)
+
+Վաղը նույն ժամերին՝ ավտոմատ 🤖
+- ↺ catch-up digest: sent
+---
 **2026-12-14 19:09** `lesson` ✅ published
 - [analysis] GOLD S zone=3425.20-3485.01 touches=1 other=3881.20
 - ✅ Analysis Reel GOLD published
@@ -265,6 +301,3 @@
 ---
 **2026-12-11 03:26** `news` ✅ skipped-quiet
 - 🌙 03:26 — quiet hours, news skipped
----
-**2026-12-11 02:29** `challenge` ✅ skipped-quiet
-- 🌙 02:29 — quiet hours, challenge skipped

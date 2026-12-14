@@ -1298,7 +1298,7 @@
   }
  },
  "palette": {
-  "news": 137
+  "news": 138
  },
  "posted_links": [
   "https://decrypt.co/379365/circle-tether-freeze-stablecoins-bitget-hack",
@@ -1587,7 +1587,10 @@
   "https://u.today/cloudflare-ceo-flips-increasingly-optimistic-on-bitcoins-post-quantum-fork",
   "https://cointelegraph.com/markets/bitcoin-etfs-first-weekly-inflows-seven-weeks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "https://decrypt.co/385041/bitcoin-back-under-47k-as-etfs-snap-six-week-losing-streak",
-  "https://bitcoinist.com/bitcoin-etfs-571-million-inflows/"
+  "https://bitcoinist.com/bitcoin-etfs-571-million-inflows/",
+  "https://cointelegraph.com/news/japans-sbi-upbit-banking-partner-cross-border-stablecoin-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://www.theblock.co/news/business/2026-12-14-kbank-partners-sbi-stablecoin-remittance-455087",
+  "https://u.today/kbanks-partnership-with-sbi-holdings-opens-potential-opportunities-for-ripple"
  ],
  "used_broll": [
   17238361,
@@ -1695,10 +1698,6 @@
  "last_track": "story_mixkit-electropop-870.mp3",
  "last_cta": "save",
  "news_media": [
-  {
-   "media": "18030896321915138",
-   "date": "2026-10-29"
-  },
   {
    "media": "18115632065025019",
    "date": "2026-10-30"
@@ -2023,6 +2022,12 @@
    "media": "18137953063746747",
    "date": "2026-12-14",
    "at": "2026-12-14T17:39:47.751734+04:00",
+   "sources": 3
+  },
+  {
+   "media": "18004347242818702",
+   "date": "2026-12-14",
+   "at": "2026-12-14T21:39:40.774373+04:00",
    "sources": 3
   }
  ],
@@ -2921,7 +2926,7 @@
  },
  "music_uses": {
   "delayed-flight.mp3": 1,
-  "user_momotmusic-inspiring-reels-406484.mp3": 153,
+  "user_momotmusic-inspiring-reels-406484.mp3": 154,
   "user_the-mountain-tech-corporate-593075.mp3": 17,
   "story_mixkit-electropop-870.mp3": 104,
   "user_the-mountain-finance-background-449885.mp3": 17,
@@ -3516,7 +3521,7 @@
   "term": 13,
   "num": 13
  },
- "digest_last": "2026-12-13",
+ "digest_last": "2026-12-14",
  "digest_followers": 52,
  "alerts": {
   "BTC": 1796835984.80348,
