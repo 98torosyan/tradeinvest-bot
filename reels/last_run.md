@@ -1,3 +1,26 @@
+**2026-12-15 21:39** `lesson` ✅ no-scripts
+- ⚠️ catch-up news failed: Gemini failed: gemini-flash-latest: HTTP 503 | gemini-flash-lite-latest: HTTP 503 | gemini-flash-lite-latest: HTTP 503 | gemini-flash-lite-latest: HTTP 503
+- ↺ catch-up giveaway: waiting
+- 🌙 Օրվա ամփոփում · 2026-12-15
+
+✅ Հրապարակվեց՝ 8
+• 12:39 Quiz Story
+• 12:39 Reel-ը Story-ում
+• 12:39 Շուկայի Story
+• 17:39 Լուր (Story)
+• 17:39 Պոստեր
+• 17:39 Փաստ / տերմին Story
+• 19:09 Reel-ը Story-ում
+• 19:09 Վերլուծություն (Reel)
+
+❌ Սխալներ՝ 1
+• 12:39 Լուրը չհրապարակվեց՝ ուղղագրական ստուգումը չանցավ. բիթի, համահիմնադիր, համահիմնադ
+
+👥 Հետևորդներ՝ 53 (+1 օրում)
+
+Վաղը նույն ժամերին՝ ավտոմատ 🤖
+- ↺ catch-up digest: sent
+---
 **2026-12-15 19:09** `lesson` ✅ published
 - [analysis] BTC R zone=50484.20-51100.24 touches=1 other=43675.00
 - ✅ Analysis Reel BTC published
@@ -345,6 +368,3 @@
 ---
 **2026-12-11 08:20** `poster` ✅ skipped-quiet
 - 🌙 08:20 — quiet hours, poster skipped
----
-**2026-12-11 06:52** `quiz` ✅ skipped-quiet
-- 🌙 06:52 — quiet hours, quiz skipped
