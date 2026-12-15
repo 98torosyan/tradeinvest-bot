@@ -1304,7 +1304,7 @@
   }
  },
  "palette": {
-  "news": 138
+  "news": 139
  },
  "posted_links": [
   "https://decrypt.co/379365/circle-tether-freeze-stablecoins-bitget-hack",
@@ -1596,7 +1596,9 @@
   "https://bitcoinist.com/bitcoin-etfs-571-million-inflows/",
   "https://cointelegraph.com/news/japans-sbi-upbit-banking-partner-cross-border-stablecoin-payments?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "https://www.theblock.co/news/business/2026-12-14-kbank-partners-sbi-stablecoin-remittance-455087",
-  "https://u.today/kbanks-partnership-with-sbi-holdings-opens-potential-opportunities-for-ripple"
+  "https://u.today/kbanks-partnership-with-sbi-holdings-opens-potential-opportunities-for-ripple",
+  "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://www.theblock.co/news/web3/2026-12-15-vitalik-buterin-proposes-160-bit-security-ethereum-455403"
  ],
  "used_broll": [
   17238361,
@@ -1704,10 +1706,6 @@
  "last_track": "story_mixkit-electropop-870.mp3",
  "last_cta": "save",
  "news_media": [
-  {
-   "media": "18115632065025019",
-   "date": "2026-10-30"
-  },
   {
    "media": "18022421828959973",
    "date": "2026-10-30"
@@ -2035,6 +2033,12 @@
    "date": "2026-12-14",
    "at": "2026-12-14T21:39:40.774373+04:00",
    "sources": 3
+  },
+  {
+   "media": "18012874430848400",
+   "date": "2026-12-15",
+   "at": "2026-12-15T17:39:43.765012+04:00",
+   "sources": 2
   }
  ],
  "quiz_count": 54,
@@ -2476,7 +2480,6 @@
    "user_mk-mood-uplifting-963.mp3"
   ],
   "moods/calm": [
-   "user_mk-mood-chill-16.mp3",
    "user_mk-mood-chill-256.mp3"
   ],
   "moods/tech": [
@@ -2501,7 +2504,7 @@
   "news": "user_momotmusic-inspiring-reels-406484.mp3",
   "story": "user_mk-mood-uplifting-682.mp3",
   "moods/inspire": "user_px-epic-motivation-618588.mp3",
-  "moods/calm": "user_mk-mood-chill-494.mp3",
+  "moods/calm": "user_mk-mood-chill-16.mp3",
   "moods/tech": "user_mk-techno-117.mp3",
   "moods/tense": "user_mk-mood-tension-871.mp3",
   "moods/energy": "user_mk-mood-energetic-706.mp3"
@@ -2975,7 +2978,7 @@
  },
  "music_uses": {
   "delayed-flight.mp3": 1,
-  "user_momotmusic-inspiring-reels-406484.mp3": 154,
+  "user_momotmusic-inspiring-reels-406484.mp3": 155,
   "user_the-mountain-tech-corporate-593075.mp3": 17,
   "story_mixkit-electropop-870.mp3": 104,
   "user_the-mountain-finance-background-449885.mp3": 17,
@@ -2988,7 +2991,7 @@
   "user_px-house-flying-580004.mp3": 10,
   "user_mk-mood-uplifting-682.mp3": 7,
   "user_mk-mood-uplifting-31.mp3": 6,
-  "user_mk-mood-chill-16.mp3": 4,
+  "user_mk-mood-chill-16.mp3": 5,
   "user_mk-techno-117.mp3": 9,
   "user_mk-mood-tension-680.mp3": 6,
   "user_mk-mood-uplifting-839.mp3": 5,
@@ -3561,12 +3564,16 @@
   "P-21": {
    "media": "17891058945625237",
    "date": "2026-12-13"
+  },
+  "P-22": {
+   "media": "18509351656098068",
+   "date": "2026-12-15"
   }
  },
  "daily_fact": {
-  "n": 39,
-  "last": "2026-12-14",
-  "fact": 13,
+  "n": 40,
+  "last": "2026-12-15",
+  "fact": 14,
   "term": 13,
   "num": 13
  },
