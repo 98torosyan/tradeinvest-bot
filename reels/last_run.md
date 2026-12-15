@@ -1,3 +1,10 @@
+**2026-12-15 19:09** `lesson` ✅ published
+- [analysis] BTC R zone=50484.20-51100.24 touches=1 other=43675.00
+- ✅ Analysis Reel BTC published
+- ✅ Story published
+- ℹ️ news: the last one is less than 2 h old
+- ↺ catch-up news: skipped
+---
 **2026-12-15 17:39** `analysis` ✅ moved
 - ℹ️ the analysis Reel moved to 19:07
 - ✅ Poster P-22 published
@@ -341,6 +348,3 @@
 ---
 **2026-12-11 06:52** `quiz` ✅ skipped-quiet
 - 🌙 06:52 — quiet hours, quiz skipped
----
-**2026-12-11 05:57** `lesson` ✅ skipped-quiet
-- 🌙 05:57 — quiet hours, lesson skipped
