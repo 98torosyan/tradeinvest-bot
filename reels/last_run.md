@@ -1,3 +1,24 @@
+**2026-12-16 17:39** `analysis` ✅ moved
+- ℹ️ the analysis Reel moved to 19:07
+- ✅ Carousel C-12 published (8 slides)
+- ↺ catch-up carousel: published
+- ✅ Daily term Story
+- ↺ catch-up fact: published
+- [news] https://cointelegraph.com/rss: 30 items
+- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
+- [news] https://decrypt.co/feed: 37 items
+- [news] https://www.theblock.co/rss.xml: 20 items
+- [news] https://cryptoslate.com/feed/: 10 items
+- [news] https://cryptonews.com/news/feed/: 20 items
+- [news] https://bitcoinist.com/feed/: 8 items
+- [news] feed failed https://u.today/rss: 403 Client Error: Forbidden for url: https://u.today/rss
+- [news] 41 fresh items → 3 stories confirmed by ≥2 sources
+- [news] chosen story confirmed by 3: Decrypt, The Block, Bitcoinist
+- ✅ News published (3 sources: Decrypt, The Block, Bitcoinist): Coinbase-ը Base-ում թողարկում է ETF-ների թոքեններ
+- ↺ catch-up news: published
+- ↺ catch-up giveaway: waiting
+- ↺ catch-up research: not-today
+---
 **2026-12-16 12:39** `lesson` ✅ published
 - ℹ️ the 30-day challenge is finished
 - ↺ catch-up challenge: skipped
@@ -389,6 +410,3 @@
 ---
 **2026-12-11 10:47** `analysis` ✅ skipped-late
 - ⏰ GitHub started this analysis run 1030 min late — skipped (the next slot will post)
----
-**2026-12-11 09:47** `fact` ✅ skipped-late
-- ⏰ GitHub started this fact run 1060 min late — skipped (the next slot will post)
