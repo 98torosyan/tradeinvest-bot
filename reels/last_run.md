@@ -1,3 +1,35 @@
+**2026-12-16 21:40** `lesson` ✅ no-scripts
+- [news] https://cointelegraph.com/rss: 30 items
+- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
+- [news] https://decrypt.co/feed: 37 items
+- [news] https://www.theblock.co/rss.xml: 20 items
+- [news] https://cryptoslate.com/feed/: 10 items
+- [news] https://cryptonews.com/news/feed/: 20 items
+- [news] https://bitcoinist.com/feed/: 8 items
+- [news] feed failed https://u.today/rss: 403 Client Error: Forbidden for url: https://u.today/rss
+- [news] 38 fresh items → 3 stories confirmed by ≥2 sources
+- [news] chosen story confirmed by 2: Cointelegraph, The Block
+- ✅ News published (2 sources: Cointelegraph, The Block): Արհեստական բանականության հետազոտությունը և Bitcoin-ի անվտանգությունը
+- ↺ catch-up news: published
+- ↺ catch-up giveaway: waiting
+- 🌙 Օրվա ամփոփում · 2026-12-16
+
+✅ Հրապարակվեց՝ 9
+• 12:39 Quiz Story
+• 12:39 Reel-ը Story-ում
+• 12:39 Լուր (Story)
+• 12:39 Շուկայի Story
+• 17:39 Լուր (Story)
+• 17:39 Կարուսել
+• 17:39 Փաստ / տերմին Story
+• 19:09 Reel-ը Story-ում
+• 19:09 Վերլուծություն (Reel)
+
+👥 Հետևորդներ՝ 54 (+1 օրում)
+
+Վաղը նույն ժամերին՝ ավտոմատ 🤖
+- ↺ catch-up digest: sent
+---
 **2026-12-16 19:09** `lesson` ✅ published
 - [analysis] GOLD S zone=3425.20-3484.14 touches=1 other=3881.20
 - ✅ Analysis Reel GOLD published
@@ -411,6 +443,3 @@
 - [news] chosen story confirmed by 2: Cointelegraph, The Block
 - ✅ News published (2 sources: Cointelegraph, The Block): Coinbase-ի staking-ը անվտանգ է ճանաչվել
 - ↺ catch-up news: published
----
-**2026-12-11 11:35** `lesson` ✅ skipped-late
-- ⏰ GitHub started this lesson run 989 min late — skipped (the next slot will post)

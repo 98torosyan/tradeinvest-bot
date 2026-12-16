@@ -1310,10 +1310,9 @@
   }
  },
  "palette": {
-  "news": 141
+  "news": 142
  },
  "posted_links": [
-  "https://decrypt.co/379365/circle-tether-freeze-stablecoins-bitget-hack",
   "https://www.coindesk.com/policy/2026/09/25/u-s-sec-s-steadiest-crypto-advocate-hester-peirce-to-depart-next-week",
   "https://cointelegraph.com/news/sec-commissioner-hester-peirce-to-leave-post-on-oct-2?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "https://decrypt.co/379391/bitcoin-etfs-notch-seven-day-winning-streak-as-2026-flows-turn-green",
@@ -1611,7 +1610,9 @@
   "https://decrypt.co/385223/coinbase-blackrock-etfs-base-lineup",
   "https://www.theblock.co/news/markets/2026-12-16-coinbase-tokenized-blackrock-ishares-etfs-base-455714",
   "https://www.theblock.co/news/business/2026-12-16-ark-buys-coinbase-circle-fresh-52-week-lows-455746",
-  "https://bitcoinist.com/ark-invest-coinbase-circle-stock-buy/"
+  "https://bitcoinist.com/ark-invest-coinbase-circle-stock-buy/",
+  "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792"
  ],
  "used_broll": [
   17238361,
@@ -1719,10 +1720,6 @@
  "last_track": "story_mixkit-electropop-870.mp3",
  "last_cta": "save",
  "news_media": [
-  {
-   "media": "17961479493011759",
-   "date": "2026-10-31"
-  },
   {
    "media": "18071529071789872",
    "date": "2026-11-01"
@@ -2056,6 +2053,12 @@
    "date": "2026-12-16",
    "at": "2026-12-16T17:39:45.405485+04:00",
    "sources": 3
+  },
+  {
+   "media": "17880176628584218",
+   "date": "2026-12-16",
+   "at": "2026-12-16T21:40:03.344757+04:00",
+   "sources": 2
   }
  ],
  "quiz_count": 55,
@@ -2986,7 +2989,7 @@
  },
  "music_uses": {
   "delayed-flight.mp3": 1,
-  "user_momotmusic-inspiring-reels-406484.mp3": 157,
+  "user_momotmusic-inspiring-reels-406484.mp3": 158,
   "user_the-mountain-tech-corporate-593075.mp3": 17,
   "story_mixkit-electropop-870.mp3": 104,
   "user_the-mountain-finance-background-449885.mp3": 17,
@@ -3599,8 +3602,8 @@
   "term": 14,
   "num": 13
  },
- "digest_last": "2026-12-15",
- "digest_followers": 53,
+ "digest_last": "2026-12-16",
+ "digest_followers": 54,
  "alerts": {
   "BTC": 1796835984.80348,
   "ETH": 1796835984.80348
