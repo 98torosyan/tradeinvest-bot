@@ -2810,7 +2810,8 @@ jobs:
 
       - name: Canary self-test (nothing is saved if this fails)
         run: |
-          sudo apt-get update -qq
+          grep -rlE 'packages\.microsoft\.com' /etc/apt/sources.list.d/ 2>/dev/null | xargs -r sudo rm -f
+          for i in 1 2 3; do sudo apt-get update -qq && break; echo "apt-get update failed (try $i), retrying"; sleep 15; done
           sudo apt-get install -y -qq ffmpeg hunspell libcairo2-dev libpango1.0-dev pkg-config
           mkdir -p ~/.fonts && (cp reels/assets/ttf/*.ttf ~/.fonts/ || true) && (fc-cache -f >/dev/null || true)
           pip install -q -r reels/requirements.txt
