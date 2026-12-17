@@ -1307,16 +1307,18 @@
    "date": "2026-12-16",
    "hour": 12,
    "topic": "rsi"
+  },
+  "CL-2026-12-17": {
+   "media": "18119963705031821",
+   "date": "2026-12-17",
+   "hour": 12,
+   "topic": "retest"
   }
  },
  "palette": {
-  "news": 142
+  "news": 143
  },
  "posted_links": [
-  "https://www.coindesk.com/policy/2026/09/25/u-s-sec-s-steadiest-crypto-advocate-hester-peirce-to-depart-next-week",
-  "https://cointelegraph.com/news/sec-commissioner-hester-peirce-to-leave-post-on-oct-2?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "https://decrypt.co/379391/bitcoin-etfs-notch-seven-day-winning-streak-as-2026-flows-turn-green",
-  "https://cointelegraph.com/news/bitget-clarifies-assets-affected-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "https://decrypt.co/379350/bitget-hack-387m-what-happened-why-north-korea-suspect",
   "https://decrypt.co/379398/sec-staff-token-buybacks-dont-make-crypto-security",
   "https://www.coindesk.com/markets/2026/09/28/solana-etfs-draw-record-usd188-million-in-a-week-as-bitwise-takes-two-thirds-of-inflows",
@@ -1612,7 +1614,11 @@
   "https://www.theblock.co/news/business/2026-12-16-ark-buys-coinbase-circle-fresh-52-week-lows-455746",
   "https://bitcoinist.com/ark-invest-coinbase-circle-stock-buy/",
   "https://cointelegraph.com/news/ai-paper-cryptographic-advance-no-bitcoin-threat?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792"
+  "https://www.theblock.co/news/ecosystems/2026-12-16-ai-generated-research-claims-new-theoretical-advance-in-breaking-cryptography-used-by-bitcoin-but-method-remains-impractical-455792",
+  "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856",
+  "https://cryptonews.com/news/senators-press-occ-world-liberty-financial-bank-charter/",
+  "https://bitcoinist.com/robinhood-bank-charter-crypto-custody/"
  ],
  "used_broll": [
   17238361,
@@ -1720,10 +1726,6 @@
  "last_track": "story_mixkit-electropop-870.mp3",
  "last_cta": "save",
  "news_media": [
-  {
-   "media": "18071529071789872",
-   "date": "2026-11-01"
-  },
   {
    "media": "17959216398081396",
    "date": "2026-11-01"
@@ -2059,9 +2061,15 @@
    "date": "2026-12-16",
    "at": "2026-12-16T21:40:03.344757+04:00",
    "sources": 2
+  },
+  {
+   "media": "17921707764501165",
+   "date": "2026-12-17",
+   "at": "2026-12-17T12:39:14.877743+04:00",
+   "sources": 4
   }
  ],
- "quiz_count": 55,
+ "quiz_count": 56,
  "clip_checks": {
   "35464509.mp4": true,
   "35464509.mp4:face": false,
@@ -2448,9 +2456,6 @@
   ],
   "news": [],
   "story": [
-   "user_mk-mood-chill-256.mp3",
-   "user_px-epic-motivation-618588.mp3",
-   "user_mk-mood-energetic-1077.mp3",
    "user_mk-mood-tension-671.mp3",
    "user_mk-mood-energetic-706.mp3",
    "user_px-house-flying-580004.mp3",
@@ -2501,7 +2506,19 @@
    "user_mk-techno-162.mp3",
    "user_mk-house-623.mp3"
   ],
-  "moods/tense": [],
+  "moods/tense": [
+   "user_mk-mood-tension-680.mp3",
+   "user_px-danger-music-620575.mp3",
+   "user_mk-mood-tension-671.mp3",
+   "user_mk-mood-tension-188.mp3",
+   "user_mk-mood-tension-565.mp3",
+   "user_px-trap-instrumental-560466.mp3",
+   "user_mk-mood-tension-281.mp3",
+   "user_mk-mood-tension-676.mp3",
+   "user_px-into-the-night-drill-20928.mp3",
+   "user_mk-mood-tension-871.mp3",
+   "user_px-action-trailer-624648.mp3"
+  ],
   "moods/energy": [
    "user_mk-mood-energetic-1068.mp3",
    "user_mk-mood-energetic-51.mp3",
@@ -2513,11 +2530,11 @@
  "music_last": {
   "lesson": "user_px-gym-phonk-620567.mp3",
   "news": "user_momotmusic-inspiring-reels-406484.mp3",
-  "story": "user_mk-mood-energetic-126.mp3",
+  "story": "user_mk-mood-energetic-1077.mp3",
   "moods/inspire": "user_px-epic-motivation-618588.mp3",
   "moods/calm": "user_mk-mood-chill-256.mp3",
   "moods/tech": "user_mk-house-371.mp3",
-  "moods/tense": "user_px-into-the-night-drill-20928.mp3",
+  "moods/tense": "user_px-dark-suspense-trailer-488322.mp3",
   "moods/energy": "user_mk-mood-energetic-706.mp3"
  },
  "music_sections": {
@@ -2989,7 +3006,7 @@
  },
  "music_uses": {
   "delayed-flight.mp3": 1,
-  "user_momotmusic-inspiring-reels-406484.mp3": 158,
+  "user_momotmusic-inspiring-reels-406484.mp3": 159,
   "user_the-mountain-tech-corporate-593075.mp3": 17,
   "story_mixkit-electropop-870.mp3": 104,
   "user_the-mountain-finance-background-449885.mp3": 17,
@@ -3010,7 +3027,7 @@
   "user_mk-techno-134.mp3": 10,
   "user_mk-mood-calm-682.mp3": 5,
   "user_mk-house-623.mp3": 8,
-  "user_px-epic-motivation-618588.mp3": 7,
+  "user_px-epic-motivation-618588.mp3": 8,
   "user_mk-mood-uplifting-1001.mp3": 6,
   "user_mk-techno-160.mp3": 9,
   "user_mk-techno-133.mp3": 9,
@@ -3021,14 +3038,14 @@
   "user_mk-mood-uplifting-684.mp3": 6,
   "user_mk-mood-uplifting-963.mp3": 5,
   "user_mk-house-371.mp3": 9,
-  "user_mk-mood-chill-256.mp3": 5,
+  "user_mk-mood-chill-256.mp3": 6,
   "user_mk-techno-162.mp3": 8,
   "user_mk-mood-tension-871.mp3": 6,
   "user_mk-mood-tension-676.mp3": 6,
   "user_mk-mood-calm-443.mp3": 5,
   "user_mk-mood-tension-188.mp3": 6,
   "user_mk-mood-chill-25.mp3": 5,
-  "user_px-dark-suspense-trailer-488322.mp3": 7,
+  "user_px-dark-suspense-trailer-488322.mp3": 8,
   "user_mk-mood-tension-565.mp3": 6,
   "user_mk-mood-calm-127.mp3": 5,
   "user_mk-mood-tension-281.mp3": 6,
@@ -3040,7 +3057,7 @@
   "user_px-adrenaline-sport-620584.mp3": 3,
   "user_mk-mood-energetic-1068.mp3": 1,
   "user_mk-mood-energetic-989.mp3": 2,
-  "user_mk-mood-energetic-1077.mp3": 1,
+  "user_mk-mood-energetic-1077.mp3": 2,
   "user_mk-mood-energetic-51.mp3": 1,
   "user_mk-mood-energetic-126.mp3": 2,
   "user_mk-mood-energetic-706.mp3": 2
@@ -3227,7 +3244,7 @@
    "kw": true
   }
  },
- "shorts_last": "2026-12-16",
+ "shorts_last": "2026-12-17",
  "stories_pack_done": [
   "Story_1_Sksir_1.jpg",
   "Story_1_Sksir_2.jpg",
@@ -5011,7 +5028,7 @@
    "followers": 50
   }
  ],
- "chart_lesson_n": 6,
+ "chart_lesson_n": 7,
  "chart_lessons_used": [
   "sweep:BTC:1795435200",
   "bos:ETH:1795176000",
@@ -5032,11 +5049,12 @@
   "bos:ETH:1796270400",
   "fib:BTC:1796932800",
   "pinbar:BTC:1793966400",
-  "rsi:BTC:1796544000"
+  "rsi:BTC:1796544000",
+  "retest:BTC:1797336000"
  ],
- "story_last": "2026-12-16",
- "amd_last": "2026-12-16",
- "quiz_last": "2026-12-16",
+ "story_last": "2026-12-17",
+ "amd_last": "2026-12-17",
+ "quiz_last": "2026-12-17",
  "giveaways": {
   "GA-1": {
    "media": "18137554336741595",
