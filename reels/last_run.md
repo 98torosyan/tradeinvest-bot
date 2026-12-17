@@ -1,3 +1,38 @@
+**2026-12-17 21:39** `lesson` ✅ no-scripts
+- [news] https://cointelegraph.com/rss: 30 items
+- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
+- [news] https://decrypt.co/feed: 36 items
+- [news] https://www.theblock.co/rss.xml: 20 items
+- [news] https://cryptoslate.com/feed/: 10 items
+- [news] https://cryptonews.com/news/feed/: 20 items
+- [news] https://bitcoinist.com/feed/: 8 items
+- [news] feed failed https://u.today/rss: 403 Client Error: Forbidden for url: https://u.today/rss
+- [news] 44 fresh items → 6 stories confirmed by ≥2 sources
+- [news] chosen story confirmed by 2: Cointelegraph, The Block
+- ✅ News published (2 sources: Cointelegraph, The Block): ԵՄ-ն ընդլայնել է պատժամիջոցները կրիպտոընկերությունների նկատմամբ
+- ↺ catch-up news: published
+- ↺ catch-up giveaway: waiting
+- 🌙 Օրվա ամփոփում · 2026-12-17
+
+✅ Հրապարակվեց՝ 9
+• 12:39 Quiz Story
+• 12:39 Reel-ը Story-ում
+• 12:39 Լուր (Story)
+• 12:39 Շուկայի Story
+• 17:39 Պոստեր
+• 17:39 Փաստ / տերմին Story
+• 19:09 Reel-ը Story-ում
+• 19:09 Լուր (Story)
+• 19:09 Վերլուծություն (Reel)
+
+❌ Սխալներ՝ 1
+• 17:39 Լուրը չհրապարակվեց՝ ուղղագրական ստուգումը չանցավ. գործունեություններ, հստակեցում
+
+👥 Հետևորդներ՝ 57 (+3 օրում)
+
+Վաղը նույն ժամերին՝ ավտոմատ 🤖
+- ↺ catch-up digest: sent
+---
 **2026-12-17 19:09** `lesson` ✅ published
 - [analysis] ETH S zone=1304.55-1318.78 touches=1 other=1442.62
 - ✅ Analysis Reel ETH published
@@ -431,24 +466,3 @@
 - ✅ Story published
 - ℹ️ news: the last one is less than 2 h old
 - ↺ catch-up news: skipped
----
-**2026-12-12 17:39** `analysis` ✅ moved
-- ℹ️ the analysis Reel moved to 19:07
-- ✅ Poster P-20 published
-- ↺ catch-up poster: published
-- ✅ Daily fact Story
-- ↺ catch-up fact: published
-- [news] https://cointelegraph.com/rss: 30 items
-- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
-- [news] https://decrypt.co/feed: 37 items
-- [news] https://www.theblock.co/rss.xml: 20 items
-- [news] https://cryptoslate.com/feed/: 10 items
-- [news] https://cryptonews.com/news/feed/: 20 items
-- [news] https://bitcoinist.com/feed/: 8 items
-- [news] https://u.today/rss: 92 items
-- [news] 25 fresh items → 2 stories confirmed by ≥2 sources
-- [news] chosen story confirmed by 2: The Block, U.Today
-- ✅ News published (2 sources: The Block, U.Today): Ledger-ը հայտնել է Bitcoin հավելվածի խոցելիության մասին
-- ↺ catch-up news: published
-- ↺ catch-up giveaway: waiting
-- ↺ catch-up research: not-today

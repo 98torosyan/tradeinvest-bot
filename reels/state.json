@@ -1316,11 +1316,9 @@
   }
  },
  "palette": {
-  "news": 144
+  "news": 145
  },
  "posted_links": [
-  "https://www.coindesk.com/markets/2026/09/28/goldman-sachs-brings-usd100-billion-treasury-fund-into-crypto-s-institutional-plumbing",
-  "https://cointelegraph.com/news/bitwise-launches-first-us-spot-near-etf-after-tokens-recent-surge?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "https://cointelegraph.com/markets/bitcoin-etf-6-3-billion-inflows-q3-btc-rise-43?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "https://cointelegraph.com/news/near-intents-exploit-assistance-bitget-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "https://decrypt.co/379899/sec-proposes-rules-advisers-funds-hold-crypto",
@@ -1618,7 +1616,9 @@
   "https://bitcoinist.com/robinhood-bank-charter-crypto-custody/",
   "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
-  "https://cryptonews.com/news/sec-wisdomtree-tokenized-etf-no-action-letter/"
+  "https://cryptonews.com/news/sec-wisdomtree-tokenized-etf-no-action-letter/",
+  "https://cointelegraph.com/news/eu-22-russia-sanctions-package-crypto-firms?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://www.theblock.co/news/regulation/2026-12-17-kucoin-global-challenge-eu-transaction-ban-russia-sanctions-urges-users-withdraw-funds-455938"
  ],
  "used_broll": [
   17238361,
@@ -1726,10 +1726,6 @@
  "last_track": "story_mixkit-electropop-870.mp3",
  "last_cta": "save",
  "news_media": [
-  {
-   "media": "18134122243687801",
-   "date": "2026-11-02"
-  },
   {
    "media": "18652481023038775",
    "date": "2026-11-02"
@@ -2069,6 +2065,12 @@
    "date": "2026-12-17",
    "at": "2026-12-17T19:09:47.987146+04:00",
    "sources": 3
+  },
+  {
+   "media": "18003366273102428",
+   "date": "2026-12-17",
+   "at": "2026-12-17T21:39:50.321014+04:00",
+   "sources": 2
   }
  ],
  "quiz_count": 56,
@@ -3005,7 +3007,7 @@
  },
  "music_uses": {
   "delayed-flight.mp3": 1,
-  "user_momotmusic-inspiring-reels-406484.mp3": 160,
+  "user_momotmusic-inspiring-reels-406484.mp3": 161,
   "user_the-mountain-tech-corporate-593075.mp3": 17,
   "story_mixkit-electropop-870.mp3": 104,
   "user_the-mountain-finance-background-449885.mp3": 17,
@@ -3627,8 +3629,8 @@
   "term": 14,
   "num": 14
  },
- "digest_last": "2026-12-16",
- "digest_followers": 54,
+ "digest_last": "2026-12-17",
+ "digest_followers": 57,
  "alerts": {
   "BTC": 1796835984.80348,
   "ETH": 1796835984.80348
