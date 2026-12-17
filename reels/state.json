@@ -1316,12 +1316,9 @@
   }
  },
  "palette": {
-  "news": 143
+  "news": 144
  },
  "posted_links": [
-  "https://decrypt.co/379350/bitget-hack-387m-what-happened-why-north-korea-suspect",
-  "https://decrypt.co/379398/sec-staff-token-buybacks-dont-make-crypto-security",
-  "https://www.coindesk.com/markets/2026/09/28/solana-etfs-draw-record-usd188-million-in-a-week-as-bitwise-takes-two-thirds-of-inflows",
   "https://www.coindesk.com/markets/2026/09/28/goldman-sachs-brings-usd100-billion-treasury-fund-into-crypto-s-institutional-plumbing",
   "https://cointelegraph.com/news/bitwise-launches-first-us-spot-near-etf-after-tokens-recent-surge?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "https://cointelegraph.com/markets/bitcoin-etf-6-3-billion-inflows-q3-btc-rise-43?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1618,7 +1615,10 @@
   "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "https://www.theblock.co/news/regulation/2026-12-16-robinhood-seeks-occ-national-trust-bank-charter-provide-crypto-custody-455856",
   "https://cryptonews.com/news/senators-press-occ-world-liberty-financial-bank-charter/",
-  "https://bitcoinist.com/robinhood-bank-charter-crypto-custody/"
+  "https://bitcoinist.com/robinhood-bank-charter-crypto-custody/",
+  "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://www.theblock.co/news/regulation/2026-12-16-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements-455866",
+  "https://cryptonews.com/news/sec-wisdomtree-tokenized-etf-no-action-letter/"
  ],
  "used_broll": [
   17238361,
@@ -1726,10 +1726,6 @@
  "last_track": "story_mixkit-electropop-870.mp3",
  "last_cta": "save",
  "news_media": [
-  {
-   "media": "17959216398081396",
-   "date": "2026-11-01"
-  },
   {
    "media": "18134122243687801",
    "date": "2026-11-02"
@@ -2067,6 +2063,12 @@
    "date": "2026-12-17",
    "at": "2026-12-17T12:39:14.877743+04:00",
    "sources": 4
+  },
+  {
+   "media": "17958754578337805",
+   "date": "2026-12-17",
+   "at": "2026-12-17T19:09:47.987146+04:00",
+   "sources": 3
   }
  ],
  "quiz_count": 56,
@@ -2502,9 +2504,7 @@
    "user_mk-mood-uplifting-963.mp3"
   ],
   "moods/calm": [],
-  "moods/tech": [
-   "user_mk-house-623.mp3"
-  ],
+  "moods/tech": [],
   "moods/tense": [
    "user_mk-mood-tension-680.mp3",
    "user_px-danger-music-620575.mp3",
@@ -2532,7 +2532,7 @@
   "story": "user_mk-mood-energetic-1077.mp3",
   "moods/inspire": "user_px-epic-motivation-618588.mp3",
   "moods/calm": "user_mk-mood-chill-256.mp3",
-  "moods/tech": "user_mk-techno-162.mp3",
+  "moods/tech": "user_mk-house-623.mp3",
   "moods/tense": "user_px-dark-suspense-trailer-488322.mp3",
   "moods/energy": "user_mk-mood-energetic-706.mp3"
  },
@@ -3005,7 +3005,7 @@
  },
  "music_uses": {
   "delayed-flight.mp3": 1,
-  "user_momotmusic-inspiring-reels-406484.mp3": 159,
+  "user_momotmusic-inspiring-reels-406484.mp3": 160,
   "user_the-mountain-tech-corporate-593075.mp3": 17,
   "story_mixkit-electropop-870.mp3": 104,
   "user_the-mountain-finance-background-449885.mp3": 17,
@@ -3025,7 +3025,7 @@
   "user_mk-mood-uplifting-32.mp3": 6,
   "user_mk-techno-134.mp3": 10,
   "user_mk-mood-calm-682.mp3": 5,
-  "user_mk-house-623.mp3": 8,
+  "user_mk-house-623.mp3": 9,
   "user_px-epic-motivation-618588.mp3": 8,
   "user_mk-mood-uplifting-1001.mp3": 6,
   "user_mk-techno-160.mp3": 9,
@@ -3259,7 +3259,7 @@
   "Story_4_Quiz_3.jpg",
   "Story_4_Quiz_4.jpg"
  ],
- "analysis_last": "2026-12-16",
+ "analysis_last": "2026-12-17",
  "analysis_media": [
   {
    "media": "17981228451129133",
@@ -3440,6 +3440,11 @@
    "media": "18024359681977053",
    "asset": "GOLD",
    "date": "2026-12-16"
+  },
+  {
+   "media": "17966580924257333",
+   "asset": "ETH",
+   "date": "2026-12-17"
   }
  ],
  "edu_carousels_done": {
