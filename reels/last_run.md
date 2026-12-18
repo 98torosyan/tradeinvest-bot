@@ -1,3 +1,24 @@
+**2026-12-18 17:39** `analysis` ✅ moved
+- ℹ️ the analysis Reel moved to 19:07
+- ✅ Carousel M-03 published (8 slides)
+- ↺ catch-up carousel: published
+- ✅ Daily fact Story
+- ↺ catch-up fact: published
+- [news] https://cointelegraph.com/rss: 30 items
+- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
+- [news] https://decrypt.co/feed: 36 items
+- [news] https://www.theblock.co/rss.xml: 20 items
+- [news] https://cryptoslate.com/feed/: 10 items
+- [news] https://cryptonews.com/news/feed/: 20 items
+- [news] https://bitcoinist.com/feed/: 8 items
+- [news] feed failed https://u.today/rss: 403 Client Error: Forbidden for url: https://u.today/rss
+- [news] 40 fresh items → 3 stories confirmed by ≥2 sources
+- [news] chosen story confirmed by 3: Cointelegraph, Decrypt, The Block
+- ✅ News published (3 sources: Cointelegraph, Decrypt, The Block): Բիթքոյն մշակողները ներկայացրել են Waystone թարմացումը
+- ↺ catch-up news: published
+- ↺ catch-up giveaway: waiting
+- ↺ catch-up research: not-today
+---
 **2026-12-18 12:39** `lesson` ✅ published
 - ℹ️ the 30-day challenge is finished
 - ↺ catch-up challenge: skipped
@@ -454,35 +475,3 @@
 - [news] chosen story confirmed by 4: The Block, CryptoSlate, Bitcoinist, U.Today
 - ✅ News published (4 sources: The Block, CryptoSlate, Bitcoinist): Bitcoin ETF-ներն արձանագրել են 571 մլն դոլարի ներհոսք
 - ↺ catch-up news: published
----
-**2026-12-12 21:39** `lesson` ✅ no-scripts
-- [news] https://cointelegraph.com/rss: 30 items
-- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
-- [news] https://decrypt.co/feed: 37 items
-- [news] https://www.theblock.co/rss.xml: 20 items
-- [news] https://cryptoslate.com/feed/: 10 items
-- [news] https://cryptonews.com/news/feed/: 20 items
-- [news] https://bitcoinist.com/feed/: 8 items
-- [news] https://u.today/rss: 92 items
-- [news] 26 fresh items → 2 stories confirmed by ≥2 sources
-- [news] Gemini found nothing suitable
-- ℹ️ Լուր չհրապարակվեց՝ հարմար նոր լուր չգտնվեց
-- ↺ catch-up news: skipped
-- ↺ catch-up giveaway: waiting
-- 🌙 Օրվա ամփոփում · 2026-12-12
-
-✅ Հրապարակվեց՝ 9
-• 12:39 Quiz Story
-• 12:39 Reel-ը Story-ում
-• 12:39 Լուր (Story)
-• 12:39 Շուկայի Story
-• 17:39 Լուր (Story)
-• 17:39 Պոստեր
-• 17:39 Փաստ / տերմին Story
-• 19:09 Reel-ը Story-ում
-• 19:09 Վերլուծություն (Reel)
-
-👥 Հետևորդներ՝ 52 (+2 օրում)
-
-Վաղը նույն ժամերին՝ ավտոմատ 🤖
-- ↺ catch-up digest: sent

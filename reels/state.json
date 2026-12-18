@@ -1322,15 +1322,9 @@
   }
  },
  "palette": {
-  "news": 146
+  "news": 147
  },
  "posted_links": [
-  "https://decrypt.co/379972/ethereum-layer-2-blast-shutting-down",
-  "https://cointelegraph.com/news/near-intents-recovers-entire-stolen-38m-after-ultimatum-to-exploiter?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "https://cointelegraph.com/markets/bitcoin-briefly-taps-87k-as-bond-yields-drop-on-low-us-nonfarm-payrolls-data?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "https://decrypt.co/380014/near-intents-recovers-3-8-million-after-48-hour-ultimatum",
-  "https://decrypt.co/380007/uptober-starts-green-bitcoin-etfs-draw-134-million",
-  "https://www.coindesk.com/markets/2026/10/05/okx-and-nyse-s-owner-file-for-round-the-clock-tokenized-trading-in-u-s-stocks",
   "https://cointelegraph.com/news/okx-nyse-parent-file-to-launch-tokenized-us-stock-platform?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "https://decrypt.co/380032/okx-and-nyse-owner-ice-plan-24-7-tokenized-stock-trading-under-sec-exemption",
   "https://www.coindesk.com/business/2026/10/01/stripe-to-expand-stablecoin-cards-to-over-100-countries-by-the-end-of-the-year",
@@ -1624,7 +1618,13 @@
   "https://decrypt.co/385348/jack-dorsey-block-pay-nearly-1-billion-cash-app-money-laundering-failures",
   "https://www.theblock.co/news/regulation/2026-12-18-jack-dorsey-block-settle-charges-456074",
   "https://cryptoslate.com/a-2-7-billion-etf-attracted-just-1-in-tokenized-assets-for-every-500000-under-management/",
-  "https://cryptoslate.com/crypto-firms-take-nearly-five-hours-to-disclose-major-hacks-in-a-record-9-6-billion-year-for-theft/"
+  "https://cryptoslate.com/crypto-firms-take-nearly-five-hours-to-disclose-major-hacks-in-a-record-9-6-billion-year-for-theft/",
+  "https://cointelegraph.com/news/bitcoin-developers-controversial-quantum-security-plan-waystone?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://decrypt.co/385362/bitcoin-developers-drop-tripwire-in-revised-quantum-era-upgrade-plan-dubbed-waystone",
+  "https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093",
+  "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
+  "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053",
+  "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018"
  ],
  "used_broll": [
   17238361,
@@ -1732,10 +1732,6 @@
  "last_track": "story_mixkit-electropop-870.mp3",
  "last_cta": "save",
  "news_media": [
-  {
-   "media": "18220866130357872",
-   "date": "2026-11-03"
-  },
   {
    "media": "17947077126358809",
    "date": "2026-11-03"
@@ -2079,6 +2075,12 @@
    "date": "2026-12-18",
    "at": "2026-12-18T12:39:24.185437+04:00",
    "sources": 4
+  },
+  {
+   "media": "17939639898421680",
+   "date": "2026-12-18",
+   "at": "2026-12-18T17:39:25.608412+04:00",
+   "sources": 3
   }
  ],
  "quiz_count": 57,
@@ -2510,7 +2512,14 @@
    "user_mk-mood-uplifting-839.mp3",
    "user_mk-mood-uplifting-963.mp3"
   ],
-  "moods/calm": [],
+  "moods/calm": [
+   "user_mk-mood-chill-494.mp3",
+   "user_mk-mood-chill-25.mp3",
+   "user_mk-mood-calm-682.mp3",
+   "user_mk-mood-chill-256.mp3",
+   "user_mk-mood-calm-127.mp3",
+   "user_mk-mood-chill-16.mp3"
+  ],
   "moods/tech": [],
   "moods/tense": [
    "user_px-danger-music-620575.mp3",
@@ -2537,7 +2546,7 @@
   "news": "user_momotmusic-inspiring-reels-406484.mp3",
   "story": "user_px-house-flying-580004.mp3",
   "moods/inspire": "user_px-epic-motivation-618588.mp3",
-  "moods/calm": "user_mk-mood-chill-256.mp3",
+  "moods/calm": "user_mk-mood-calm-443.mp3",
   "moods/tech": "user_mk-house-623.mp3",
   "moods/tense": "user_mk-mood-tension-680.mp3",
   "moods/energy": "user_mk-mood-energetic-706.mp3"
@@ -3011,7 +3020,7 @@
  },
  "music_uses": {
   "delayed-flight.mp3": 1,
-  "user_momotmusic-inspiring-reels-406484.mp3": 162,
+  "user_momotmusic-inspiring-reels-406484.mp3": 163,
   "user_the-mountain-tech-corporate-593075.mp3": 17,
   "story_mixkit-electropop-870.mp3": 104,
   "user_the-mountain-finance-background-449885.mp3": 17,
@@ -3047,7 +3056,7 @@
   "user_mk-techno-162.mp3": 9,
   "user_mk-mood-tension-871.mp3": 6,
   "user_mk-mood-tension-676.mp3": 6,
-  "user_mk-mood-calm-443.mp3": 5,
+  "user_mk-mood-calm-443.mp3": 6,
   "user_mk-mood-tension-188.mp3": 6,
   "user_mk-mood-chill-25.mp3": 5,
   "user_px-dark-suspense-trailer-488322.mp3": 8,
@@ -3525,9 +3534,13 @@
   "C-12": {
    "media": "18113335607194127",
    "date": "2026-12-16"
+  },
+  "M-03": {
+   "media": "18206314741389540",
+   "date": "2026-12-18"
   }
  },
- "edu_carousel_last": "2026-12-16",
+ "edu_carousel_last": "2026-12-18",
  "challenge30": {
   "day": 30,
   "last": "2026-12-04"
@@ -3627,9 +3640,9 @@
   }
  },
  "daily_fact": {
-  "n": 42,
-  "last": "2026-12-17",
-  "fact": 14,
+  "n": 43,
+  "last": "2026-12-18",
+  "fact": 15,
   "term": 14,
   "num": 14
  },
