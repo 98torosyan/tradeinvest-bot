@@ -1,3 +1,30 @@
+**2026-12-18 12:39** `lesson` ✅ published
+- ℹ️ the 30-day challenge is finished
+- ↺ catch-up challenge: skipped
+- [market] src_stooq failed: could not convert string to float: 'e.encode(c+n))'
+- [market] SPX row dropped, sources: {'yahoo': 7196.6}
+- ✅ Market Story published
+- [market] src_stooq failed: could not convert string to float: 'e.encode(c+n))'
+- [market] SPX row dropped, sources: {'yahoo': 7196.6}
+- [market] p2p_bybit failed: HTTPSConnectionPool(host='api2.bybit.com', port=443): Read timed out. (read timeout=20)
+- [amd] usd [358.699259, 358.3885725] p2p [361.885]
+- ✅ AMD Story published (P2P sources: 1)
+- ↺ catch-up story: published
+- ✅ Quiz Story from H-057
+- ↺ catch-up quiz: published
+- [news] https://cointelegraph.com/rss: 30 items
+- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
+- [news] https://decrypt.co/feed: 35 items
+- [news] https://www.theblock.co/rss.xml: 20 items
+- [news] https://cryptoslate.com/feed/: 10 items
+- [news] https://cryptonews.com/news/feed/: 20 items
+- [news] https://bitcoinist.com/feed/: 8 items
+- [news] feed failed https://u.today/rss: 403 Client Error: Forbidden for url: https://u.today/rss
+- [news] 47 fresh items → 6 stories confirmed by ≥2 sources
+- [news] chosen story confirmed by 4: Cointelegraph, Decrypt, The Block, CryptoSlate
+- ✅ News published (4 sources: Cointelegraph, Decrypt, The Block): Block-ը կվճարի $964 մլն Cash App-ի խախտումների համար
+- ↺ catch-up news: published
+---
 **2026-12-17 21:39** `lesson` ✅ no-scripts
 - [news] https://cointelegraph.com/rss: 30 items
 - [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
@@ -459,10 +486,3 @@
 
 Վաղը նույն ժամերին՝ ավտոմատ 🤖
 - ↺ catch-up digest: sent
----
-**2026-12-12 19:09** `lesson` ✅ published
-- [analysis] BTC S zone=40832.87-41994.85 touches=1 other=51100.24
-- ✅ Analysis Reel BTC published
-- ✅ Story published
-- ℹ️ news: the last one is less than 2 h old
-- ↺ catch-up news: skipped
