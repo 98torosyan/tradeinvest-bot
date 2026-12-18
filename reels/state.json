@@ -1322,12 +1322,9 @@
   }
  },
  "palette": {
-  "news": 147
+  "news": 148
  },
  "posted_links": [
-  "https://cointelegraph.com/news/okx-nyse-parent-file-to-launch-tokenized-us-stock-platform?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "https://decrypt.co/380032/okx-and-nyse-owner-ice-plan-24-7-tokenized-stock-trading-under-sec-exemption",
-  "https://www.coindesk.com/business/2026/10/01/stripe-to-expand-stablecoin-cards-to-over-100-countries-by-the-end-of-the-year",
   "https://cointelegraph.com/news/paxos-3b-usdg-stablecoin-launches-arbitrum?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "https://cointelegraph.com/news/russia-first-crypto-platforms-register-new-law?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "https://decrypt.co/380347/tether-kazakhstan-central-bank-stablecoin-tokenized-assets",
@@ -1624,7 +1621,10 @@
   "https://www.theblock.co/news/markets/2026-12-18-four-dormant-bitcoin-addresses-move-nearly-92-million-in-btc-for-the-first-time-in-over-a-decade-456093",
   "https://www.theblock.co/newsletters/the-daily/2026-12-18-jpmorgan-quantum-bitcoin-traders-extremely-bearish-justin-drake-warns-more-serious-cryptographic-attack-crypto-news-456033",
   "https://www.theblock.co/news/ecosystems/2026-12-17-bitcoin-developers-revise-post-quantum-upgrade-proposal-456053",
-  "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018"
+  "https://www.theblock.co/news/markets/2026-12-17-jpmorgan-says-bitcoin-positioning-turns-extremely-bearish-amid-quantum-fears-456018",
+  "https://decrypt.co/385371/north-korean-hackers-posed-as-crypto-firm-cita-lab-to-target-devops-staff-fbi",
+  "https://www.theblock.co/news/regulation/2026-12-18-fbi-tradertraitor-fake-company-north-korean-thefts-456080",
+  "https://cryptoslate.com/zcash-activates-an-opt-in-quantum-defense-for-its-8-billion-public-pool/"
  ],
  "used_broll": [
   17238361,
@@ -1732,10 +1732,6 @@
  "last_track": "story_mixkit-electropop-870.mp3",
  "last_cta": "save",
  "news_media": [
-  {
-   "media": "17947077126358809",
-   "date": "2026-11-03"
-  },
   {
    "media": "17912660286303993",
    "date": "2026-11-04"
@@ -2080,6 +2076,12 @@
    "media": "17939639898421680",
    "date": "2026-12-18",
    "at": "2026-12-18T17:39:25.608412+04:00",
+   "sources": 3
+  },
+  {
+   "media": "17936559741162220",
+   "date": "2026-12-18",
+   "at": "2026-12-18T21:39:36.007716+04:00",
    "sources": 3
   }
  ],
@@ -3028,7 +3030,7 @@
  },
  "music_uses": {
   "delayed-flight.mp3": 1,
-  "user_momotmusic-inspiring-reels-406484.mp3": 163,
+  "user_momotmusic-inspiring-reels-406484.mp3": 164,
   "user_the-mountain-tech-corporate-593075.mp3": 17,
   "story_mixkit-electropop-870.mp3": 104,
   "user_the-mountain-finance-background-449885.mp3": 17,
@@ -3659,7 +3661,7 @@
   "term": 14,
   "num": 14
  },
- "digest_last": "2026-12-17",
+ "digest_last": "2026-12-18",
  "digest_followers": 57,
  "alerts": {
   "BTC": 1796835984.80348,

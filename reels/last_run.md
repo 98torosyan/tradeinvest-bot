@@ -1,3 +1,35 @@
+**2026-12-18 21:39** `lesson` ✅ no-scripts
+- [news] https://cointelegraph.com/rss: 30 items
+- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
+- [news] https://decrypt.co/feed: 36 items
+- [news] https://www.theblock.co/rss.xml: 20 items
+- [news] https://cryptoslate.com/feed/: 10 items
+- [news] https://cryptonews.com/news/feed/: 20 items
+- [news] https://bitcoinist.com/feed/: 8 items
+- [news] feed failed https://u.today/rss: 403 Client Error: Forbidden for url: https://u.today/rss
+- [news] 36 fresh items → 3 stories confirmed by ≥2 sources
+- [news] chosen story confirmed by 3: Decrypt, The Block, CryptoSlate
+- ✅ News published (3 sources: Decrypt, The Block, CryptoSlate): FBI-ն զգուշացնում է կրիպտո ոլորտի դեմ նոր հաքերային գրոհների մասին
+- ↺ catch-up news: published
+- ↺ catch-up giveaway: waiting
+- 🌙 Օրվա ամփոփում · 2026-12-18
+
+✅ Հրապարակվեց՝ 9
+• 12:39 Quiz Story
+• 12:39 Reel-ը Story-ում
+• 12:39 Լուր (Story)
+• 12:39 Շուկայի Story
+• 17:39 Լուր (Story)
+• 17:39 Կարուսել
+• 17:39 Փաստ / տերմին Story
+• 19:09 Reel-ը Story-ում
+• 19:09 Վերլուծություն (Reel)
+
+👥 Հետևորդներ՝ 57 (+0 օրում)
+
+Վաղը նույն ժամերին՝ ավտոմատ 🤖
+- ↺ catch-up digest: sent
+---
 **2026-12-18 19:09** `lesson` ✅ published
 - [analysis] NDX S zone=24910.48-25297.53 touches=2 other=27747.08
 - ✅ Analysis Reel NDX published
@@ -435,23 +467,3 @@
 
 Վաղը նույն ժամերին՝ ավտոմատ 🤖
 - ↺ catch-up digest: sent
----
-**2026-12-13 17:39** `analysis` ✅ moved
-- ℹ️ the analysis Reel moved to 19:07
-- ✅ Poster P-21 published
-- ↺ catch-up poster: published
-- ✅ Daily term Story
-- ↺ catch-up fact: published
-- [news] https://cointelegraph.com/rss: 30 items
-- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
-- [news] https://decrypt.co/feed: 37 items
-- [news] https://www.theblock.co/rss.xml: 20 items
-- [news] https://cryptoslate.com/feed/: 10 items
-- [news] https://cryptonews.com/news/feed/: 20 items
-- [news] https://bitcoinist.com/feed/: 8 items
-- [news] https://u.today/rss: 92 items
-- [news] 27 fresh items → 0 stories confirmed by ≥2 sources
-- ℹ️ Լուր չհրապարակվեց՝ հարմար նոր լուր չգտնվեց
-- ↺ catch-up news: skipped
-- ↺ catch-up giveaway: waiting
-- ↺ catch-up research: not-today
