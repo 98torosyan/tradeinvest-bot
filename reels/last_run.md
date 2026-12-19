@@ -1,3 +1,10 @@
+**2026-12-19 19:09** `lesson` ✅ published
+- [analysis] BTC S zone=42507.00-43022.59 touches=1 other=47478.00
+- ✅ Analysis Reel BTC published
+- ✅ Story published
+- ℹ️ news: the last one is less than 2 h old
+- ↺ catch-up news: skipped
+---
 **2026-12-19 17:39** `analysis` ✅ moved
 - ℹ️ the analysis Reel moved to 19:07
 - ✅ Poster P-24 published
@@ -442,24 +449,3 @@
 - ✅ Story published
 - ℹ️ news: the last one is less than 2 h old
 - ↺ catch-up news: skipped
----
-**2026-12-14 17:39** `analysis` ✅ moved
-- ℹ️ the analysis Reel moved to 19:07
-- ✅ Carousel C-11 published (10 slides)
-- ↺ catch-up carousel: published
-- ✅ Daily num Story
-- ↺ catch-up fact: published
-- [news] https://cointelegraph.com/rss: 30 items
-- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
-- [news] https://decrypt.co/feed: 37 items
-- [news] https://www.theblock.co/rss.xml: 20 items
-- [news] https://cryptoslate.com/feed/: 10 items
-- [news] https://cryptonews.com/news/feed/: 20 items
-- [news] https://bitcoinist.com/feed/: 8 items
-- [news] https://u.today/rss: 94 items
-- [news] 46 fresh items → 6 stories confirmed by ≥2 sources
-- [news] chosen story confirmed by 3: Cointelegraph, Decrypt, Bitcoinist
-- ✅ News published (3 sources: Cointelegraph, Decrypt, Bitcoinist): Bitcoin ETF-ները դուրս եկան արտահոսքից
-- ↺ catch-up news: published
-- ↺ catch-up giveaway: waiting
-- ↺ catch-up research: no-APIFY_TOKEN
