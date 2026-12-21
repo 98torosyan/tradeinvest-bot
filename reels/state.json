@@ -1340,11 +1340,9 @@
   }
  },
  "palette": {
-  "news": 153
+  "news": 154
  },
  "posted_links": [
-  "https://www.coindesk.com/business/2026/10/05/1-2-billion-apac-consumers-could-adopt-stablecoins-by-2031-according-to-visa",
-  "https://cointelegraph.com/news/french-lawmakers-back-reporting-rule-for-crypto-wallets-over-112k?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "https://cointelegraph.com/news/australia-asic-crypto-settled-cfd-protections?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "https://cointelegraph.com/news/standard-chartered-rlusd-custody-lmax-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "https://decrypt.co/380776/standard-chartered-hold-ripple-rlusd-stablecoin-dubai",
@@ -1642,7 +1640,9 @@
   "https://u.today/bitcoin-btc-eyes-quantum-security-upgrade-with-hashstone-proposal",
   "https://u.today/tyler-winklevoss-celebrates-major-zcash-milestone-amid-bitcoin-quantum-fears",
   "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264",
-  "https://u.today/price-analysis/hyperliquid-hype-ethereum-eth-and-xrp-price-analysis-for-december-21-unexpected-turn-of-the-market"
+  "https://u.today/price-analysis/hyperliquid-hype-ethereum-eth-and-xrp-price-analysis-for-december-21-unexpected-turn-of-the-market",
+  "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255"
  ],
  "used_broll": [
   17238361,
@@ -1750,12 +1750,6 @@
  "last_track": "story_mixkit-electropop-870.mp3",
  "last_cta": "save",
  "news_media": [
-  {
-   "media": "18138134584783226",
-   "date": "2026-11-27",
-   "at": "2026-11-27T17:39:25.390833+04:00",
-   "sources": 2
-  },
   {
    "media": "18118911092093245",
    "date": "2026-11-27",
@@ -2108,6 +2102,12 @@
    "media": "18444861688148943",
    "date": "2026-12-21",
    "at": "2026-12-21T12:39:21.256224+04:00",
+   "sources": 2
+  },
+  {
+   "media": "18143682835648992",
+   "date": "2026-12-21",
+   "at": "2026-12-21T21:39:35.089094+04:00",
    "sources": 2
   }
  ],
@@ -3037,7 +3037,7 @@
  },
  "music_uses": {
   "delayed-flight.mp3": 1,
-  "user_momotmusic-inspiring-reels-406484.mp3": 169,
+  "user_momotmusic-inspiring-reels-406484.mp3": 170,
   "user_the-mountain-tech-corporate-593075.mp3": 17,
   "story_mixkit-electropop-870.mp3": 104,
   "user_the-mountain-finance-background-449885.mp3": 17,
@@ -3691,8 +3691,8 @@
   "term": 15,
   "num": 15
  },
- "digest_last": "2026-12-20",
- "digest_followers": 56,
+ "digest_last": "2026-12-21",
+ "digest_followers": 57,
  "alerts": {
   "BTC": 1796835984.80348,
   "ETH": 1796835984.80348
