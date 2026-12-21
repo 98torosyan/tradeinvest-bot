@@ -1,3 +1,9 @@
+**2026-12-21 19:09** `lesson` ✅ published
+- [analysis] GOLD S zone=3425.20-3478.62 touches=1 other=3881.20
+- ✅ Analysis Reel GOLD published
+- ✅ Story published
+- ⚠️ catch-up news failed: Gemini failed: gemini-flash-latest: HTTP 503 | gemini-flash-lite-latest: HTTP 503 | gemini-flash-lite-latest: HTTP 503 | gemini-flash-lite-latest: HTTP 503
+---
 **2026-12-21 17:39** `analysis` ✅ moved
 - ℹ️ the analysis Reel moved to 19:07
 - 📚 Կարուսելների սցենարները վերջացան։ Ժամանակն է գրել նորերը։
@@ -446,24 +452,3 @@
 - ✅ Story published
 - ℹ️ news: the last one is less than 2 h old
 - ↺ catch-up news: skipped
----
-**2026-12-16 17:39** `analysis` ✅ moved
-- ℹ️ the analysis Reel moved to 19:07
-- ✅ Carousel C-12 published (8 slides)
-- ↺ catch-up carousel: published
-- ✅ Daily term Story
-- ↺ catch-up fact: published
-- [news] https://cointelegraph.com/rss: 30 items
-- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
-- [news] https://decrypt.co/feed: 37 items
-- [news] https://www.theblock.co/rss.xml: 20 items
-- [news] https://cryptoslate.com/feed/: 10 items
-- [news] https://cryptonews.com/news/feed/: 20 items
-- [news] https://bitcoinist.com/feed/: 8 items
-- [news] feed failed https://u.today/rss: 403 Client Error: Forbidden for url: https://u.today/rss
-- [news] 41 fresh items → 3 stories confirmed by ≥2 sources
-- [news] chosen story confirmed by 3: Decrypt, The Block, Bitcoinist
-- ✅ News published (3 sources: Decrypt, The Block, Bitcoinist): Coinbase-ը Base-ում թողարկում է ETF-ների թոքեններ
-- ↺ catch-up news: published
-- ↺ catch-up giveaway: waiting
-- ↺ catch-up research: not-today
