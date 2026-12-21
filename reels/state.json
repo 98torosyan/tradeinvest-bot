@@ -1331,14 +1331,18 @@
    "date": "2026-12-20",
    "hour": 12,
    "topic": "divergence"
+  },
+  "CL-2026-12-21": {
+   "media": "17899035912618272",
+   "date": "2026-12-21",
+   "hour": 12,
+   "topic": "inside"
   }
  },
  "palette": {
-  "news": 152
+  "news": 153
  },
  "posted_links": [
-  "https://www.coindesk.com/tech/2026/10/10/xrp-ledger-patched-decade-old-bug-that-could-create-billions-of-dollars-in-xrp-from-nothing",
-  "https://cointelegraph.com/news/ledger-confirms-unauthorized-hardware-implant-losses-may-exceed-86m?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "https://www.coindesk.com/business/2026/10/05/1-2-billion-apac-consumers-could-adopt-stablecoins-by-2031-according-to-visa",
   "https://cointelegraph.com/news/french-lawmakers-back-reporting-rule-for-crypto-wallets-over-112k?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "https://cointelegraph.com/news/australia-asic-crypto-settled-cfd-protections?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1636,7 +1640,9 @@
   "https://cryptoslate.com/blackrocks-bitcoin-etf-drew-19-million-the-other-11-had-6-million-in-net-outflows/",
   "https://bitcoinist.com/bitcoin-exchange-outflows-63288-btc/",
   "https://u.today/bitcoin-btc-eyes-quantum-security-upgrade-with-hashstone-proposal",
-  "https://u.today/tyler-winklevoss-celebrates-major-zcash-milestone-amid-bitcoin-quantum-fears"
+  "https://u.today/tyler-winklevoss-celebrates-major-zcash-milestone-amid-bitcoin-quantum-fears",
+  "https://www.theblock.co/news/markets/2026-12-21-ethereum-og-moves-152-million-worth-eth-456264",
+  "https://u.today/price-analysis/hyperliquid-hype-ethereum-eth-and-xrp-price-analysis-for-december-21-unexpected-turn-of-the-market"
  ],
  "used_broll": [
   17238361,
@@ -1744,12 +1750,6 @@
  "last_track": "story_mixkit-electropop-870.mp3",
  "last_cta": "save",
  "news_media": [
-  {
-   "media": "18183110080439372",
-   "date": "2026-11-27",
-   "at": "2026-11-27T12:39:16.326470+04:00",
-   "sources": 2
-  },
   {
    "media": "18138134584783226",
    "date": "2026-11-27",
@@ -2103,9 +2103,15 @@
    "date": "2026-12-20",
    "at": "2026-12-20T19:09:32.763341+04:00",
    "sources": 3
+  },
+  {
+   "media": "18444861688148943",
+   "date": "2026-12-21",
+   "at": "2026-12-21T12:39:21.256224+04:00",
+   "sources": 2
   }
  ],
- "quiz_count": 59,
+ "quiz_count": 60,
  "clip_checks": {
   "35464509.mp4": true,
   "35464509.mp4:face": false,
@@ -2492,9 +2498,6 @@
   ],
   "news": [],
   "story": [
-   "user_mk-mood-calm-682.mp3",
-   "user_mk-mood-energetic-1068.mp3",
-   "user_px-dark-suspense-trailer-488322.mp3",
    "user_mk-mood-calm-443.mp3",
    "user_mk-mood-tension-676.mp3",
    "user_mk-mood-chill-494.mp3",
@@ -2542,7 +2545,6 @@
    "user_mk-house-623.mp3"
   ],
   "moods/tense": [
-   "user_mk-mood-tension-188.mp3",
    "user_mk-mood-tension-565.mp3",
    "user_px-trap-instrumental-560466.mp3",
    "user_mk-mood-tension-281.mp3",
@@ -2561,11 +2563,11 @@
  "music_last": {
   "lesson": "user_px-gym-phonk-620567.mp3",
   "news": "user_momotmusic-inspiring-reels-406484.mp3",
-  "story": "user_mk-mood-energetic-989.mp3",
+  "story": "user_px-dark-suspense-trailer-488322.mp3",
   "moods/inspire": "user_px-epic-motivation-618588.mp3",
   "moods/calm": "user_mk-mood-chill-494.mp3",
   "moods/tech": "user_mk-techno-133.mp3",
-  "moods/tense": "user_mk-mood-tension-671.mp3",
+  "moods/tense": "user_mk-mood-tension-188.mp3",
   "moods/energy": "user_mk-mood-energetic-1068.mp3"
  },
  "music_sections": {
@@ -3037,7 +3039,7 @@
  },
  "music_uses": {
   "delayed-flight.mp3": 1,
-  "user_momotmusic-inspiring-reels-406484.mp3": 168,
+  "user_momotmusic-inspiring-reels-406484.mp3": 169,
   "user_the-mountain-tech-corporate-593075.mp3": 17,
   "story_mixkit-electropop-870.mp3": 104,
   "user_the-mountain-finance-background-449885.mp3": 17,
@@ -3056,7 +3058,7 @@
   "user_mk-mood-uplifting-839.mp3": 6,
   "user_mk-mood-uplifting-32.mp3": 6,
   "user_mk-techno-134.mp3": 11,
-  "user_mk-mood-calm-682.mp3": 5,
+  "user_mk-mood-calm-682.mp3": 6,
   "user_mk-house-623.mp3": 9,
   "user_px-epic-motivation-618588.mp3": 8,
   "user_mk-mood-uplifting-1001.mp3": 6,
@@ -3074,9 +3076,9 @@
   "user_mk-mood-tension-871.mp3": 6,
   "user_mk-mood-tension-676.mp3": 6,
   "user_mk-mood-calm-443.mp3": 6,
-  "user_mk-mood-tension-188.mp3": 6,
+  "user_mk-mood-tension-188.mp3": 7,
   "user_mk-mood-chill-25.mp3": 5,
-  "user_px-dark-suspense-trailer-488322.mp3": 8,
+  "user_px-dark-suspense-trailer-488322.mp3": 9,
   "user_mk-mood-tension-565.mp3": 6,
   "user_mk-mood-calm-127.mp3": 5,
   "user_mk-mood-tension-281.mp3": 6,
@@ -3086,7 +3088,7 @@
   "user_px-urban-hiphop-beat-623450.mp3": 3,
   "user_px-phonk-reel-614877.mp3": 3,
   "user_px-adrenaline-sport-620584.mp3": 3,
-  "user_mk-mood-energetic-1068.mp3": 2,
+  "user_mk-mood-energetic-1068.mp3": 3,
   "user_mk-mood-energetic-989.mp3": 3,
   "user_mk-mood-energetic-1077.mp3": 2,
   "user_mk-mood-energetic-51.mp3": 2,
@@ -3275,7 +3277,7 @@
    "kw": true
   }
  },
- "shorts_last": "2026-12-20",
+ "shorts_last": "2026-12-21",
  "stories_pack_done": [
   "Story_1_Sksir_1.jpg",
   "Story_1_Sksir_2.jpg",
@@ -5099,7 +5101,7 @@
    "followers": 50
   }
  ],
- "chart_lesson_n": 10,
+ "chart_lesson_n": 11,
  "chart_lessons_used": [
   "sweep:BTC:1795435200",
   "bos:ETH:1795176000",
@@ -5124,11 +5126,12 @@
   "retest:BTC:1797336000",
   "squeeze:ETH:1797134400",
   "choch:SPX:1793367000",
-  "divergence:BTC:1797465600"
+  "divergence:BTC:1797465600",
+  "inside:ETH:1797307200"
  ],
- "story_last": "2026-12-20",
- "amd_last": "2026-12-20",
- "quiz_last": "2026-12-20",
+ "story_last": "2026-12-21",
+ "amd_last": "2026-12-21",
+ "quiz_last": "2026-12-21",
  "giveaways": {
   "GA-1": {
    "media": "18137554336741595",

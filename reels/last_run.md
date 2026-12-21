@@ -1,3 +1,30 @@
+**2026-12-21 12:39** `lesson` ✅ published
+- ↺ catch-up challenge: skipped
+- [market] src_stooq failed: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=%5Espx&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(h
+- [market] SPX row dropped, sources: {'yahoo': 7301.33}
+- ✅ Market Story published
+- [market] src_stooq failed: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=%5Espx&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(h
+- [market] SPX row dropped, sources: {'yahoo': 7301.33}
+- [market] p2p_bybit failed: HTTPSConnectionPool(host='api2.bybit.com', port=443): Read timed out. (read timeout=20)
+- [amd] usd [358.307477, 358.21188341] p2p [360.505]
+- ✅ AMD Story published (P2P sources: 1)
+- ↺ catch-up story: published
+- ✅ Quiz Story from H-060
+- ↺ catch-up quiz: published
+- [news] https://cointelegraph.com/rss: 30 items
+- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
+- [news] https://decrypt.co/feed: 37 items
+- [news] https://www.theblock.co/rss.xml: 20 items
+- [news] https://cryptoslate.com/feed/: 10 items
+- [news] https://cryptonews.com/news/feed/: 20 items
+- [news] https://bitcoinist.com/feed/: 8 items
+- [news] https://u.today/rss: 95 items
+- [news] 28 fresh items → 2 stories confirmed by ≥2 sources
+- [news] attempt 1 invalid: ["numbers not found in the sources: ['6'] — remove them or copy them exactly"]
+- [news] chosen story confirmed by 2: The Block, U.Today
+- ✅ News published (2 sources: The Block, U.Today): Հին Ethereum դրամապանակից միլիոնների տեղաշարժ է եղել
+- ↺ catch-up news: published
+---
 **2026-12-20 21:39** `lesson` ✅ no-scripts
 - ✅ Weekly recap Reel published
 - ✅ Story published
@@ -457,26 +484,3 @@
 - [news] chosen story confirmed by 3: Cointelegraph, Decrypt, The Block
 - ✅ News published (3 sources: Cointelegraph, Decrypt, The Block): SEC-ը թույլատրել է թոքենիզացված ETF-ների թողարկումը
 - ↺ catch-up news: published
----
-**2026-12-15 21:39** `lesson` ✅ no-scripts
-- ⚠️ catch-up news failed: Gemini failed: gemini-flash-latest: HTTP 503 | gemini-flash-lite-latest: HTTP 503 | gemini-flash-lite-latest: HTTP 503 | gemini-flash-lite-latest: HTTP 503
-- ↺ catch-up giveaway: waiting
-- 🌙 Օրվա ամփոփում · 2026-12-15
-
-✅ Հրապարակվեց՝ 8
-• 12:39 Quiz Story
-• 12:39 Reel-ը Story-ում
-• 12:39 Շուկայի Story
-• 17:39 Լուր (Story)
-• 17:39 Պոստեր
-• 17:39 Փաստ / տերմին Story
-• 19:09 Reel-ը Story-ում
-• 19:09 Վերլուծություն (Reel)
-
-❌ Սխալներ՝ 1
-• 12:39 Լուրը չհրապարակվեց՝ ուղղագրական ստուգումը չանցավ. բիթի, համահիմնադիր, համահիմնադ
-
-👥 Հետևորդներ՝ 53 (+1 օրում)
-
-Վաղը նույն ժամերին՝ ավտոմատ 🤖
-- ↺ catch-up digest: sent
