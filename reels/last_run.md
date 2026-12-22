@@ -1,3 +1,10 @@
+**2026-12-22 19:10** `lesson` ✅ published
+- [analysis] BTC S zone=42507.00-42881.29 touches=1 other=47478.00
+- ✅ Analysis Reel BTC published
+- ✅ Story published
+- ℹ️ news: the last one is less than 2 h old
+- ↺ catch-up news: skipped
+---
 **2026-12-22 17:39** `analysis` ✅ moved
 - ℹ️ the analysis Reel moved to 19:07
 - ✅ Poster P-26 published
@@ -446,25 +453,3 @@
 - [news] chosen story confirmed by 3: Cointelegraph, The Block, Cryptonews
 - ✅ News published (3 sources: Cointelegraph, The Block, Cryptonews): SEC-ը հստակեցրել է DeFi վարկավորման կանոնները
 - ↺ catch-up news: published
----
-**2026-12-17 17:39** `analysis` ✅ moved
-- ℹ️ the analysis Reel moved to 19:07
-- ✅ Poster P-23 published
-- ↺ catch-up poster: published
-- ✅ Daily num Story
-- ↺ catch-up fact: published
-- [news] https://cointelegraph.com/rss: 30 items
-- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
-- [news] https://decrypt.co/feed: 36 items
-- [news] https://www.theblock.co/rss.xml: 20 items
-- [news] https://cryptoslate.com/feed/: 10 items
-- [news] https://cryptonews.com/news/feed/: 20 items
-- [news] https://bitcoinist.com/feed/: 8 items
-- [news] feed failed https://u.today/rss: 403 Client Error: Forbidden for url: https://u.today/rss
-- [news] 38 fresh items → 4 stories confirmed by ≥2 sources
-- [news] chosen story confirmed by 3: Cointelegraph, The Block, Cryptonews
-- ⚠️ Լուրը չհրապարակվեց՝ ուղղագրական ստուգումը չանցավ. գործունեություններ, հստակեցումը, պուլեր
-Եթե բառերը ճիշտ են, գրիր՝ /allow գործունեություններ հստակեցումը պուլեր
-- ↺ catch-up news: qa-fail
-- ↺ catch-up giveaway: waiting
-- ↺ catch-up research: not-today
