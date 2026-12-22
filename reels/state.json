@@ -1346,11 +1346,9 @@
   }
  },
  "palette": {
-  "news": 156
+  "news": 157
  },
  "posted_links": [
-  "https://www.coindesk.com/business/2026/10/14/standard-chartered-unlocks-direct-bitcoin-and-ether-trading-for-affluent-uae-clients",
-  "https://www.coindesk.com/business/2026/10/14/kraken-parent-payward-to-become-first-crypto-firm-to-buy-a-eu-bank-as-it-expands-into-deposits-lending",
   "https://cointelegraph.com/news/eba-circle-usdc-stablecoin-significant-token-mica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "https://decrypt.co/380981/sberbank-russia-bank-trade-crypto-bitcoin",
   "https://cointelegraph.com/news/mastercard-bvnk-global-money-platform-stablecoins?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1648,7 +1646,9 @@
   "https://u.today/doj-shuts-down-48-websites-linked-to-crypto-ponzi-scheme",
   "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
-  "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490"
+  "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490",
+  "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://cryptoslate.com/bitcoin-etfs-are-losing-billions-in-a-reversal-even-the-dot-com-crash-failed-to-produce/"
  ],
  "used_broll": [
   17238361,
@@ -1756,12 +1756,6 @@
  "last_track": "story_mixkit-electropop-870.mp3",
  "last_cta": "save",
  "news_media": [
-  {
-   "media": "17867505570693063",
-   "date": "2026-11-28",
-   "at": "2026-11-28T17:39:33.772715+04:00",
-   "sources": 2
-  },
   {
    "media": "17935302777422474",
    "date": "2026-11-28",
@@ -2115,6 +2109,12 @@
    "date": "2026-12-22",
    "at": "2026-12-22T17:39:56.988662+04:00",
    "sources": 3
+  },
+  {
+   "media": "18050357840839551",
+   "date": "2026-12-22",
+   "at": "2026-12-22T21:45:32.071381+04:00",
+   "sources": 2
   }
  ],
  "quiz_count": 61,
@@ -3037,7 +3037,7 @@
  },
  "music_uses": {
   "delayed-flight.mp3": 1,
-  "user_momotmusic-inspiring-reels-406484.mp3": 172,
+  "user_momotmusic-inspiring-reels-406484.mp3": 173,
   "user_the-mountain-tech-corporate-593075.mp3": 17,
   "story_mixkit-electropop-870.mp3": 104,
   "user_the-mountain-finance-background-449885.mp3": 17,
@@ -3700,8 +3700,8 @@
   "term": 16,
   "num": 15
  },
- "digest_last": "2026-12-21",
- "digest_followers": 57,
+ "digest_last": "2026-12-22",
+ "digest_followers": 58,
  "alerts": {
   "BTC": 1796835984.80348,
   "ETH": 1796835984.80348
