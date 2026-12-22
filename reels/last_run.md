@@ -1,3 +1,24 @@
+**2026-12-22 17:39** `analysis` ✅ moved
+- ℹ️ the analysis Reel moved to 19:07
+- ✅ Poster P-26 published
+- ↺ catch-up poster: published
+- ✅ Daily term Story
+- ↺ catch-up fact: published
+- [news] https://cointelegraph.com/rss: 30 items
+- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
+- [news] https://decrypt.co/feed: 35 items
+- [news] https://www.theblock.co/rss.xml: 19 items
+- [news] https://cryptoslate.com/feed/: 10 items
+- [news] https://cryptonews.com/news/feed/: 20 items
+- [news] https://bitcoinist.com/feed/: 8 items
+- [news] https://u.today/rss: 95 items
+- [news] 53 fresh items → 6 stories confirmed by ≥2 sources
+- [news] chosen story confirmed by 3: Cointelegraph, Decrypt, The Block
+- ✅ News published (3 sources: Cointelegraph, Decrypt, The Block): Դատարանը Galaxy Digital-ին պարտադրել է $100 մլն վճարել BitGo-ին
+- ↺ catch-up news: published
+- ↺ catch-up giveaway: waiting
+- ↺ catch-up research: not-today
+---
 **2026-12-22 12:39** `lesson` ✅ published
 - ℹ️ the 30-day challenge is finished
 - ↺ catch-up challenge: skipped
@@ -447,30 +468,3 @@
 - ↺ catch-up news: qa-fail
 - ↺ catch-up giveaway: waiting
 - ↺ catch-up research: not-today
----
-**2026-12-17 12:39** `lesson` ✅ published
-- ℹ️ the 30-day challenge is finished
-- ↺ catch-up challenge: skipped
-- [market] src_stooq failed: could not convert string to float: 'e.encode(c+n))'
-- [market] SPX row dropped, sources: {'yahoo': 6974.08}
-- ✅ Market Story published
-- [market] src_stooq failed: could not convert string to float: 'e.encode(c+n))'
-- [market] SPX row dropped, sources: {'yahoo': 6974.08}
-- [market] p2p_bybit failed: HTTPSConnectionPool(host='api2.bybit.com', port=443): Read timed out. (read timeout=20)
-- [amd] usd [359.274493, 359.20392647] p2p [362.975]
-- ✅ AMD Story published (P2P sources: 1)
-- ↺ catch-up story: published
-- ✅ Quiz Story from H-056
-- ↺ catch-up quiz: published
-- [news] https://cointelegraph.com/rss: 30 items
-- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
-- [news] https://decrypt.co/feed: 37 items
-- [news] https://www.theblock.co/rss.xml: 20 items
-- [news] https://cryptoslate.com/feed/: 10 items
-- [news] https://cryptonews.com/news/feed/: 20 items
-- [news] https://bitcoinist.com/feed/: 8 items
-- [news] feed failed https://u.today/rss: 403 Client Error: Forbidden for url: https://u.today/rss
-- [news] 43 fresh items → 5 stories confirmed by ≥2 sources
-- [news] chosen story confirmed by 4: Cointelegraph, The Block, Cryptonews, Bitcoinist
-- ✅ News published (4 sources: Cointelegraph, The Block, Cryptonews): Robinhood-ը դիմել է բանկային լիցենզիայի համար
-- ↺ catch-up news: published

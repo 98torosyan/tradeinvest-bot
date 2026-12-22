@@ -1346,12 +1346,9 @@
   }
  },
  "palette": {
-  "news": 155
+  "news": 156
  },
  "posted_links": [
-  "https://decrypt.co/380776/standard-chartered-hold-ripple-rlusd-stablecoin-dubai",
-  "https://cointelegraph.com/news/sberbank-russia-crypto-trading-approval?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "https://decrypt.co/380870/binance-shutting-down-bitcoin-mining-pool",
   "https://www.coindesk.com/business/2026/10/14/standard-chartered-unlocks-direct-bitcoin-and-ether-trading-for-affluent-uae-clients",
   "https://www.coindesk.com/business/2026/10/14/kraken-parent-payward-to-become-first-crypto-firm-to-buy-a-eu-bank-as-it-expands-into-deposits-lending",
   "https://cointelegraph.com/news/eba-circle-usdc-stablecoin-significant-token-mica?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1648,7 +1645,10 @@
   "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "https://www.theblock.co/news/business/2026-12-21-kakao-pay-coinbase-won-stablecoin-456255",
   "https://www.theblock.co/news/regulation/2026-12-21-doj-shuts-down-48-websites-allegedly-tied-to-crypto-ponzi-style-scheme-456459",
-  "https://u.today/doj-shuts-down-48-websites-linked-to-crypto-ponzi-scheme"
+  "https://u.today/doj-shuts-down-48-websites-linked-to-crypto-ponzi-scheme",
+  "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://decrypt.co/385602/galaxy-must-pay-bitgo-100m-for-scrapping-1-2b-crypto-merger-judge-rules",
+  "https://www.theblock.co/news/regulation/2026-12-22-bitgo-court-orders-galaxy-pay-100-million-456490"
  ],
  "used_broll": [
   17238361,
@@ -1756,12 +1756,6 @@
  "last_track": "story_mixkit-electropop-870.mp3",
  "last_cta": "save",
  "news_media": [
-  {
-   "media": "18133639876858274",
-   "date": "2026-11-28",
-   "at": "2026-11-28T12:39:18.707479+04:00",
-   "sources": 2
-  },
   {
    "media": "17867505570693063",
    "date": "2026-11-28",
@@ -2115,6 +2109,12 @@
    "date": "2026-12-22",
    "at": "2026-12-22T12:39:21.836217+04:00",
    "sources": 2
+  },
+  {
+   "media": "18032878871699671",
+   "date": "2026-12-22",
+   "at": "2026-12-22T17:39:56.988662+04:00",
+   "sources": 3
   }
  ],
  "quiz_count": 61,
@@ -2535,7 +2535,6 @@
    "user_mk-mood-uplifting-963.mp3"
   ],
   "moods/calm": [
-   "user_mk-mood-calm-682.mp3",
    "user_mk-mood-chill-256.mp3",
    "user_mk-mood-calm-127.mp3",
    "user_mk-mood-chill-16.mp3"
@@ -2565,7 +2564,7 @@
   "news": "user_momotmusic-inspiring-reels-406484.mp3",
   "story": "user_mk-mood-chill-494.mp3",
   "moods/inspire": "user_px-epic-motivation-618588.mp3",
-  "moods/calm": "user_mk-mood-chill-25.mp3",
+  "moods/calm": "user_mk-mood-calm-682.mp3",
   "moods/tech": "user_mk-techno-162.mp3",
   "moods/tense": "user_mk-mood-tension-565.mp3",
   "moods/energy": "user_mk-mood-energetic-1068.mp3"
@@ -3039,7 +3038,7 @@
  },
  "music_uses": {
   "delayed-flight.mp3": 1,
-  "user_momotmusic-inspiring-reels-406484.mp3": 171,
+  "user_momotmusic-inspiring-reels-406484.mp3": 172,
   "user_the-mountain-tech-corporate-593075.mp3": 17,
   "story_mixkit-electropop-870.mp3": 104,
   "user_the-mountain-finance-background-449885.mp3": 17,
@@ -3058,7 +3057,7 @@
   "user_mk-mood-uplifting-839.mp3": 6,
   "user_mk-mood-uplifting-32.mp3": 6,
   "user_mk-techno-134.mp3": 11,
-  "user_mk-mood-calm-682.mp3": 6,
+  "user_mk-mood-calm-682.mp3": 7,
   "user_mk-house-623.mp3": 9,
   "user_px-epic-motivation-618588.mp3": 8,
   "user_mk-mood-uplifting-1001.mp3": 6,
@@ -3684,13 +3683,17 @@
   "P-25": {
    "media": "18114069305262993",
    "date": "2026-12-20"
+  },
+  "P-26": {
+   "media": "18148261393613412",
+   "date": "2026-12-22"
   }
  },
  "daily_fact": {
-  "n": 46,
-  "last": "2026-12-21",
+  "n": 47,
+  "last": "2026-12-22",
   "fact": 16,
-  "term": 15,
+  "term": 16,
   "num": 15
  },
  "digest_last": "2026-12-21",
