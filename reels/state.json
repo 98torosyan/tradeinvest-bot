@@ -2542,9 +2542,7 @@
    "user_mk-mood-calm-127.mp3",
    "user_mk-mood-chill-16.mp3"
   ],
-  "moods/tech": [
-   "user_mk-house-623.mp3"
-  ],
+  "moods/tech": [],
   "moods/tense": [
    "user_mk-mood-tension-281.mp3",
    "user_mk-mood-tension-676.mp3",
@@ -2565,7 +2563,7 @@
   "story": "user_mk-mood-uplifting-32.mp3",
   "moods/inspire": "user_px-epic-motivation-618588.mp3",
   "moods/calm": "user_mk-mood-calm-682.mp3",
-  "moods/tech": "user_mk-techno-160.mp3",
+  "moods/tech": "user_mk-house-623.mp3",
   "moods/tense": "user_px-trap-instrumental-560466.mp3",
   "moods/energy": "user_mk-mood-energetic-1068.mp3"
  },
@@ -3058,7 +3056,7 @@
   "user_mk-mood-uplifting-32.mp3": 7,
   "user_mk-techno-134.mp3": 11,
   "user_mk-mood-calm-682.mp3": 7,
-  "user_mk-house-623.mp3": 9,
+  "user_mk-house-623.mp3": 10,
   "user_px-epic-motivation-618588.mp3": 8,
   "user_mk-mood-uplifting-1001.mp3": 6,
   "user_mk-techno-160.mp3": 11,
@@ -3292,7 +3290,7 @@
   "Story_4_Quiz_3.jpg",
   "Story_4_Quiz_4.jpg"
  ],
- "analysis_last": "2026-12-22",
+ "analysis_last": "2026-12-23",
  "analysis_media": [
   {
    "media": "17981228451129133",
@@ -3503,6 +3501,11 @@
    "media": "17909992911674029",
    "asset": "BTC",
    "date": "2026-12-22"
+  },
+  {
+   "media": "17970580844984272",
+   "asset": "GOLD",
+   "date": "2026-12-23"
   }
  ],
  "edu_carousels_done": {
