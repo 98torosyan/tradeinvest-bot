@@ -1,3 +1,30 @@
+**2026-12-23 12:40** `lesson` ✅ published
+- ℹ️ the 30-day challenge is finished
+- ↺ catch-up challenge: skipped
+- [market] src_stooq failed: could not convert string to float: 'e.encode(c+n))'
+- [market] SPX row dropped, sources: {'yahoo': 7318.07}
+- ✅ Market Story published
+- [market] src_stooq failed: could not convert string to float: 'e.encode(c+n))'
+- [market] SPX row dropped, sources: {'yahoo': 7318.07}
+- [market] p2p_bybit failed: HTTPSConnectionPool(host='api2.bybit.com', port=443): Read timed out. (read timeout=20)
+- [amd] usd [357.53336, 357.595884] p2p [359.95]
+- ✅ AMD Story published (P2P sources: 1)
+- ↺ catch-up story: published
+- ✅ Quiz Story from H-062
+- ↺ catch-up quiz: published
+- [news] https://cointelegraph.com/rss: 30 items
+- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
+- [news] https://decrypt.co/feed: 35 items
+- [news] https://www.theblock.co/rss.xml: 19 items
+- [news] https://cryptoslate.com/feed/: 10 items
+- [news] https://cryptonews.com/news/feed/: 20 items
+- [news] https://bitcoinist.com/feed/: 8 items
+- [news] https://u.today/rss: 96 items
+- [news] 45 fresh items → 4 stories confirmed by ≥2 sources
+- [news] chosen story confirmed by 2: Cointelegraph, The Block
+- ✅ News published (2 sources: Cointelegraph, The Block): ԱՄՆ օրենսդիրները զգուշացնում են կվանտային սպառնալիքների մասին
+- ↺ catch-up news: published
+---
 **2026-12-22 21:45** `lesson` ✅ no-scripts
 - [news] https://cointelegraph.com/rss: 30 items
 - [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
@@ -433,38 +460,3 @@
 - [news] chosen story confirmed by 4: Cointelegraph, Decrypt, The Block, CryptoSlate
 - ✅ News published (4 sources: Cointelegraph, Decrypt, The Block): Block-ը կվճարի $964 մլն Cash App-ի խախտումների համար
 - ↺ catch-up news: published
----
-**2026-12-17 21:39** `lesson` ✅ no-scripts
-- [news] https://cointelegraph.com/rss: 30 items
-- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
-- [news] https://decrypt.co/feed: 36 items
-- [news] https://www.theblock.co/rss.xml: 20 items
-- [news] https://cryptoslate.com/feed/: 10 items
-- [news] https://cryptonews.com/news/feed/: 20 items
-- [news] https://bitcoinist.com/feed/: 8 items
-- [news] feed failed https://u.today/rss: 403 Client Error: Forbidden for url: https://u.today/rss
-- [news] 44 fresh items → 6 stories confirmed by ≥2 sources
-- [news] chosen story confirmed by 2: Cointelegraph, The Block
-- ✅ News published (2 sources: Cointelegraph, The Block): ԵՄ-ն ընդլայնել է պատժամիջոցները կրիպտոընկերությունների նկատմամբ
-- ↺ catch-up news: published
-- ↺ catch-up giveaway: waiting
-- 🌙 Օրվա ամփոփում · 2026-12-17
-
-✅ Հրապարակվեց՝ 9
-• 12:39 Quiz Story
-• 12:39 Reel-ը Story-ում
-• 12:39 Լուր (Story)
-• 12:39 Շուկայի Story
-• 17:39 Պոստեր
-• 17:39 Փաստ / տերմին Story
-• 19:09 Reel-ը Story-ում
-• 19:09 Լուր (Story)
-• 19:09 Վերլուծություն (Reel)
-
-❌ Սխալներ՝ 1
-• 17:39 Լուրը չհրապարակվեց՝ ուղղագրական ստուգումը չանցավ. գործունեություններ, հստակեցում
-
-👥 Հետևորդներ՝ 57 (+3 օրում)
-
-Վաղը նույն ժամերին՝ ավտոմատ 🤖
-- ↺ catch-up digest: sent
