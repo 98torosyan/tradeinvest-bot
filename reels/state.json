@@ -1358,11 +1358,9 @@
   }
  },
  "palette": {
-  "news": 161
+  "news": 162
  },
  "posted_links": [
-  "https://decrypt.co/381246/bitcoin-etfs-shed-nearly-1-billion-two-weeks-uptober-red",
-  "https://cointelegraph.com/news/jpmorgan-jpm-coin-ethereum-institutional-clients?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "https://cointelegraph.com/news/visa-mesh-partner-crypto-spending-175m-merchant-locations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "https://cointelegraph.com/news/mt-gox-creditor-repayment-deadline-extended-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "https://cointelegraph.com/news/finma-approves-switzerlands-first-bitcoin-etf-retail?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1660,7 +1658,9 @@
   "https://u.today/ethereum-foundation-launches-ethbench-to-test-whether-ai-models-actually-understand-eth",
   "https://cointelegraph.com/markets/bitcoin-holds-gains-us-core-us-inflation-rises?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "https://cryptoslate.com/bitcoin-drops-nearly-570-in-an-hour-as-us-economic-data-delivers-mixed-signals/",
-  "https://cryptoslate.com/bitcoins-inflation-selloff-was-twice-as-severe-as-usual-despite-few-surprises-in-the-data/"
+  "https://cryptoslate.com/bitcoins-inflation-selloff-was-twice-as-severe-as-usual-despite-few-surprises-in-the-data/",
+  "https://www.theblock.co/news/regulation/2026-12-23-crypto-inflows-to-sanctioned-entities-fell-32-to-nearly-60-billion-in-2026-trm-labs-456655",
+  "https://cryptoslate.com/entities-blacklisted-in-2026-received-an-estimated-26-5-billion-in-crypto-after-sanctions-took-effect/"
  ],
  "used_broll": [
   17238361,
@@ -1768,12 +1768,6 @@
  "last_track": "story_mixkit-electropop-870.mp3",
  "last_cta": "save",
  "news_media": [
-  {
-   "media": "18029031776940084",
-   "date": "2026-11-30",
-   "at": "2026-11-30T21:39:32.531521+04:00",
-   "sources": 2
-  },
   {
    "media": "18117966443025523",
    "date": "2026-12-01",
@@ -2126,6 +2120,12 @@
    "media": "18040618616914002",
    "date": "2026-12-24",
    "at": "2026-12-24T12:39:27.290810+04:00",
+   "sources": 2
+  },
+  {
+   "media": "18096149669222758",
+   "date": "2026-12-24",
+   "at": "2026-12-24T17:39:29.712548+04:00",
    "sources": 2
   }
  ],
@@ -2541,7 +2541,6 @@
    "user_mk-mood-uplifting-963.mp3"
   ],
   "moods/calm": [
-   "user_mk-mood-chill-256.mp3",
    "user_mk-mood-calm-127.mp3",
    "user_mk-mood-chill-16.mp3"
   ],
@@ -2564,7 +2563,7 @@
   "news": "user_momotmusic-inspiring-reels-406484.mp3",
   "story": "user_mk-mood-uplifting-1001.mp3",
   "moods/inspire": "user_px-epic-motivation-618588.mp3",
-  "moods/calm": "user_mk-mood-calm-682.mp3",
+  "moods/calm": "user_mk-mood-chill-256.mp3",
   "moods/tech": "user_mk-house-623.mp3",
   "moods/tense": "user_mk-mood-tension-281.mp3",
   "moods/energy": "user_mk-mood-energetic-1068.mp3"
@@ -3038,7 +3037,7 @@
  },
  "music_uses": {
   "delayed-flight.mp3": 1,
-  "user_momotmusic-inspiring-reels-406484.mp3": 177,
+  "user_momotmusic-inspiring-reels-406484.mp3": 178,
   "user_the-mountain-tech-corporate-593075.mp3": 17,
   "story_mixkit-electropop-870.mp3": 104,
   "user_the-mountain-finance-background-449885.mp3": 17,
@@ -3070,7 +3069,7 @@
   "user_mk-mood-uplifting-684.mp3": 7,
   "user_mk-mood-uplifting-963.mp3": 6,
   "user_mk-house-371.mp3": 10,
-  "user_mk-mood-chill-256.mp3": 6,
+  "user_mk-mood-chill-256.mp3": 7,
   "user_mk-techno-162.mp3": 10,
   "user_mk-mood-tension-871.mp3": 6,
   "user_mk-mood-tension-676.mp3": 7,
@@ -3697,12 +3696,16 @@
   "P-26": {
    "media": "18148261393613412",
    "date": "2026-12-22"
+  },
+  "P-27": {
+   "media": "18138259819813810",
+   "date": "2026-12-24"
   }
  },
  "daily_fact": {
-  "n": 48,
-  "last": "2026-12-23",
-  "fact": 16,
+  "n": 49,
+  "last": "2026-12-24",
+  "fact": 17,
   "term": 16,
   "num": 16
  },
