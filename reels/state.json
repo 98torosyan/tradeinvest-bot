@@ -1364,11 +1364,9 @@
   }
  },
  "palette": {
-  "news": 164
+  "news": 165
  },
  "posted_links": [
-  "https://decrypt.co/381174/sofi-launches-tokenized-deposit-that-earns-4-4-and-moves-like-a-stablecoin",
-  "https://www.coindesk.com/policy/2026/10/22/irish-central-bank-fines-coinbase-ireland-usd3-6-million-over-fund-safeguarding-failures",
   "https://cointelegraph.com/news/ireland-central-bank-coinbase-oversight-safeguard-failure?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "https://www.coindesk.com/business/2026/10/23/hsbc-rolls-out-its-first-stablecoin-to-over-3-million-everyday-app-users",
   "https://www.coindesk.com/tech/2026/10/23/bitcoin-will-now-stop-hiding-bugs-an-ai-can-find-in-one-prompt",
@@ -1666,7 +1664,9 @@
   "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "https://cointelegraph.com/markets/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "https://cryptoslate.com/bitcoins-christmas-options-expiry-tops-9-billion-but-history-challenges-fears-of-a-volatility-spike/",
-  "https://u.today/fidelitys-timmer-admits-he-got-bitcoins-bear-market-wrong"
+  "https://u.today/fidelitys-timmer-admits-he-got-bitcoins-bear-market-wrong",
+  "https://cointelegraph.com/news/coinbase-christmas-day-exploit-user-funds-safe?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://u.today/80-million-leaves-coinbase-on-christmas-day-crypto-exchange-confirms-a-theft-via-bug"
  ],
  "used_broll": [
   17238361,
@@ -1774,12 +1774,6 @@
  "last_track": "story_mixkit-electropop-870.mp3",
  "last_cta": "save",
  "news_media": [
-  {
-   "media": "17970309528209655",
-   "date": "2026-12-01",
-   "at": "2026-12-01T21:56:07.443059+04:00",
-   "sources": 4
-  },
   {
    "media": "17918834184520166",
    "date": "2026-12-02",
@@ -2133,6 +2127,12 @@
    "date": "2026-12-25",
    "at": "2026-12-25T12:39:38.847564+04:00",
    "sources": 3
+  },
+  {
+   "media": "18137694088837784",
+   "date": "2026-12-25",
+   "at": "2026-12-25T17:39:37.684765+04:00",
+   "sources": 2
   }
  ],
  "quiz_count": 64,
@@ -2544,7 +2544,6 @@
    "user_mk-mood-uplifting-963.mp3"
   ],
   "moods/calm": [
-   "user_mk-mood-calm-127.mp3",
    "user_mk-mood-chill-16.mp3"
   ],
   "moods/tech": [
@@ -2573,7 +2572,7 @@
   "news": "user_momotmusic-inspiring-reels-406484.mp3",
   "story": "user_mk-mood-tension-188.mp3",
   "moods/inspire": "user_px-epic-motivation-618588.mp3",
-  "moods/calm": "user_mk-mood-chill-256.mp3",
+  "moods/calm": "user_mk-mood-calm-127.mp3",
   "moods/tech": "user_mk-techno-133.mp3",
   "moods/tense": "user_mk-mood-tension-676.mp3",
   "moods/energy": "user_mk-mood-energetic-1068.mp3"
@@ -3047,7 +3046,7 @@
  },
  "music_uses": {
   "delayed-flight.mp3": 1,
-  "user_momotmusic-inspiring-reels-406484.mp3": 180,
+  "user_momotmusic-inspiring-reels-406484.mp3": 181,
   "user_the-mountain-tech-corporate-593075.mp3": 17,
   "story_mixkit-electropop-870.mp3": 104,
   "user_the-mountain-finance-background-449885.mp3": 17,
@@ -3088,7 +3087,7 @@
   "user_mk-mood-chill-25.mp3": 6,
   "user_px-dark-suspense-trailer-488322.mp3": 9,
   "user_mk-mood-tension-565.mp3": 8,
-  "user_mk-mood-calm-127.mp3": 5,
+  "user_mk-mood-calm-127.mp3": 6,
   "user_mk-mood-tension-281.mp3": 7,
   "user_px-action-trailer-624648.mp3": 7,
   "user_px-into-the-night-drill-20928.mp3": 8,
@@ -3718,10 +3717,10 @@
   }
  },
  "daily_fact": {
-  "n": 49,
-  "last": "2026-12-24",
+  "n": 50,
+  "last": "2026-12-25",
   "fact": 17,
-  "term": 16,
+  "term": 17,
   "num": 16
  },
  "digest_last": "2026-12-24",
