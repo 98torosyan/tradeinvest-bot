@@ -1,3 +1,19 @@
+**2026-12-26 19:09** `lesson` ✅ published
+- [analysis] BTC R zone=50212.82-50704.68 touches=1 other=48688.00
+- ✅ Analysis Reel BTC published
+- ✅ Story published
+- [news] https://cointelegraph.com/rss: 30 items
+- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
+- [news] https://decrypt.co/feed: 36 items
+- [news] https://www.theblock.co/rss.xml: 19 items
+- [news] https://cryptoslate.com/feed/: 10 items
+- [news] https://cryptonews.com/news/feed/: 20 items
+- [news] https://bitcoinist.com/feed/: 8 items
+- [news] https://u.today/rss: 94 items
+- [news] 20 fresh items → 0 stories confirmed by ≥2 sources
+- ℹ️ Լուր չհրապարակվեց՝ հարմար նոր լուր չգտնվեց
+- ↺ catch-up news: skipped
+---
 **2026-12-26 17:39** `analysis` ✅ moved
 - ℹ️ the analysis Reel moved to 19:07
 - ✅ Poster P-28 published
@@ -430,13 +446,3 @@
 - ✅ Analysis Reel GOLD published
 - ✅ Story published
 - ⚠️ catch-up news failed: Gemini failed: gemini-flash-latest: HTTP 503 | gemini-flash-lite-latest: HTTP 503 | gemini-flash-lite-latest: HTTP 503 | gemini-flash-lite-latest: HTTP 503
----
-**2026-12-21 17:39** `analysis` ✅ moved
-- ℹ️ the analysis Reel moved to 19:07
-- 📚 Կարուսելների սցենարները վերջացան։ Ժամանակն է գրել նորերը։
-- ↺ catch-up carousel: skipped
-- ✅ Daily fact Story
-- ↺ catch-up fact: published
-- ⚠️ catch-up news failed: Gemini failed: gemini-flash-latest: HTTP 503 | gemini-flash-lite-latest: HTTP 503 | gemini-flash-lite-latest: HTTP 503 | gemini-flash-lite-latest: bad response 
-- ↺ catch-up giveaway: waiting
-- ↺ catch-up research: no-APIFY_TOKEN
