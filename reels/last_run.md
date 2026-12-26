@@ -1,3 +1,23 @@
+**2026-12-26 17:39** `analysis` ✅ moved
+- ℹ️ the analysis Reel moved to 19:07
+- ✅ Poster P-28 published
+- ↺ catch-up poster: published
+- ✅ Daily num Story
+- ↺ catch-up fact: published
+- [news] https://cointelegraph.com/rss: 30 items
+- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
+- [news] https://decrypt.co/feed: 36 items
+- [news] https://www.theblock.co/rss.xml: 19 items
+- [news] https://cryptoslate.com/feed/: 10 items
+- [news] https://cryptonews.com/news/feed/: 20 items
+- [news] https://bitcoinist.com/feed/: 8 items
+- [news] https://u.today/rss: 94 items
+- [news] 17 fresh items → 0 stories confirmed by ≥2 sources
+- ℹ️ Լուր չհրապարակվեց՝ հարմար նոր լուր չգտնվեց
+- ↺ catch-up news: skipped
+- ↺ catch-up giveaway: waiting
+- ↺ catch-up research: not-today
+---
 **2026-12-26 12:39** `lesson` ✅ published
 - ℹ️ the 30-day challenge is finished
 - ↺ catch-up challenge: skipped
@@ -420,30 +440,3 @@
 - ⚠️ catch-up news failed: Gemini failed: gemini-flash-latest: HTTP 503 | gemini-flash-lite-latest: HTTP 503 | gemini-flash-lite-latest: HTTP 503 | gemini-flash-lite-latest: bad response 
 - ↺ catch-up giveaway: waiting
 - ↺ catch-up research: no-APIFY_TOKEN
----
-**2026-12-21 12:39** `lesson` ✅ published
-- ↺ catch-up challenge: skipped
-- [market] src_stooq failed: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=%5Espx&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(h
-- [market] SPX row dropped, sources: {'yahoo': 7301.33}
-- ✅ Market Story published
-- [market] src_stooq failed: HTTPSConnectionPool(host='stooq.com', port=443): Max retries exceeded with url: /q/d/l/?s=%5Espx&i=d (Caused by ConnectTimeoutError(<HTTPSConnection(h
-- [market] SPX row dropped, sources: {'yahoo': 7301.33}
-- [market] p2p_bybit failed: HTTPSConnectionPool(host='api2.bybit.com', port=443): Read timed out. (read timeout=20)
-- [amd] usd [358.307477, 358.21188341] p2p [360.505]
-- ✅ AMD Story published (P2P sources: 1)
-- ↺ catch-up story: published
-- ✅ Quiz Story from H-060
-- ↺ catch-up quiz: published
-- [news] https://cointelegraph.com/rss: 30 items
-- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
-- [news] https://decrypt.co/feed: 37 items
-- [news] https://www.theblock.co/rss.xml: 20 items
-- [news] https://cryptoslate.com/feed/: 10 items
-- [news] https://cryptonews.com/news/feed/: 20 items
-- [news] https://bitcoinist.com/feed/: 8 items
-- [news] https://u.today/rss: 95 items
-- [news] 28 fresh items → 2 stories confirmed by ≥2 sources
-- [news] attempt 1 invalid: ["numbers not found in the sources: ['6'] — remove them or copy them exactly"]
-- [news] chosen story confirmed by 2: The Block, U.Today
-- ✅ News published (2 sources: The Block, U.Today): Հին Ethereum դրամապանակից միլիոնների տեղաշարժ է եղել
-- ↺ catch-up news: published
