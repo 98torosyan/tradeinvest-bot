@@ -92,7 +92,10 @@ jobs:
       - name: Install system tools, Python deps and headless Chromium
         if: env.SKIP != '1'
         run: |
-          sudo apt-get update -qq
+          # The runner image also lists third-party apt mirrors (e.g. packages.microsoft.com) that we never use.
+          # On 13.12.2026 that mirror answered 403 and the whole lesson run died here, so drop them and retry.
+          grep -rlE 'packages\.microsoft\.com' /etc/apt/sources.list.d/ 2>/dev/null | xargs -r sudo rm -f
+          for i in 1 2 3; do sudo apt-get update -qq && break; echo "apt-get update failed (try $i), retrying"; sleep 15; done
           sudo apt-get install -y -qq ffmpeg hunspell libcairo2-dev libpango1.0-dev pkg-config
           mkdir -p ~/.fonts && (cp reels/assets/ttf/*.ttf ~/.fonts/ 2>/dev/null || true) && (fc-cache -f >/dev/null || true)
           pip install -q -r reels/requirements.txt
