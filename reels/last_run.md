@@ -1,3 +1,36 @@
+**2026-12-26 21:39** `lesson` ✅ published
+- ✅ short A-013 published (19s, kw=True)
+- ✅ Story published
+- [news] https://cointelegraph.com/rss: 30 items
+- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
+- [news] https://decrypt.co/feed: 36 items
+- [news] https://www.theblock.co/rss.xml: 19 items
+- [news] https://cryptoslate.com/feed/: 10 items
+- [news] https://cryptonews.com/news/feed/: 20 items
+- [news] https://bitcoinist.com/feed/: 8 items
+- [news] https://u.today/rss: 94 items
+- [news] 27 fresh items → 2 stories confirmed by ≥2 sources
+- [news] chosen story confirmed by 2: CryptoSlate, Cryptonews
+- ✅ News published (2 sources: CryptoSlate, Cryptonews): Bitcoin ETF-ների շուկայում նոր տվյալներ են գրանցվել
+- ↺ catch-up news: published
+- ↺ catch-up giveaway: waiting
+- 🌙 Օրվա ամփոփում · 2026-12-26
+
+✅ Հրապարակվեց՝ 8
+• 12:39 Quiz Story
+• 12:39 Reel-ը Story-ում
+• 12:39 Լուր (Story)
+• 12:39 Շուկայի Story
+• 17:39 Պոստեր
+• 17:39 Փաստ / տերմին Story
+• 19:09 Reel-ը Story-ում
+• 19:09 Վերլուծություն (Reel)
+
+👥 Հետևորդներ՝ 58 (+0 օրում)
+
+Վաղը նույն ժամերին՝ ավտոմատ 🤖
+- ↺ catch-up digest: sent
+---
 **2026-12-26 19:09** `lesson` ✅ published
 - [analysis] BTC R zone=50212.82-50704.68 touches=1 other=48688.00
 - ✅ Analysis Reel BTC published
@@ -440,9 +473,3 @@
 
 Վաղը նույն ժամերին՝ ավտոմատ 🤖
 - ↺ catch-up digest: sent
----
-**2026-12-21 19:09** `lesson` ✅ published
-- [analysis] GOLD S zone=3425.20-3478.62 touches=1 other=3881.20
-- ✅ Analysis Reel GOLD published
-- ✅ Story published
-- ⚠️ catch-up news failed: Gemini failed: gemini-flash-latest: HTTP 503 | gemini-flash-lite-latest: HTTP 503 | gemini-flash-lite-latest: HTTP 503 | gemini-flash-lite-latest: HTTP 503
