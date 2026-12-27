@@ -1,3 +1,38 @@
+**2026-12-27 21:39** `lesson` ✅ published
+- ✅ short A-014 published (18s, kw=True)
+- ✅ Story published
+- ✅ Weekly recap Reel published
+- ✅ Story published
+- ↺ catch-up weekly: published
+- [news] https://cointelegraph.com/rss: 30 items
+- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
+- [news] https://decrypt.co/feed: 36 items
+- [news] https://www.theblock.co/rss.xml: 19 items
+- [news] https://cryptoslate.com/feed/: 10 items
+- [news] https://cryptonews.com/news/feed/: 20 items
+- [news] https://bitcoinist.com/feed/: 8 items
+- [news] https://u.today/rss: 94 items
+- [news] 30 fresh items → 0 stories confirmed by ≥2 sources
+- ℹ️ Լուր չհրապարակվեց՝ հարմար նոր լուր չգտնվեց
+- ↺ catch-up news: skipped
+- ↺ catch-up giveaway: waiting
+- 🌙 Օրվա ամփոփում · 2026-12-27
+
+✅ Հրապարակվեց՝ 8
+• 12:39 Quiz Story
+• 12:39 Reel-ը Story-ում
+• 12:39 Շուկայի Story
+• 17:39 Լուր (Story)
+• 17:39 Պոստեր
+• 17:39 Փաստ / տերմին Story
+• 19:09 Reel-ը Story-ում
+• 19:09 Վերլուծություն (Reel)
+
+👥 Հետևորդներ՝ 59 (+1 օրում)
+
+Վաղը նույն ժամերին՝ ավտոմատ 🤖
+- ↺ catch-up digest: sent
+---
 **2026-12-27 19:09** `lesson` ✅ published
 - [analysis] ETH R zone=1613.09-1625.73 touches=1 other=1552.07
 - ✅ Analysis Reel ETH published
@@ -439,10 +474,3 @@
 
 Վաղը նույն ժամերին՝ ավտոմատ 🤖
 - ↺ catch-up digest: sent
----
-**2026-12-22 19:10** `lesson` ✅ published
-- [analysis] BTC S zone=42507.00-42881.29 touches=1 other=47478.00
-- ✅ Analysis Reel BTC published
-- ✅ Story published
-- ℹ️ news: the last one is less than 2 h old
-- ↺ catch-up news: skipped
