@@ -1381,11 +1381,9 @@
   }
  },
  "palette": {
-  "news": 168
+  "news": 169
  },
  "posted_links": [
-  "https://decrypt.co/381777/bitcoin-etfs-snap-two-week-losing-streak-despite-late-week-slide",
-  "https://cointelegraph.com/news/ecb-official-sees-digital-euro-tool-to-protect-eu-sovereignty?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "https://cointelegraph.com/markets/bitcoin-etfs-rebound-weekly-inflow-301-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "https://decrypt.co/381889/canada-draft-stablecoin-rules-redemption-fees-ban-yield",
   "https://cointelegraph.com/news/ripple-wins-final-us-approval-for-national-trust-bank?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1683,7 +1681,9 @@
   "https://cryptonews.com/news/xrp-ledger-escrowburn-proposal/",
   "https://cryptoslate.com/bitcoin-etf-inflows-return-with-record-short-interest-hanging-over-blackrocks-ibit/",
   "https://cryptoslate.com/blackrock-controls-nearly-nine-out-of-every-ten-dollars-traded-in-bitcoin-etfs-overnight/",
-  "https://cryptonews.com/news/us-spot-bitcoin-etfs-first-annual-net-outflow-2026/"
+  "https://cryptonews.com/news/us-spot-bitcoin-etfs-first-annual-net-outflow-2026/",
+  "https://bitcoinist.com/bitcoin-realized-price-49528/",
+  "https://u.today/almost-300-million-in-btc-in-24-hours-mysterious-bitcoin-whale-goes-all-in-on-ethereum-eth"
  ],
  "used_broll": [
   17238361,
@@ -1791,12 +1791,6 @@
  "last_track": "story_mixkit-electropop-870.mp3",
  "last_cta": "save",
  "news_media": [
-  {
-   "media": "18140693368734578",
-   "date": "2026-12-03",
-   "at": "2026-12-03T12:09:28.322093+04:00",
-   "sources": 3
-  },
   {
    "media": "18664753255016627",
    "date": "2026-12-03",
@@ -2149,6 +2143,12 @@
    "media": "17922868572508155",
    "date": "2026-12-26",
    "at": "2026-12-26T21:39:38.966212+04:00",
+   "sources": 2
+  },
+  {
+   "media": "18294051913295064",
+   "date": "2026-12-27",
+   "at": "2026-12-27T17:39:27.950457+04:00",
    "sources": 2
   }
  ],
@@ -2554,9 +2554,7 @@
    "user_mk-mood-uplifting-839.mp3",
    "user_mk-mood-uplifting-963.mp3"
   ],
-  "moods/calm": [
-   "user_mk-mood-chill-16.mp3"
-  ],
+  "moods/calm": [],
   "moods/tech": [
    "user_mk-house-623.mp3",
    "user_mk-house-371.mp3",
@@ -2576,7 +2574,7 @@
   "news": "user_momotmusic-inspiring-reels-406484.mp3",
   "story": "user_mk-mood-chill-16.mp3",
   "moods/inspire": "user_px-epic-motivation-618588.mp3",
-  "moods/calm": "user_mk-mood-calm-127.mp3",
+  "moods/calm": "user_mk-mood-chill-16.mp3",
   "moods/tech": "user_mk-techno-160.mp3",
   "moods/tense": "user_px-action-trailer-624648.mp3",
   "moods/energy": "user_mk-mood-energetic-1068.mp3"
@@ -3050,7 +3048,7 @@
  },
  "music_uses": {
   "delayed-flight.mp3": 1,
-  "user_momotmusic-inspiring-reels-406484.mp3": 184,
+  "user_momotmusic-inspiring-reels-406484.mp3": 185,
   "user_the-mountain-tech-corporate-593075.mp3": 17,
   "story_mixkit-electropop-870.mp3": 104,
   "user_the-mountain-finance-background-449885.mp3": 17,
@@ -3063,7 +3061,7 @@
   "user_px-house-flying-580004.mp3": 12,
   "user_mk-mood-uplifting-682.mp3": 7,
   "user_mk-mood-uplifting-31.mp3": 6,
-  "user_mk-mood-chill-16.mp3": 6,
+  "user_mk-mood-chill-16.mp3": 7,
   "user_mk-techno-117.mp3": 11,
   "user_mk-mood-tension-680.mp3": 8,
   "user_mk-mood-uplifting-839.mp3": 6,
@@ -3737,12 +3735,16 @@
   "P-28": {
    "media": "18129372475929606",
    "date": "2026-12-26"
+  },
+  "P-29": {
+   "media": "18023315069979936",
+   "date": "2026-12-27"
   }
  },
  "daily_fact": {
-  "n": 51,
-  "last": "2026-12-26",
-  "fact": 17,
+  "n": 52,
+  "last": "2026-12-27",
+  "fact": 18,
   "term": 17,
   "num": 17
  },
