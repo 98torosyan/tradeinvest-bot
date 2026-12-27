@@ -1,3 +1,30 @@
+**2026-12-27 12:39** `lesson` ✅ published
+- ℹ️ the 30-day challenge is finished
+- ↺ catch-up challenge: skipped
+- [market] src_stooq failed: could not convert string to float: 'e.encode(c+n))'
+- [market] SPX row dropped, sources: {'yahoo': 7430.93}
+- ✅ Market Story published
+- [market] src_stooq failed: could not convert string to float: 'e.encode(c+n))'
+- [market] SPX row dropped, sources: {'yahoo': 7430.93}
+- [market] p2p_bybit failed: HTTPSConnectionPool(host='api2.bybit.com', port=443): Read timed out. (read timeout=20)
+- [amd] usd [357.677753, 357.08274895] p2p [359.095]
+- ✅ AMD Story published (P2P sources: 1)
+- ↺ catch-up story: published
+- ✅ Quiz Story from H-066
+- ↺ catch-up quiz: published
+- [news] https://cointelegraph.com/rss: 30 items
+- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
+- [news] https://decrypt.co/feed: 36 items
+- [news] https://www.theblock.co/rss.xml: 19 items
+- [news] https://cryptoslate.com/feed/: 10 items
+- [news] https://cryptonews.com/news/feed/: 20 items
+- [news] https://bitcoinist.com/feed/: 8 items
+- [news] https://u.today/rss: 94 items
+- [news] 21 fresh items → 1 stories confirmed by ≥2 sources
+- [news] Gemini found nothing suitable
+- ℹ️ Լուր չհրապարակվեց՝ հարմար նոր լուր չգտնվեց
+- ↺ catch-up news: skipped
+---
 **2026-12-26 21:39** `lesson` ✅ published
 - ✅ short A-013 published (19s, kw=True)
 - ✅ Story published
@@ -439,37 +466,3 @@
 - [news] chosen story confirmed by 2: The Block, U.Today
 - ✅ News published (2 sources: The Block, U.Today): ԱՄՆ Արդարադատության նախարարությունը փակել է 48 կայք
 - ↺ catch-up news: published
----
-**2026-12-21 21:39** `lesson` ✅ no-scripts
-- [news] https://cointelegraph.com/rss: 30 items
-- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
-- [news] https://decrypt.co/feed: 35 items
-- [news] https://www.theblock.co/rss.xml: 19 items
-- [news] https://cryptoslate.com/feed/: 10 items
-- [news] https://cryptonews.com/news/feed/: 20 items
-- [news] https://bitcoinist.com/feed/: 8 items
-- [news] https://u.today/rss: 95 items
-- [news] 61 fresh items → 6 stories confirmed by ≥2 sources
-- [news] chosen story confirmed by 2: Cointelegraph, The Block
-- ✅ News published (2 sources: Cointelegraph, The Block): Coinbase-ը և Kakao Pay-ը համագործակցում են
-- ↺ catch-up news: published
-- ↺ catch-up giveaway: waiting
-- 🌙 Օրվա ամփոփում · 2026-12-21
-
-✅ Հրապարակվեց՝ 7
-• 12:39 Quiz Story
-• 12:39 Reel-ը Story-ում
-• 12:39 Լուր (Story)
-• 12:39 Շուկայի Story
-• 17:39 Փաստ / տերմին Story
-• 19:09 Reel-ը Story-ում
-• 19:09 Վերլուծություն (Reel)
-
-❌ Սխալներ՝ 2
-• 17:39 catch-up news failed: Gemini failed: gemini-flash-latest: HTTP 503 | gemini-flas
-• 19:09 catch-up news failed: Gemini failed: gemini-flash-latest: HTTP 503 | gemini-flas
-
-👥 Հետևորդներ՝ 57 (+1 օրում)
-
-Վաղը նույն ժամերին՝ ավտոմատ 🤖
-- ↺ catch-up digest: sent
