@@ -1,3 +1,32 @@
+**2026-12-28 21:39** `lesson` ✅ published
+- ✅ short A-015 published (18s, kw=True)
+- ✅ Story published
+- [news] https://cointelegraph.com/rss: 30 items
+- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
+- [news] https://decrypt.co/feed: 36 items
+- [news] https://www.theblock.co/rss.xml: 19 items
+- [news] https://cryptoslate.com/feed/: 10 items
+- [news] https://cryptonews.com/news/feed/: 20 items
+- [news] https://bitcoinist.com/feed/: 8 items
+- [news] https://u.today/rss: 95 items
+- [news] 58 fresh items → 5 stories confirmed by ≥2 sources
+- [news] chosen story confirmed by 4: Decrypt, The Block, CryptoSlate, Bitcoinist
+- ✅ News published (4 sources: Decrypt, The Block, CryptoSlate): Mt. Gox-ի դրעպարկղերից տեղաշարժվել է Bitcoin
+- ↺ catch-up news: published
+- ↺ catch-up giveaway: waiting
+- 🌙 Օրվա ամփոփում · 2026-12-28
+
+✅ Հրապարակվեց՝ 4
+• 17:39 Լուր (Story)
+• 17:39 Փաստ / տերմին Story
+• 19:09 Reel-ը Story-ում
+• 19:09 Վերլուծություն (Reel)
+
+👥 Հետևորդներ՝ 60 (+1 օրում)
+
+Վաղը նույն ժամերին՝ ավտոմատ 🤖
+- ↺ catch-up digest: sent
+---
 **2026-12-28 19:09** `lesson` ✅ published
 - [analysis] GOLD S zone=3425.20-3475.23 touches=1 other=3881.20
 - ✅ Analysis Reel GOLD published
@@ -422,24 +451,3 @@
 - ✅ Story published
 - ℹ️ news: the last one is less than 2 h old
 - ↺ catch-up news: skipped
----
-**2026-12-23 17:39** `analysis` ✅ moved
-- ℹ️ the analysis Reel moved to 19:07
-- 📚 Կարուսելների սցենարները վերջացան։ Ժամանակն է գրել նորերը։
-- ↺ catch-up carousel: skipped
-- ✅ Daily num Story
-- ↺ catch-up fact: published
-- [news] https://cointelegraph.com/rss: 30 items
-- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
-- [news] https://decrypt.co/feed: 36 items
-- [news] https://www.theblock.co/rss.xml: 19 items
-- [news] https://cryptoslate.com/feed/: 10 items
-- [news] https://cryptonews.com/news/feed/: 20 items
-- [news] https://bitcoinist.com/feed/: 8 items
-- [news] https://u.today/rss: 93 items
-- [news] 48 fresh items → 4 stories confirmed by ≥2 sources
-- [news] chosen story confirmed by 2: Cointelegraph, Cryptonews
-- ✅ News published (2 sources: Cointelegraph, Cryptonews): Չինաստանն ընդլայնում է արգելքը
-- ↺ catch-up news: published
-- ↺ catch-up giveaway: waiting
-- ↺ catch-up research: not-today
