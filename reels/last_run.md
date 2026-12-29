@@ -1,3 +1,30 @@
+**2026-12-29 12:39** `lesson` ✅ published
+- ℹ️ the 30-day challenge is finished
+- ↺ catch-up challenge: skipped
+- [market] src_stooq failed: could not convert string to float: 'e.encode(c+n))'
+- [market] SPX row dropped, sources: {'yahoo': 7418.97}
+- ✅ Market Story published
+- [market] src_stooq failed: could not convert string to float: 'e.encode(c+n))'
+- [market] SPX row dropped, sources: {'yahoo': 7418.97}
+- [market] p2p_bybit failed: HTTPSConnectionPool(host='api2.bybit.com', port=443): Read timed out. (read timeout=20)
+- [amd] usd [356.88646, 356.72941838] p2p [359.505]
+- ✅ AMD Story published (P2P sources: 1)
+- ↺ catch-up story: published
+- ✅ Quiz Story from H-067
+- ↺ catch-up quiz: published
+- [news] https://cointelegraph.com/rss: 30 items
+- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
+- [news] https://decrypt.co/feed: 36 items
+- [news] https://www.theblock.co/rss.xml: 19 items
+- [news] https://cryptoslate.com/feed/: 10 items
+- [news] https://cryptonews.com/news/feed/: 20 items
+- [news] https://bitcoinist.com/feed/: 8 items
+- [news] https://u.today/rss: 96 items
+- [news] 45 fresh items → 5 stories confirmed by ≥2 sources
+- [news] chosen story confirmed by 6: Decrypt, The Block, CryptoSlate, Cryptonews, Bitcoinist, U.Today
+- ✅ News published (6 sources: Decrypt, The Block, CryptoSlate): Strategy-ն $300 մլն է ներգրավել, սակայն Bitcoin չի գնել
+- ↺ catch-up news: published
+---
 **2026-12-28 21:39** `lesson` ✅ published
 - ✅ short A-015 published (18s, kw=True)
 - ✅ Story published
@@ -444,10 +471,3 @@
 
 Վաղը նույն ժամերին՝ ավտոմատ 🤖
 - ↺ catch-up digest: sent
----
-**2026-12-23 19:09** `lesson` ✅ published
-- [analysis] GOLD S zone=3425.20-3475.23 touches=1 other=3881.20
-- ✅ Analysis Reel GOLD published
-- ✅ Story published
-- ℹ️ news: the last one is less than 2 h old
-- ↺ catch-up news: skipped

@@ -1388,20 +1388,18 @@
    "media": "18214690402373781",
    "date": "2026-12-28",
    "hour": 21
+  },
+  "CL-2026-12-29": {
+   "media": "18106881635541168",
+   "date": "2026-12-29",
+   "hour": 12,
+   "topic": "fib"
   }
  },
  "palette": {
-  "news": 171
+  "news": 172
  },
  "posted_links": [
-  "https://decrypt.co/382100/more-americans-tried-crypto-few-staying-survey",
-  "https://cointelegraph.com/news/htx-halt-unlawful-uk-crypto-promotions-fca?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "https://cointelegraph.com/news/binance-linked-wallet-faces-possible-exploit-blockchain-researcher-warns?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "https://cointelegraph.com/news/trezor-cryptobilis-wallet-implant-funds-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "https://decrypt.co/382237/binance-sets-aside-6-34b-to-cover-hack-losses-ceo-says-your-assets-are-safe",
-  "https://decrypt.co/382268/secret-service-fbi-binance-hack-probe",
-  "https://cointelegraph.com/news/tethers-excess-reserves-nearly-double-to-8b-as-q3-profit-hits-15b?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "https://cointelegraph.com/news/binance-says-phase-one-of-withdrawals-opens-after-63b-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "https://www.coindesk.com/markets/2026/11/01/binance-opens-crypto-withdrawals-in-phases-starting-with-bitcoin-following-usd6-3-billion-hack",
   "https://www.coindesk.com/business/2026/11/02/brazil-s-mercado-bitcoin-halts-withdrawals-after-usd40-million-drained-across-10-chains",
   "https://cointelegraph.com/news/new-jersey-coinbase-staking?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1693,7 +1691,15 @@
   "https://decrypt.co/385679/mt-gox-wallets-move-billion-bitcoin-nearly-emptying-stash",
   "https://www.theblock.co/news/business/2026-12-28-mt-gox-moves-bitcoin-to-fresh-wallets-457896",
   "https://cryptoslate.com/bitcoins-53-billion-mystery-deepens-as-hidden-whitepaper-fingerprints-reveal-no-trace-of-satoshi-nakamoto/",
-  "https://bitcoinist.com/mt-gox-bitcoin-transfer-34358-btc/"
+  "https://bitcoinist.com/mt-gox-bitcoin-transfer-34358-btc/",
+  "https://decrypt.co/385676/michael-saylor-strategy-raises-300-million-buys-zero-bitcoin",
+  "https://www.theblock.co/news/markets/2026-12-28-strategy-skips-bitcoin-purchases-spends-243-million-strc-buyback-strive-adds-94-btc-457923",
+  "https://cryptoslate.com/strategy-boosts-net-bitcoin-per-share-by-77-sats-without-buying-any-btc/",
+  "https://cryptoslate.com/bitcoin-holders-can-trigger-two-eu-tax-reporting-fields-without-selling-a-single-satoshi/",
+  "https://cryptoslate.com/bitcoin-holders-could-pay-twice-to-solve-a-problem-they-never-face/",
+  "https://cryptonews.com/news/strategy-no-bitcoin-purchases-strc-buyback/",
+  "https://bitcoinist.com/strategy-bitcoin-buying-streak/",
+  "https://u.today/79-trillion-fidelity-absorbs-2607-bitcoin-btc-as-price-pulls-back"
  ],
  "used_broll": [
   17238361,
@@ -1801,12 +1807,6 @@
  "last_track": "story_mixkit-electropop-870.mp3",
  "last_cta": "save",
  "news_media": [
-  {
-   "media": "18103424453206745",
-   "date": "2026-12-04",
-   "at": "2026-12-04T12:39:31.781436+04:00",
-   "sources": 3
-  },
   {
    "media": "18649803322038421",
    "date": "2026-12-04",
@@ -2160,9 +2160,15 @@
    "date": "2026-12-28",
    "at": "2026-12-28T21:39:39.857541+04:00",
    "sources": 4
+  },
+  {
+   "media": "18656723017061552",
+   "date": "2026-12-29",
+   "at": "2026-12-29T12:39:26.696438+04:00",
+   "sources": 6
   }
  ],
- "quiz_count": 66,
+ "quiz_count": 67,
  "clip_checks": {
   "35464509.mp4": true,
   "35464509.mp4:face": false,
@@ -2549,9 +2555,6 @@
   ],
   "news": [],
   "story": [
-   "user_mk-mood-tension-871.mp3",
-   "user_mk-house-623.mp3",
-   "user_mk-techno-162.mp3",
    "user_px-urban-hiphop-beat-623450.mp3",
    "user_mk-mood-calm-127.mp3",
    "user_mk-mood-energetic-80.mp3",
@@ -2577,7 +2580,6 @@
    "user_mk-techno-117.mp3"
   ],
   "moods/tense": [
-   "user_mk-mood-tension-281.mp3",
    "user_px-danger-music-620575.mp3",
    "user_mk-mood-tension-188.mp3",
    "user_px-dark-suspense-trailer-488322.mp3",
@@ -2597,11 +2599,11 @@
  "music_last": {
   "lesson": "user_px-gym-phonk-620567.mp3",
   "news": "user_momotmusic-inspiring-reels-406484.mp3",
-  "story": "user_mk-mood-chill-16.mp3",
+  "story": "user_mk-techno-162.mp3",
   "moods/inspire": "user_px-epic-motivation-618588.mp3",
   "moods/calm": "user_mk-mood-chill-494.mp3",
   "moods/tech": "user_mk-house-371.mp3",
-  "moods/tense": "user_mk-mood-tension-680.mp3",
+  "moods/tense": "user_mk-mood-tension-281.mp3",
   "moods/energy": "user_mk-mood-energetic-51.mp3"
  },
  "music_sections": {
@@ -3073,7 +3075,7 @@
  },
  "music_uses": {
   "delayed-flight.mp3": 1,
-  "user_momotmusic-inspiring-reels-406484.mp3": 187,
+  "user_momotmusic-inspiring-reels-406484.mp3": 188,
   "user_the-mountain-tech-corporate-593075.mp3": 17,
   "story_mixkit-electropop-870.mp3": 104,
   "user_the-mountain-finance-background-449885.mp3": 17,
@@ -3093,7 +3095,7 @@
   "user_mk-mood-uplifting-32.mp3": 7,
   "user_mk-techno-134.mp3": 12,
   "user_mk-mood-calm-682.mp3": 7,
-  "user_mk-house-623.mp3": 11,
+  "user_mk-house-623.mp3": 12,
   "user_px-epic-motivation-618588.mp3": 8,
   "user_mk-mood-uplifting-1001.mp3": 7,
   "user_mk-techno-160.mp3": 12,
@@ -3106,8 +3108,8 @@
   "user_mk-mood-uplifting-963.mp3": 6,
   "user_mk-house-371.mp3": 11,
   "user_mk-mood-chill-256.mp3": 7,
-  "user_mk-techno-162.mp3": 11,
-  "user_mk-mood-tension-871.mp3": 7,
+  "user_mk-techno-162.mp3": 12,
+  "user_mk-mood-tension-871.mp3": 8,
   "user_mk-mood-tension-676.mp3": 8,
   "user_mk-mood-calm-443.mp3": 7,
   "user_mk-mood-tension-188.mp3": 8,
@@ -3115,7 +3117,7 @@
   "user_px-dark-suspense-trailer-488322.mp3": 9,
   "user_mk-mood-tension-565.mp3": 8,
   "user_mk-mood-calm-127.mp3": 6,
-  "user_mk-mood-tension-281.mp3": 8,
+  "user_mk-mood-tension-281.mp3": 9,
   "user_px-action-trailer-624648.mp3": 9,
   "user_px-into-the-night-drill-20928.mp3": 10,
   "user_mk-mood-energetic-80.mp3": 2,
@@ -3326,7 +3328,7 @@
    "kw": true
   }
  },
- "shorts_last": "2026-12-27",
+ "shorts_last": "2026-12-29",
  "stories_pack_done": [
   "Story_1_Sksir_1.jpg",
   "Story_1_Sksir_2.jpg",
@@ -5210,7 +5212,7 @@
    "followers": 50
   }
  ],
- "chart_lesson_n": 2,
+ "chart_lesson_n": 3,
  "chart_lessons_used": [
   "sweep:BTC:1795435200",
   "bos:ETH:1795176000",
@@ -5242,11 +5244,12 @@
   "fvg:ETH:1797292800",
   "ema:ETH:1797638400",
   "sweep:ETH:1798113600",
-  "bos:BTC:1797292800"
+  "bos:BTC:1797292800",
+  "fib:ETH:1797883200"
  ],
- "story_last": "2026-12-27",
- "amd_last": "2026-12-27",
- "quiz_last": "2026-12-27",
+ "story_last": "2026-12-29",
+ "amd_last": "2026-12-29",
+ "quiz_last": "2026-12-29",
  "giveaways": {
   "GA-1": {
    "media": "18137554336741595",
