@@ -1,3 +1,24 @@
+**2026-12-29 17:39** `analysis` ✅ moved
+- ℹ️ the analysis Reel moved to 19:07
+- ✅ Poster P-30 published
+- ↺ catch-up poster: published
+- ✅ Daily num Story
+- ↺ catch-up fact: published
+- [news] https://cointelegraph.com/rss: 30 items
+- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
+- [news] https://decrypt.co/feed: 36 items
+- [news] https://www.theblock.co/rss.xml: 19 items
+- [news] https://cryptoslate.com/feed/: 10 items
+- [news] https://cryptonews.com/news/feed/: 20 items
+- [news] https://bitcoinist.com/feed/: 8 items
+- [news] https://u.today/rss: 96 items
+- [news] 41 fresh items → 2 stories confirmed by ≥2 sources
+- [news] chosen story confirmed by 2: Cointelegraph, Cryptonews
+- ✅ News published (2 sources: Cointelegraph, Cryptonews): Aave-ում առաջարկում են մարել rsETH և osETH վարկերը
+- ↺ catch-up news: published
+- ↺ catch-up giveaway: waiting
+- ↺ catch-up research: not-today
+---
 **2026-12-29 12:39** `lesson` ✅ published
 - ℹ️ the 30-day challenge is finished
 - ↺ catch-up challenge: skipped
@@ -440,34 +461,3 @@
 - [news] chosen story confirmed by 2: Cointelegraph, CryptoSlate
 - ✅ News published (2 sources: Cointelegraph, CryptoSlate): Bitcoin-ի գինը տատանվում է
 - ↺ catch-up news: published
----
-**2026-12-23 21:39** `lesson` ✅ no-scripts
-- [news] https://cointelegraph.com/rss: 30 items
-- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
-- [news] https://decrypt.co/feed: 36 items
-- [news] https://www.theblock.co/rss.xml: 19 items
-- [news] https://cryptoslate.com/feed/: 10 items
-- [news] https://cryptonews.com/news/feed/: 20 items
-- [news] https://bitcoinist.com/feed/: 8 items
-- [news] https://u.today/rss: 94 items
-- [news] 54 fresh items → 5 stories confirmed by ≥2 sources
-- [news] chosen story confirmed by 3: The Block, Cryptonews, U.Today
-- ✅ News published (3 sources: The Block, Cryptonews, U.Today): Ethereum Foundation-ը փորձարկում է արհեստական բանականությունը
-- ↺ catch-up news: published
-- ↺ catch-up giveaway: waiting
-- 🌙 Օրվա ամփոփում · 2026-12-23
-
-✅ Հրապարակվեց՝ 8
-• 12:40 Quiz Story
-• 12:40 Reel-ը Story-ում
-• 12:40 Լուր (Story)
-• 12:40 Շուկայի Story
-• 17:39 Լուր (Story)
-• 17:39 Փաստ / տերմին Story
-• 19:09 Reel-ը Story-ում
-• 19:09 Վերլուծություն (Reel)
-
-👥 Հետևորդներ՝ 59 (+1 օրում)
-
-Վաղը նույն ժամերին՝ ավտոմատ 🤖
-- ↺ catch-up digest: sent

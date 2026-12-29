@@ -1397,11 +1397,9 @@
   }
  },
  "palette": {
-  "news": 172
+  "news": 173
  },
  "posted_links": [
-  "https://www.coindesk.com/markets/2026/11/01/binance-opens-crypto-withdrawals-in-phases-starting-with-bitcoin-following-usd6-3-billion-hack",
-  "https://www.coindesk.com/business/2026/11/02/brazil-s-mercado-bitcoin-halts-withdrawals-after-usd40-million-drained-across-10-chains",
   "https://cointelegraph.com/news/new-jersey-coinbase-staking?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "https://cointelegraph.com/news/moscow-exchange-bitcoin-ether-usdt-trading-december?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "https://cointelegraph.com/news/us-midterms-2026-stake-crypto-election-day?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1699,7 +1697,9 @@
   "https://cryptoslate.com/bitcoin-holders-could-pay-twice-to-solve-a-problem-they-never-face/",
   "https://cryptonews.com/news/strategy-no-bitcoin-purchases-strc-buyback/",
   "https://bitcoinist.com/strategy-bitcoin-buying-streak/",
-  "https://u.today/79-trillion-fidelity-absorbs-2607-bitcoin-btc-as-price-pulls-back"
+  "https://u.today/79-trillion-fidelity-absorbs-2607-bitcoin-btc-as-price-pulls-back",
+  "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://cryptonews.com/news/llamarisk-aave-rseth-oseth-unwind-477m/"
  ],
  "used_broll": [
   17238361,
@@ -1807,12 +1807,6 @@
  "last_track": "story_mixkit-electropop-870.mp3",
  "last_cta": "save",
  "news_media": [
-  {
-   "media": "18649803322038421",
-   "date": "2026-12-04",
-   "at": "2026-12-04T19:11:39.559900+04:00",
-   "sources": 4
-  },
   {
    "media": "18398410924227038",
    "date": "2026-12-04",
@@ -2166,6 +2160,12 @@
    "date": "2026-12-29",
    "at": "2026-12-29T12:39:26.696438+04:00",
    "sources": 6
+  },
+  {
+   "media": "17923691385501113",
+   "date": "2026-12-29",
+   "at": "2026-12-29T17:39:44.578947+04:00",
+   "sources": 2
   }
  ],
  "quiz_count": 67,
@@ -2576,7 +2576,6 @@
    "user_mk-mood-chill-16.mp3"
   ],
   "moods/tech": [
-   "user_px-house-flying-580004.mp3",
    "user_mk-techno-117.mp3"
   ],
   "moods/tense": [
@@ -2602,7 +2601,7 @@
   "story": "user_mk-techno-162.mp3",
   "moods/inspire": "user_px-epic-motivation-618588.mp3",
   "moods/calm": "user_mk-mood-chill-494.mp3",
-  "moods/tech": "user_mk-house-371.mp3",
+  "moods/tech": "user_px-house-flying-580004.mp3",
   "moods/tense": "user_mk-mood-tension-281.mp3",
   "moods/energy": "user_mk-mood-energetic-51.mp3"
  },
@@ -3075,7 +3074,7 @@
  },
  "music_uses": {
   "delayed-flight.mp3": 1,
-  "user_momotmusic-inspiring-reels-406484.mp3": 188,
+  "user_momotmusic-inspiring-reels-406484.mp3": 189,
   "user_the-mountain-tech-corporate-593075.mp3": 17,
   "story_mixkit-electropop-870.mp3": 104,
   "user_the-mountain-finance-background-449885.mp3": 17,
@@ -3085,7 +3084,7 @@
   "user_soundsurfer-trading-254548.mp3": 18,
   "user_px-trap-instrumental-560466.mp3": 8,
   "user_px-gym-phonk-620567.mp3": 5,
-  "user_px-house-flying-580004.mp3": 12,
+  "user_px-house-flying-580004.mp3": 13,
   "user_mk-mood-uplifting-682.mp3": 7,
   "user_mk-mood-uplifting-31.mp3": 6,
   "user_mk-mood-chill-16.mp3": 7,
@@ -3786,14 +3785,18 @@
   "P-29": {
    "media": "18023315069979936",
    "date": "2026-12-27"
+  },
+  "P-30": {
+   "media": "18137069119745585",
+   "date": "2026-12-29"
   }
  },
  "daily_fact": {
-  "n": 53,
-  "last": "2026-12-28",
+  "n": 54,
+  "last": "2026-12-29",
   "fact": 18,
   "term": 18,
-  "num": 17
+  "num": 18
  },
  "digest_last": "2026-12-28",
  "digest_followers": 60,
