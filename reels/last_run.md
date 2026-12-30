@@ -1,3 +1,32 @@
+**2026-12-30 21:40** `lesson` ✅ published
+- ✅ short A-017 published (20s, kw=True)
+- ✅ Story published
+- [news] https://cointelegraph.com/rss: 30 items
+- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
+- [news] https://decrypt.co/feed: 35 items
+- [news] https://www.theblock.co/rss.xml: 20 items
+- [news] https://cryptoslate.com/feed/: 10 items
+- [news] https://cryptonews.com/news/feed/: 20 items
+- [news] https://bitcoinist.com/feed/: 8 items
+- [news] https://u.today/rss: 92 items
+- [news] 59 fresh items → 6 stories confirmed by ≥2 sources
+- [news] chosen story confirmed by 4: Cointelegraph, Decrypt, Cryptonews, Bitcoinist
+- ✅ News published (4 sources: Cointelegraph, Decrypt, Cryptonews): Coinbase-ը հաստատել է 87.5 մլն դոլարի կորուստը
+- ↺ catch-up news: published
+- ↺ catch-up giveaway: waiting
+- 🌙 Օրվա ամփոփում · 2026-12-30
+
+✅ Հրապարակվեց՝ 4
+• 17:39 Լուր (Story)
+• 17:39 Փաստ / տերմին Story
+• 19:09 Reel-ը Story-ում
+• 19:09 Վերլուծություն (Reel)
+
+👥 Հետևորդներ՝ 60 (+0 օրում)
+
+Վաղը նույն ժամերին՝ ավտոմատ 🤖
+- ↺ catch-up digest: sent
+---
 **2026-12-30 19:09** `lesson` ✅ published
 - [analysis] GOLD S zone=3425.20-3474.23 touches=1 other=3881.20
 - ✅ Analysis Reel GOLD published
@@ -416,30 +445,3 @@
 - ↺ catch-up news: published
 - ↺ catch-up giveaway: waiting
 - ↺ catch-up research: not-today
----
-**2026-12-25 12:39** `lesson` ✅ published
-- ℹ️ the 30-day challenge is finished
-- ↺ catch-up challenge: skipped
-- [market] src_stooq failed: could not convert string to float: 'e.encode(c+n))'
-- [market] SPX row dropped, sources: {'yahoo': 7430.93}
-- ✅ Market Story published
-- [market] src_stooq failed: could not convert string to float: 'e.encode(c+n))'
-- [market] SPX row dropped, sources: {'yahoo': 7430.93}
-- [market] p2p_bybit failed: HTTPSConnectionPool(host='api2.bybit.com', port=443): Read timed out. (read timeout=20)
-- [amd] usd [356.953418, 357.08274895] p2p [360.21500000000003]
-- ✅ AMD Story published (P2P sources: 1)
-- ↺ catch-up story: published
-- ✅ Quiz Story from H-064
-- ↺ catch-up quiz: published
-- [news] https://cointelegraph.com/rss: 30 items
-- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
-- [news] https://decrypt.co/feed: 36 items
-- [news] https://www.theblock.co/rss.xml: 19 items
-- [news] https://cryptoslate.com/feed/: 10 items
-- [news] https://cryptonews.com/news/feed/: 20 items
-- [news] https://bitcoinist.com/feed/: 8 items
-- [news] https://u.today/rss: 94 items
-- [news] 34 fresh items → 3 stories confirmed by ≥2 sources
-- [news] chosen story confirmed by 3: Cointelegraph, CryptoSlate, U.Today
-- ✅ News published (3 sources: Cointelegraph, CryptoSlate, U.Today): ԱՄՆ Bitcoin ETF-ները մեկ օրում ներգրավել են $282 մլն
-- ↺ catch-up news: published
