@@ -1,3 +1,24 @@
+**2026-12-31 17:39** `analysis` ✅ moved
+- ℹ️ the analysis Reel moved to 19:07
+- 🖼 Պոստերների ցանկը վերջացավ։ Ժամանակն է նորերը գրել։
+- ↺ catch-up poster: skipped
+- ✅ Daily term Story
+- ↺ catch-up fact: published
+- [news] https://cointelegraph.com/rss: 30 items
+- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
+- [news] https://decrypt.co/feed: 33 items
+- [news] https://www.theblock.co/rss.xml: 20 items
+- [news] https://cryptoslate.com/feed/: 10 items
+- [news] https://cryptonews.com/news/feed/: 20 items
+- [news] https://bitcoinist.com/feed/: 8 items
+- [news] https://u.today/rss: 93 items
+- [news] 44 fresh items → 3 stories confirmed by ≥2 sources
+- [news] chosen story confirmed by 2: Cointelegraph, U.Today
+- ✅ News published (2 sources: Cointelegraph, U.Today): Bitcoin-ը և քվանտային անվտանգությունը. նոր քննարկումներ
+- ↺ catch-up news: published
+- ↺ catch-up giveaway: waiting
+- ↺ catch-up research: not-today
+---
 **2026-12-31 12:39** `lesson` ✅ published
 - ℹ️ the 30-day challenge is finished
 - ↺ catch-up challenge: skipped
@@ -444,10 +465,3 @@
 
 Վաղը նույն ժամերին՝ ավտոմատ 🤖
 - ↺ catch-up digest: sent
----
-**2026-12-25 19:09** `lesson` ✅ published
-- [analysis] NDX S zone=24910.48-25297.53 touches=2 other=28118.45
-- ✅ Analysis Reel NDX published
-- ✅ Story published
-- ℹ️ news: the last one is less than 2 h old
-- ↺ catch-up news: skipped
