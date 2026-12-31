@@ -1404,14 +1404,18 @@
    "media": "17982593313169702",
    "date": "2026-12-30",
    "hour": 21
+  },
+  "CL-2026-12-31": {
+   "media": "18105378131680817",
+   "date": "2026-12-31",
+   "hour": 12,
+   "topic": "ob"
   }
  },
  "palette": {
-  "news": 176
+  "news": 177
  },
  "posted_links": [
-  "https://www.theblock.co/news/regulation/2026-11-27-bank-of-japan-official-says-stablecoins-need-reserve-rules-to-preserve-singleness-of-money-447059",
-  "https://u.today/bank-of-japan-warns-stablecoins-and-tokenization-threaten-financial-stability",
   "https://www.coindesk.com/markets/2026/11/27/binance-says-its-withdrawal-suspension-is-over-four-weeks-after-a-usd6-3-billion-hack",
   "https://decrypt.co/384121/binance-fully-lifts-withdrawal-suspension-four-weeks-after-6-4b-hack",
   "https://cointelegraph.com/news/china-march-2027-rollout-blockchain-identity-regulations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -1709,7 +1713,9 @@
   "https://cointelegraph.com/news/coinbase-confirms-875m-loss-from-christmas-day-exploit?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "https://decrypt.co/385809/coinbase-hack-cost-87-5-million-solana-bug",
   "https://cryptonews.com/news/coinbase-87-5-million-solana-deposit-exploit/",
-  "https://bitcoinist.com/coinbase-hack-solana-deposits/"
+  "https://bitcoinist.com/coinbase-hack-solana-deposits/",
+  "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://bitcoinist.com/bittensor-hack-70000-tao/"
  ],
  "used_broll": [
   17238361,
@@ -1817,12 +1823,6 @@
  "last_track": "story_mixkit-electropop-870.mp3",
  "last_cta": "save",
  "news_media": [
-  {
-   "media": "18647088565023406",
-   "date": "2026-12-05",
-   "at": "2026-12-05T21:40:12.618418+04:00",
-   "sources": 2
-  },
   {
    "media": "18512102527103183",
    "date": "2026-12-06",
@@ -2176,9 +2176,15 @@
    "date": "2026-12-30",
    "at": "2026-12-30T21:40:10.849301+04:00",
    "sources": 4
+  },
+  {
+   "media": "17901486798614820",
+   "date": "2026-12-31",
+   "at": "2026-12-31T12:39:30.829070+04:00",
+   "sources": 2
   }
  ],
- "quiz_count": 67,
+ "quiz_count": 68,
  "clip_checks": {
   "35464509.mp4": true,
   "35464509.mp4:face": false,
@@ -2565,9 +2571,6 @@
   ],
   "news": [],
   "story": [
-   "user_px-urban-hiphop-beat-623450.mp3",
-   "user_mk-mood-calm-127.mp3",
-   "user_mk-mood-energetic-80.mp3",
    "user_mk-mood-uplifting-31.mp3",
    "user_mk-house-371.mp3",
    "user_px-trap-instrumental-560466.mp3",
@@ -2594,7 +2597,6 @@
    "user_mk-techno-117.mp3"
   ],
   "moods/tense": [
-   "user_px-dark-suspense-trailer-488322.mp3",
    "user_mk-mood-tension-676.mp3",
    "user_px-action-trailer-624648.mp3",
    "user_mk-mood-tension-565.mp3",
@@ -2611,11 +2613,11 @@
  "music_last": {
   "lesson": "user_px-gym-phonk-620567.mp3",
   "news": "user_momotmusic-inspiring-reels-406484.mp3",
-  "story": "user_mk-techno-162.mp3",
+  "story": "user_mk-mood-energetic-80.mp3",
   "moods/inspire": "user_px-epic-motivation-618588.mp3",
   "moods/calm": "user_mk-mood-chill-25.mp3",
   "moods/tech": "user_mk-techno-133.mp3",
-  "moods/tense": "user_mk-mood-tension-188.mp3",
+  "moods/tense": "user_px-dark-suspense-trailer-488322.mp3",
   "moods/energy": "user_mk-mood-energetic-51.mp3"
  },
  "music_sections": {
@@ -3087,7 +3089,7 @@
  },
  "music_uses": {
   "delayed-flight.mp3": 1,
-  "user_momotmusic-inspiring-reels-406484.mp3": 192,
+  "user_momotmusic-inspiring-reels-406484.mp3": 193,
   "user_the-mountain-tech-corporate-593075.mp3": 17,
   "story_mixkit-electropop-870.mp3": 104,
   "user_the-mountain-finance-background-449885.mp3": 17,
@@ -3126,14 +3128,14 @@
   "user_mk-mood-calm-443.mp3": 7,
   "user_mk-mood-tension-188.mp3": 9,
   "user_mk-mood-chill-25.mp3": 8,
-  "user_px-dark-suspense-trailer-488322.mp3": 9,
+  "user_px-dark-suspense-trailer-488322.mp3": 10,
   "user_mk-mood-tension-565.mp3": 8,
-  "user_mk-mood-calm-127.mp3": 6,
+  "user_mk-mood-calm-127.mp3": 7,
   "user_mk-mood-tension-281.mp3": 9,
   "user_px-action-trailer-624648.mp3": 9,
   "user_px-into-the-night-drill-20928.mp3": 10,
-  "user_mk-mood-energetic-80.mp3": 2,
-  "user_px-urban-hiphop-beat-623450.mp3": 3,
+  "user_mk-mood-energetic-80.mp3": 3,
+  "user_px-urban-hiphop-beat-623450.mp3": 4,
   "user_px-phonk-reel-614877.mp3": 3,
   "user_px-adrenaline-sport-620584.mp3": 4,
   "user_mk-mood-energetic-1068.mp3": 3,
@@ -3350,7 +3352,7 @@
    "kw": true
   }
  },
- "shorts_last": "2026-12-29",
+ "shorts_last": "2026-12-31",
  "stories_pack_done": [
   "Story_1_Sksir_1.jpg",
   "Story_1_Sksir_2.jpg",
@@ -5248,7 +5250,7 @@
    "followers": 50
   }
  ],
- "chart_lesson_n": 3,
+ "chart_lesson_n": 5,
  "chart_lessons_used": [
   "sweep:BTC:1795435200",
   "bos:ETH:1795176000",
@@ -5281,11 +5283,12 @@
   "ema:ETH:1797638400",
   "sweep:ETH:1798113600",
   "bos:BTC:1797292800",
-  "fib:ETH:1797883200"
+  "fib:ETH:1797883200",
+  "ob:BTC:1797811200"
  ],
- "story_last": "2026-12-29",
- "amd_last": "2026-12-29",
- "quiz_last": "2026-12-29",
+ "story_last": "2026-12-31",
+ "amd_last": "2026-12-31",
+ "quiz_last": "2026-12-31",
  "giveaways": {
   "GA-1": {
    "media": "18137554336741595",
