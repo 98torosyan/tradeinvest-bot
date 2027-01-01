@@ -1,3 +1,35 @@
+**2027-01-01 21:39** `lesson` ✅ published
+- ✅ short A-019 published (20s, kw=True)
+- ✅ Story published
+- [news] https://cointelegraph.com/rss: 30 items
+- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
+- [news] https://decrypt.co/feed: 33 items
+- [news] https://www.theblock.co/rss.xml: 20 items
+- [news] https://cryptoslate.com/feed/: 10 items
+- [news] https://cryptonews.com/news/feed/: 20 items
+- [news] https://bitcoinist.com/feed/: 8 items
+- [news] https://u.today/rss: 93 items
+- [news] 36 fresh items → 3 stories confirmed by ≥2 sources
+- [news] Gemini found nothing suitable
+- ℹ️ Լուր չհրապարակվեց՝ հարմար նոր լուր չգտնվեց
+- ↺ catch-up news: skipped
+- ↺ catch-up giveaway: waiting
+- 🌙 Օրվա ամփոփում · 2027-01-01
+
+✅ Հրապարակվեց՝ 7
+• 12:39 Quiz Story
+• 12:39 Reel-ը Story-ում
+• 12:39 Շուկայի Story
+• 17:39 Լուր (Story)
+• 17:39 Փաստ / տերմին Story
+• 19:09 Reel-ը Story-ում
+• 19:09 Վերլուծություն (Reel)
+
+👥 Հետևորդներ՝ 60 (+0 օրում)
+
+Վաղը նույն ժամերին՝ ավտոմատ 🤖
+- ↺ catch-up digest: sent
+---
 **2027-01-01 19:09** `lesson` ✅ published
 - [analysis] NDX S zone=24910.48-25286.06 touches=2 other=28118.45
 - ✅ Analysis Reel NDX published
@@ -406,30 +438,3 @@
 - ↺ catch-up news: published
 - ↺ catch-up giveaway: waiting
 - ↺ catch-up research: not-today
----
-**2026-12-27 12:39** `lesson` ✅ published
-- ℹ️ the 30-day challenge is finished
-- ↺ catch-up challenge: skipped
-- [market] src_stooq failed: could not convert string to float: 'e.encode(c+n))'
-- [market] SPX row dropped, sources: {'yahoo': 7430.93}
-- ✅ Market Story published
-- [market] src_stooq failed: could not convert string to float: 'e.encode(c+n))'
-- [market] SPX row dropped, sources: {'yahoo': 7430.93}
-- [market] p2p_bybit failed: HTTPSConnectionPool(host='api2.bybit.com', port=443): Read timed out. (read timeout=20)
-- [amd] usd [357.677753, 357.08274895] p2p [359.095]
-- ✅ AMD Story published (P2P sources: 1)
-- ↺ catch-up story: published
-- ✅ Quiz Story from H-066
-- ↺ catch-up quiz: published
-- [news] https://cointelegraph.com/rss: 30 items
-- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
-- [news] https://decrypt.co/feed: 36 items
-- [news] https://www.theblock.co/rss.xml: 19 items
-- [news] https://cryptoslate.com/feed/: 10 items
-- [news] https://cryptonews.com/news/feed/: 20 items
-- [news] https://bitcoinist.com/feed/: 8 items
-- [news] https://u.today/rss: 94 items
-- [news] 21 fresh items → 1 stories confirmed by ≥2 sources
-- [news] Gemini found nothing suitable
-- ℹ️ Լուր չհրապարակվեց՝ հարմար նոր լուր չգտնվեց
-- ↺ catch-up news: skipped
