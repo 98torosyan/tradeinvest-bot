@@ -1,3 +1,24 @@
+**2027-01-01 17:39** `analysis` ✅ moved
+- ℹ️ the analysis Reel moved to 19:07
+- 📚 Կարուսելների սցենարները վերջացան։ Ժամանակն է գրել նորերը։
+- ↺ catch-up carousel: skipped
+- ✅ Daily num Story
+- ↺ catch-up fact: published
+- [news] https://cointelegraph.com/rss: 30 items
+- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
+- [news] https://decrypt.co/feed: 33 items
+- [news] https://www.theblock.co/rss.xml: 20 items
+- [news] https://cryptoslate.com/feed/: 10 items
+- [news] https://cryptonews.com/news/feed/: 20 items
+- [news] https://bitcoinist.com/feed/: 8 items
+- [news] https://u.today/rss: 93 items
+- [news] 26 fresh items → 3 stories confirmed by ≥2 sources
+- [news] chosen story confirmed by 2: Cointelegraph, U.Today
+- ✅ News published (2 sources: Cointelegraph, U.Today): Bitcoin ETF-ները փակել են տարին բացասական արդյունքով
+- ↺ catch-up news: published
+- ↺ catch-up giveaway: waiting
+- ↺ catch-up research: not-today
+---
 **2027-01-01 12:39** `lesson` ✅ published
 - ℹ️ the 30-day challenge is finished
 - ↺ catch-up challenge: skipped
@@ -438,19 +459,3 @@
 
 Վաղը նույն ժամերին՝ ավտոմատ 🤖
 - ↺ catch-up digest: sent
----
-**2026-12-26 19:09** `lesson` ✅ published
-- [analysis] BTC R zone=50212.82-50704.68 touches=1 other=48688.00
-- ✅ Analysis Reel BTC published
-- ✅ Story published
-- [news] https://cointelegraph.com/rss: 30 items
-- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
-- [news] https://decrypt.co/feed: 36 items
-- [news] https://www.theblock.co/rss.xml: 19 items
-- [news] https://cryptoslate.com/feed/: 10 items
-- [news] https://cryptonews.com/news/feed/: 20 items
-- [news] https://bitcoinist.com/feed/: 8 items
-- [news] https://u.today/rss: 94 items
-- [news] 20 fresh items → 0 stories confirmed by ≥2 sources
-- ℹ️ Լուր չհրապարակվեց՝ հարմար նոր լուր չգտնվեց
-- ↺ catch-up news: skipped

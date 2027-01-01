@@ -1424,11 +1424,9 @@
   }
  },
  "palette": {
-  "news": 179
+  "news": 180
  },
  "posted_links": [
-  "https://decrypt.co/384218/could-ai-break-bitcoin-not-yet-research-firm-k33-says",
-  "https://www.theblock.co/newsletters/the-daily/2026-11-27-bitcoin-recovery-usdt-supply-ai-threat-bitcoin-more-crypto-news-447571",
   "https://cryptoslate.com/vitalik-buterin-warns-against-rushing-ethereum-gas-change-that-could-break-some-contracts/",
   "https://u.today/vitalik-buterin-defends-ethereums-eip-8037-despite-contract-loophole",
   "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
@@ -1726,7 +1724,9 @@
   "https://cointelegraph.com/news/bitcoin-dev-stands-by-waystone-compromise-despite-nsa-warning?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
   "https://u.today/bitcoin-gets-double-boost-from-nsa-and-developers",
   "https://cointelegraph.com/news/ethereum-researcher-urges-privacy-protocol-withdrawals-warns-500m-at-risk?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-  "https://u.today/ethereum-researcher-urges-immediate-exit-from-major-privacy-protocols"
+  "https://u.today/ethereum-researcher-urges-immediate-exit-from-major-privacy-protocols",
+  "https://cointelegraph.com/news/bitcoin-etfs-2026-first-year-net-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+  "https://u.today/bitcoin-etfs-see-first-year-in-the-red"
  ],
  "used_broll": [
   17238361,
@@ -1834,12 +1834,6 @@
  "last_track": "story_mixkit-electropop-870.mp3",
  "last_cta": "save",
  "news_media": [
-  {
-   "media": "18118489922352080",
-   "date": "2026-12-06",
-   "at": "2026-12-06T21:39:22.362949+04:00",
-   "sources": 2
-  },
   {
    "media": "18164043739508699",
    "date": "2026-12-07",
@@ -2192,6 +2186,12 @@
    "media": "17961279426300695",
    "date": "2026-12-31",
    "at": "2026-12-31T21:39:51.103568+04:00",
+   "sources": 2
+  },
+  {
+   "media": "18004271228829357",
+   "date": "2027-01-01",
+   "at": "2027-01-01T17:39:47.797179+04:00",
    "sources": 2
   }
  ],
@@ -2595,7 +2595,6 @@
    "user_mk-mood-chill-16.mp3"
   ],
   "moods/tech": [
-   "user_px-house-flying-580004.mp3",
    "user_mk-techno-162.mp3",
    "user_mk-house-371.mp3",
    "user_mk-techno-160.mp3",
@@ -2620,7 +2619,7 @@
   "story": "user_px-trap-instrumental-560466.mp3",
   "moods/inspire": "user_px-epic-motivation-618588.mp3",
   "moods/calm": "user_mk-mood-calm-443.mp3",
-  "moods/tech": "user_mk-house-623.mp3",
+  "moods/tech": "user_px-house-flying-580004.mp3",
   "moods/tense": "user_px-action-trailer-624648.mp3",
   "moods/energy": "user_mk-mood-energetic-51.mp3"
  },
@@ -3093,7 +3092,7 @@
  },
  "music_uses": {
   "delayed-flight.mp3": 1,
-  "user_momotmusic-inspiring-reels-406484.mp3": 195,
+  "user_momotmusic-inspiring-reels-406484.mp3": 196,
   "user_the-mountain-tech-corporate-593075.mp3": 17,
   "story_mixkit-electropop-870.mp3": 104,
   "user_the-mountain-finance-background-449885.mp3": 17,
@@ -3103,7 +3102,7 @@
   "user_soundsurfer-trading-254548.mp3": 18,
   "user_px-trap-instrumental-560466.mp3": 9,
   "user_px-gym-phonk-620567.mp3": 5,
-  "user_px-house-flying-580004.mp3": 13,
+  "user_px-house-flying-580004.mp3": 14,
   "user_mk-mood-uplifting-682.mp3": 7,
   "user_mk-mood-uplifting-31.mp3": 7,
   "user_mk-mood-chill-16.mp3": 7,
@@ -3841,11 +3840,11 @@
   }
  },
  "daily_fact": {
-  "n": 56,
-  "last": "2026-12-31",
+  "n": 57,
+  "last": "2027-01-01",
   "fact": 19,
   "term": 19,
-  "num": 18
+  "num": 19
  },
  "digest_last": "2026-12-31",
  "digest_followers": 60,
