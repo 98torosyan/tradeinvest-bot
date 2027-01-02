@@ -1,3 +1,30 @@
+**2027-01-02 12:39** `lesson` ✅ published
+- ℹ️ the 30-day challenge is finished
+- ↺ catch-up challenge: skipped
+- [market] src_stooq failed: could not convert string to float: 'e.encode(c+n))'
+- [market] SPX row dropped, sources: {'yahoo': 7265.61}
+- ✅ Market Story published
+- [market] src_stooq failed: could not convert string to float: 'e.encode(c+n))'
+- [market] SPX row dropped, sources: {'yahoo': 7265.61}
+- [market] p2p_bybit failed: HTTPSConnectionPool(host='api2.bybit.com', port=443): Read timed out. (read timeout=20)
+- [amd] usd [356.858621, 356.89537464] p2p [362.15]
+- ✅ AMD Story published (P2P sources: 1)
+- ↺ catch-up story: published
+- ✅ Quiz Story from H-070
+- ↺ catch-up quiz: published
+- [news] https://cointelegraph.com/rss: 30 items
+- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
+- [news] https://decrypt.co/feed: 33 items
+- [news] https://www.theblock.co/rss.xml: 20 items
+- [news] https://cryptoslate.com/feed/: 10 items
+- [news] https://cryptonews.com/news/feed/: 20 items
+- [news] https://bitcoinist.com/feed/: 8 items
+- [news] https://u.today/rss: 93 items
+- [news] 26 fresh items → 2 stories confirmed by ≥2 sources
+- [news] Gemini found nothing suitable
+- ℹ️ Լուր չհրապարակվեց՝ հարմար նոր լուր չգտնվեց
+- ↺ catch-up news: skipped
+---
 **2027-01-01 21:39** `lesson` ✅ published
 - ✅ short A-019 published (20s, kw=True)
 - ✅ Story published
@@ -417,24 +444,3 @@
 - ✅ Story published
 - ℹ️ news: the last one is less than 2 h old
 - ↺ catch-up news: skipped
----
-**2026-12-27 17:39** `analysis` ✅ moved
-- ℹ️ the analysis Reel moved to 19:07
-- ✅ Poster P-29 published
-- ↺ catch-up poster: published
-- ✅ Daily fact Story
-- ↺ catch-up fact: published
-- [news] https://cointelegraph.com/rss: 30 items
-- [news] feed failed https://www.coindesk.com/arc/outboundfeeds/rss/: 429 Client Error: Too Many Requests for url: https://www.coindesk.com/arc/outboundfeeds/rss/
-- [news] https://decrypt.co/feed: 36 items
-- [news] https://www.theblock.co/rss.xml: 19 items
-- [news] https://cryptoslate.com/feed/: 10 items
-- [news] https://cryptonews.com/news/feed/: 20 items
-- [news] https://bitcoinist.com/feed/: 8 items
-- [news] https://u.today/rss: 94 items
-- [news] 24 fresh items → 2 stories confirmed by ≥2 sources
-- [news] chosen story confirmed by 2: Bitcoinist, U.Today
-- ✅ News published (2 sources: Bitcoinist, U.Today): Մեծ կրիպտո-փոխանակում բերդերի արանքում
-- ↺ catch-up news: published
-- ↺ catch-up giveaway: waiting
-- ↺ catch-up research: not-today

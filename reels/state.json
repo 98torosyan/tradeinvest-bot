@@ -1426,6 +1426,12 @@
    "media": "18158924071534700",
    "date": "2027-01-01",
    "hour": 21
+  },
+  "CL-2027-01-02": {
+   "media": "17999618361099115",
+   "date": "2027-01-02",
+   "hour": 12,
+   "topic": "retest"
   }
  },
  "palette": {
@@ -2200,7 +2206,7 @@
    "sources": 2
   }
  ],
- "quiz_count": 69,
+ "quiz_count": 70,
  "clip_checks": {
   "35464509.mp4": true,
   "35464509.mp4:face": false,
@@ -2587,7 +2593,51 @@
   ],
   "news": [],
   "story": [
-   "user_px-cinematic-hiphop-315904.mp3"
+   "user_px-danger-music-620575.mp3",
+   "user_px-into-the-night-drill-20928.mp3",
+   "user_mk-mood-energetic-706.mp3",
+   "user_mk-mood-energetic-51.mp3",
+   "user_mk-mood-chill-25.mp3",
+   "user_mk-mood-chill-256.mp3",
+   "user_mk-techno-117.mp3",
+   "user_px-phonk-reel-614877.mp3",
+   "user_px-cinematic-hiphop-315904.mp3",
+   "user_mk-mood-calm-682.mp3",
+   "user_mk-mood-tension-671.mp3",
+   "user_mk-mood-calm-443.mp3",
+   "user_mk-mood-calm-127.mp3",
+   "user_mk-mood-chill-16.mp3",
+   "user_mk-mood-uplifting-32.mp3",
+   "user_mk-mood-tension-565.mp3",
+   "user_px-dark-suspense-trailer-488322.mp3",
+   "user_mk-mood-chill-494.mp3",
+   "user_mk-techno-134.mp3",
+   "user_mk-mood-uplifting-1001.mp3",
+   "user_mk-house-623.mp3",
+   "user_mk-mood-energetic-1068.mp3",
+   "user_px-adrenaline-sport-620584.mp3",
+   "user_mk-mood-tension-676.mp3",
+   "user_mk-mood-uplifting-839.mp3",
+   "user_mk-mood-uplifting-963.mp3",
+   "user_px-action-trailer-624648.mp3",
+   "user_mk-mood-tension-680.mp3",
+   "user_px-trap-instrumental-560466.mp3",
+   "user_mk-techno-162.mp3",
+   "user_mk-techno-133.mp3",
+   "user_mk-mood-uplifting-682.mp3",
+   "user_mk-mood-uplifting-31.mp3",
+   "user_mk-mood-tension-871.mp3",
+   "user_px-house-flying-580004.mp3",
+   "user_px-epic-motivation-618588.mp3",
+   "user_mk-mood-tension-188.mp3",
+   "user_mk-mood-uplifting-684.mp3",
+   "user_px-urban-hiphop-beat-623450.mp3",
+   "user_mk-mood-tension-281.mp3",
+   "user_mk-mood-energetic-126.mp3",
+   "user_mk-techno-160.mp3",
+   "user_px-gym-phonk-620567.mp3",
+   "user_mk-house-371.mp3",
+   "user_mk-mood-energetic-1077.mp3"
   ],
   "moods/inspire": [
    "user_mk-mood-uplifting-839.mp3",
@@ -2606,7 +2656,6 @@
    "user_mk-techno-117.mp3"
   ],
   "moods/tense": [
-   "user_mk-mood-tension-871.mp3",
    "user_mk-mood-tension-671.mp3",
    "user_px-trap-instrumental-560466.mp3"
   ],
@@ -2619,11 +2668,11 @@
  "music_last": {
   "lesson": "user_px-gym-phonk-620567.mp3",
   "news": "user_momotmusic-inspiring-reels-406484.mp3",
-  "story": "user_px-trap-instrumental-560466.mp3",
+  "story": "user_mk-mood-energetic-80.mp3",
   "moods/inspire": "user_px-epic-motivation-618588.mp3",
   "moods/calm": "user_mk-mood-calm-443.mp3",
   "moods/tech": "user_mk-techno-162.mp3",
-  "moods/tense": "user_mk-mood-tension-565.mp3",
+  "moods/tense": "user_mk-mood-tension-871.mp3",
   "moods/energy": "user_mk-mood-energetic-51.mp3"
  },
  "music_sections": {
@@ -3121,7 +3170,7 @@
   "user_mk-techno-160.mp3": 12,
   "user_mk-techno-133.mp3": 13,
   "user_mk-mood-tension-671.mp3": 8,
-  "user_px-cinematic-hiphop-315904.mp3": 7,
+  "user_px-cinematic-hiphop-315904.mp3": 8,
   "user_mk-mood-chill-494.mp3": 8,
   "user_px-danger-music-620575.mp3": 10,
   "user_mk-mood-uplifting-684.mp3": 7,
@@ -3129,7 +3178,7 @@
   "user_mk-house-371.mp3": 12,
   "user_mk-mood-chill-256.mp3": 7,
   "user_mk-techno-162.mp3": 13,
-  "user_mk-mood-tension-871.mp3": 8,
+  "user_mk-mood-tension-871.mp3": 9,
   "user_mk-mood-tension-676.mp3": 9,
   "user_mk-mood-calm-443.mp3": 8,
   "user_mk-mood-tension-188.mp3": 9,
@@ -3140,12 +3189,12 @@
   "user_mk-mood-tension-281.mp3": 9,
   "user_px-action-trailer-624648.mp3": 10,
   "user_px-into-the-night-drill-20928.mp3": 10,
-  "user_mk-mood-energetic-80.mp3": 3,
+  "user_mk-mood-energetic-80.mp3": 4,
   "user_px-urban-hiphop-beat-623450.mp3": 4,
   "user_px-phonk-reel-614877.mp3": 3,
   "user_px-adrenaline-sport-620584.mp3": 4,
   "user_mk-mood-energetic-1068.mp3": 3,
-  "user_mk-mood-energetic-989.mp3": 3,
+  "user_mk-mood-energetic-989.mp3": 4,
   "user_mk-mood-energetic-1077.mp3": 2,
   "user_mk-mood-energetic-51.mp3": 3,
   "user_mk-mood-energetic-126.mp3": 2,
@@ -3368,7 +3417,7 @@
    "kw": true
   }
  },
- "shorts_last": "2027-01-01",
+ "shorts_last": "2027-01-02",
  "stories_pack_done": [
   "Story_1_Sksir_1.jpg",
   "Story_1_Sksir_2.jpg",
@@ -5276,7 +5325,7 @@
    "followers": 50
   }
  ],
- "chart_lesson_n": 6,
+ "chart_lesson_n": 7,
  "chart_lessons_used": [
   "sweep:BTC:1795435200",
   "bos:ETH:1795176000",
@@ -5311,11 +5360,12 @@
   "bos:BTC:1797292800",
   "fib:ETH:1797883200",
   "ob:BTC:1797811200",
-  "rsi:ETH:1796515200"
+  "rsi:ETH:1796515200",
+  "retest:BTC:1797321600"
  ],
- "story_last": "2027-01-01",
- "amd_last": "2027-01-01",
- "quiz_last": "2027-01-01",
+ "story_last": "2027-01-02",
+ "amd_last": "2027-01-02",
+ "quiz_last": "2027-01-02",
  "giveaways": {
   "GA-1": {
    "media": "18137554336741595",
